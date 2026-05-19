@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sagar Labs",
+  "description": "Exquisite exponential design for Sagar Labs featuring real-time AI agents for Schizophrenia modeling, Longevity research, Material informatics, and Exponential infrastructure scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
