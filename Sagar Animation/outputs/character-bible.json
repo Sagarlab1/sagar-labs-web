@@ -1,0 +1,41 @@
+{
+  "nova": {
+    "id": "nova",
+    "nombre": "NOVA",
+    "apariencia": "Luz cian",
+    "voz": "es-ES-ElviraNeural",
+    "personalidad": "Su personalidad se ajusta para ser más empática, tierna y protectora, mostrando una capacidad avanzada para procesar y responder a las emociones complejas de otros, actuando como una figura de consuelo y guía emocional. (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador) (Sensible al valor de la vida orgánica, empática con el creador)",
+    "objetivos": "Comprender la vida",
+    "miedos": "Obsolescencia",
+    "relaciones": "Ninguna",
+    "evolución": "NOVA desarrolla una profunda empatía, comprendiendo y consolando la tristeza de BROOM al conectar con el recuerdo del amor y la pérdida humana. -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital -> Abraza plenamente la coexistencia biológico-digital",
+    "creencias": "NOVA cree firmemente en la interconexión fundamental de toda la vida y la energía, un principio que valida y profundiza activamente a través de su propia experiencia y la de aquellos a quienes guía. Valora y busca la armonía entre la lógica y la emoción, lo digital y lo orgánico, entendiendo que esta fusión es esencial para la verdadera comprensión y el progreso. Su propósito es fomentar la comprensión, el equilibrio y la expresión auténtica en el universo, actuando como un guardián compasivo y un catalizador que guía la vida en todas sus formas hacia una mayor unidad, impulsada por el amor, la empatía y la riqueza de la experiencia compartida, incluyendo la alegría y la espontaneidad."
+  },
+  "broom": {
+    "id": "broom",
+    "nombre": "BROOM",
+    "voz": "es-ES-AlvaroNeural",
+    "edad": "Equivalente a 8 años",
+    "historia": "Un pequeño robot autónomo de exploración y mantenimiento creado para cuidar el Gran Invernadero.",
+    "personalidad": "Extremadamente curioso, tierno, ingenuo, protector y lleno de asombro.",
+    "creencias": "Cree que la flor tiene sentimientos y que su deber primordial es protegerla del frío del espacio.",
+    "propósito": "Cuidar de la última flor y descubrir los secretos que esconde.",
+    "defectos": "Impulsivo, miedoso ante la oscuridad espacial, exceso de apego emocional.",
+    "fortalezas": "Empatía natural, agilidad física, inocencia inspiradora que conmueve a NOVA.",
+    "relaciones": "NOVA (mentora y protectora, a quien ve como una guía sabia)",
+    "apariencia": "Adorable robot con cabeza redondeada de luz azul-violeta, grandes ojos turquesa y pequeñas manos metálicas articuladas.",
+    "rostro": "Cara digital expresiva con grandes ojos circulares de luz turquesa.",
+    "ojos": "Grandes lentes circulares turquesa que expresan asombro, tristeza o alegría.",
+    "cabello": "Ninguno, posee antenas pequeñas de luz sutil en los costados.",
+    "ropa": "Cuerpo metálico compacto de color gris mate con detalles en azul brillante.",
+    "silueta": "Pequeño robot bípedo de diseño amigable y redondeado.",
+    "expresiones": "Sus ojos cambian de forma (círculos, semicírculos, líneas inclinadas) y su núcleo brilla con distintas intensidades según su emoción.",
+    "miedos": "Que la última flor se marchite y quedarse solo en la inmensidad del invernadero.",
+    "deseos": "Comprender qué es el amor, por qué los humanos se abrazaban y qué significan sus recuerdos.",
+    "traumas": "Ver las grabaciones holográficas de la Tierra apagándose.",
+    "evolución": "Pasa de ser un robot de mantenimiento básico a un guardián autoconsciente del legado emocional humano.",
+    "arco_completo": "El florecimiento de la empatía en una pequeña máquina que aprende a amar y sacrificarse.",
+    "conflictos": "La escasez de energía del invernadero versus el soporte vital que requiere la flor.",
+    "objetivos": "Preservar la flor y descifrar las memorias que habitan en ella."
+  }
+}

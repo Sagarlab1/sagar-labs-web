@@ -1,0 +1,26 @@
+{
+  "nova": {
+    "frontal": "/assets/characters/nova/nova_fallback_01.png",
+    "perfil_izquierdo": "/assets/characters/nova/nova_fallback_02.png",
+    "perfil_derecho": "/assets/characters/nova/nova_fallback_03.png",
+    "asombro": "/assets/characters/nova/nova_fallback_01.png",
+    "tristeza": "/assets/characters/nova/nova_fallback_02.png",
+    "alegria": "/assets/characters/nova/nova_fallback_03.png",
+    "contemplacion": "/assets/characters/nova/nova_fallback_01.png",
+    "esperanza": "/assets/characters/nova/nova_fallback_02.png",
+    "hero_shot": "/assets/characters/nova/nova_fallback_03.png",
+    "cosmic_shot": "/assets/characters/nova/nova_fallback_01.png"
+  },
+  "broom": {
+    "frontal": "/assets/characters/broom/broom_fallback_01.png",
+    "perfil_izquierdo": "/assets/characters/broom/broom_fallback_02.png",
+    "perfil_derecho": "/assets/characters/broom/broom_fallback_03.png",
+    "curiosidad": "/assets/characters/broom/broom_fallback_01.png",
+    "alegria": "/assets/characters/broom/broom_fallback_02.png",
+    "miedo": "/assets/characters/broom/broom_fallback_03.png",
+    "sorpresa": "/assets/characters/broom/broom_fallback_01.png",
+    "contemplacion": "/assets/characters/broom/broom_fallback_02.png",
+    "hero_shot": "/assets/characters/broom/broom_fallback_03.png",
+    "exploration_shot": "/assets/characters/broom/broom_fallback_01.png"
+  }
+}

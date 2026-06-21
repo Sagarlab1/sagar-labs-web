@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "Conoce a BROOM y NOVA, los guardianes de la \u00faltima vida en la Tierra.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "Conoce a BROOM y NOVA, los guardianes de la \u00faltima vida en la Tierra."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E00 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'En la inmensidad del espacio profundo flota el Gran Invernadero, guiado por NOVA, una inteligencia artificial de luz cian y filamentos dorados.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E00 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'Junto a ella se encuentra BROOM, un peque\u00f1o y curioso esp\u00edritu de luz azul-violeta con grandes ojos turquesa y manos de luz.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Su misi\u00f3n es proteger a La Flor, el \u00faltimo vestigio de vida biol\u00f3gica que queda en el universo.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E00 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'Con energ\u00eda limitada y tormentas cu\u00e1nticas acechando, deber\u00e1n cooperar para salvar el ma\u00f1ana.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Esta es su historia. Sagar Animation presenta: BROOM y la \u00daltima Flor. Bienvenidos al viaje.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

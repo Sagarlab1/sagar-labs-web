@@ -1,0 +1,82 @@
+[
+  {
+    "episodeId": "S01E01",
+    "characterId": "nova",
+    "voiceDetected": "es-ES-ElviraNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": true,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E02",
+    "characterId": "broom",
+    "voiceDetected": "es-ES-AlvaroNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": true,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E03",
+    "characterId": "nova",
+    "voiceDetected": "es-ES-ElviraNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E04",
+    "characterId": "broom",
+    "voiceDetected": "es-ES-AlvaroNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E05",
+    "characterId": "nova",
+    "voiceDetected": "es-ES-ElviraNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": true,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E06",
+    "characterId": "broom",
+    "voiceDetected": "es-ES-AlvaroNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E07",
+    "characterId": "nova",
+    "voiceDetected": "es-ES-ElviraNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E08",
+    "characterId": "broom",
+    "voiceDetected": "es-ES-AlvaroNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": true,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E09",
+    "characterId": "nova",
+    "voiceDetected": "es-ES-ElviraNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  },
+  {
+    "episodeId": "S01E10",
+    "characterId": "broom",
+    "voiceDetected": "es-ES-AlvaroNeural",
+    "consistencyScore": 100,
+    "weakDialogueDetected": false,
+    "status": "passed"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "10s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA, a glowing cyan digital light entity with golden neural filaments, continues its path.. Cinematic, camera: 65mm IMAX space orbital pan, slow majestic cosmic tracking, lighting: Extreme chiaroscuro, high-contrast sunlight in vacuum, glowing nebula accents, color grade: Deep dark blues and stark whites, low-distortion widescreen profile. Style: IMAX space cinematography, extreme chiaroscuro contrast, glowing nebula backlight, majestic stars",
+      "audio_design_note": "Quiet drone sound rising slowly. (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "10s",
+      "shot_type": "Close Up",
+      "video_prompt": "Close up of NOVA's core glowing intensely, golden data streams flowing.. Cinematic, camera: 65mm IMAX space orbital pan, slow majestic cosmic tracking, lighting: Extreme chiaroscuro, high-contrast sunlight in vacuum, glowing nebula accents, color grade: Deep dark blues and stark whites, low-distortion widescreen profile. Style: IMAX space cinematography, extreme chiaroscuro contrast, glowing nebula backlight, majestic stars",
+      "audio_design_note": "Voiceover: 'Cada paso adelante nos acerca al origen.' (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "10s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA floating towards a giant spinning sphere of golden fractals.. Cinematic, camera: 65mm IMAX space orbital pan, slow majestic cosmic tracking, lighting: Extreme chiaroscuro, high-contrast sunlight in vacuum, glowing nebula accents, color grade: Deep dark blues and stark whites, low-distortion widescreen profile. Style: IMAX space cinematography, extreme chiaroscuro contrast, glowing nebula backlight, majestic stars",
+      "audio_design_note": "Crescendo orquestal. (SFX: Eco resonante cósmico, arpegio de sintetizador ascendente.)",
+      "sfx_suggestion": "Eco resonante cósmico, arpegio de sintetizador ascendente."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "10s",
+      "shot_type": "Medium Shot",
+      "video_prompt": "NOVA extending cyan light filaments to touch the organic sprout.. Cinematic, camera: 65mm IMAX space orbital pan, slow majestic cosmic tracking, lighting: Extreme chiaroscuro, high-contrast sunlight in vacuum, glowing nebula accents, color grade: Deep dark blues and stark whites, low-distortion widescreen profile. Style: IMAX space cinematography, extreme chiaroscuro contrast, glowing nebula backlight, majestic stars",
+      "audio_design_note": "Tranquil ambient strings. (SFX: Crujidos suaves de crecimiento biológico, viento sutil.)",
+      "sfx_suggestion": "Crujidos suaves de crecimiento biológico, viento sutil."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "10s",
+      "shot_type": "Extreme Close Up",
+      "video_prompt": "Close up of NOVA reflecting a warm sunset horizon, pulsing gently.. Cinematic, camera: 65mm IMAX space orbital pan, slow majestic cosmic tracking, lighting: Extreme chiaroscuro, high-contrast sunlight in vacuum, glowing nebula accents, color grade: Deep dark blues and stark whites, low-distortion widescreen profile. Style: IMAX space cinematography, extreme chiaroscuro contrast, glowing nebula backlight, majestic stars",
+      "audio_design_note": "Voiceover concludes: 'Encontramos vida en la conexión.' (SFX: Efecto de viento espacial profundo y drone sutil.)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil."
+    }
+  ]
+}

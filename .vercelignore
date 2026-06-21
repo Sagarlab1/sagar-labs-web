@@ -1,0 +1,30 @@
+node_modules
+dist
+.git
+.vercel
+Sagar Animation/outputs
+Sagar Animation/scratch
+*.zip
+*.log
+*.mp3
+*.wav
+*.png
+# Exclude intermediate animation project inputs and test runs
+public/projects/season1_ep*
+public/projects/episode1_production_test
+public/projects/project-benchmark-*
+public/projects/test-run-*
+public/projects/visual_test_*
+public/projects/real_lip_sync_test
+public/projects/broom_pilot
+public/projects/ep1
+public/projects/ep2
+public/projects/ep3
+public/projects/ep4
+public/projects/ep5
+public/projects/latest
+# Exclude root media
+/*.png
+/*.mp3
+/*.wav
+/*.zip

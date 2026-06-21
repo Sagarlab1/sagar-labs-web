@@ -1,0 +1,167 @@
+[
+  {
+    "episode": 1,
+    "episode_id": "season2/s02e01",
+    "project_directory": "public/projects/season2/s02e01",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e01/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e01/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e01/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e01/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 2,
+    "episode_id": "season2/s02e02",
+    "project_directory": "public/projects/season2/s02e02",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e02/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e02/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e02/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e02/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 3,
+    "episode_id": "season2/s02e03",
+    "project_directory": "public/projects/season2/s02e03",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e03/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e03/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e03/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e03/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 4,
+    "episode_id": "season2/s02e04",
+    "project_directory": "public/projects/season2/s02e04",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e04/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e04/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e04/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e04/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 5,
+    "episode_id": "season2/s02e05",
+    "project_directory": "public/projects/season2/s02e05",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e05/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e05/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e05/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e05/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 6,
+    "episode_id": "season2/s02e06",
+    "project_directory": "public/projects/season2/s02e06",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e06/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e06/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e06/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e06/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 7,
+    "episode_id": "season2/s02e07",
+    "project_directory": "public/projects/season2/s02e07",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e07/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e07/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e07/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e07/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 8,
+    "episode_id": "season2/s02e08",
+    "project_directory": "public/projects/season2/s02e08",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e08/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e08/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e08/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e08/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 9,
+    "episode_id": "season2/s02e09",
+    "project_directory": "public/projects/season2/s02e09",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e09/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e09/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e09/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e09/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 10,
+    "episode_id": "season2/s02e10",
+    "project_directory": "public/projects/season2/s02e10",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e10/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e10/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e10/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e10/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 11,
+    "episode_id": "season2/s02e11",
+    "project_directory": "public/projects/season2/s02e11",
+    "youtube": {
+      "relative_path": "/projects/season2/s02e11/final_youtube_16x9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e11/final_youtube_16x9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/projects/season2/s02e11/final_tiktok_9x16.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/projects/season2/s02e11/final_tiktok_9x16.mp4",
+      "duration_seconds": 48.58
+    }
+  }
+]

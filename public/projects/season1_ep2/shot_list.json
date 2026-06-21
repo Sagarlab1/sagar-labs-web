@@ -1,0 +1,76 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova observando la esfera del sueño del inventor en la biblioteca cósmica. Estilo Pixar.",
+      "audio_design_note": "Broom: '¡Nova, mira allá! Ese sueño flotante se está apagando.'"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova observan de cerca la esfera gris apagada del inventor. Estilo Pixar.",
+      "audio_design_note": "Nova: 'Detecto una señal muy débil. Pertenece al sueño de un inventor.'"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "10s",
+      "video_prompt": "El anciano inventor triste y pensativo en su escritorio oscuro. Estilo Pixar.",
+      "audio_design_note": "Nova: 'Cuando era joven, soñaba con construir una máquina para limpiar los océanos.'"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "10s",
+      "video_prompt": "El joven inventor diseñando alegremente su gran barco limpiador de océanos. Estilo Pixar.",
+      "audio_design_note": "Broom: '¡Qué gran idea tenía! Diseñó un barco increíble.'"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "10s",
+      "video_prompt": "El anciano inventor triste mirando un cartel de fracaso en su taller oscuro. Estilo Pixar.",
+      "audio_design_note": "Nova: 'Pero las dificultades lo superaron. Abandonó el proyecto y el sueño empezó a morir.'"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova aparecen flotando al lado del anciano inventor en su taller. Estilo Pixar.",
+      "audio_design_note": "Broom: 'No podemos permitir que se rinda. Vamos a recordarle su propósito.'"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova muestran al anciano un holograma brillante de su barco limpiador. Estilo Pixar.",
+      "audio_design_note": "Nova: 'Iniciando proyección de ondas de inspiración directamente a su mente.'"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova flotan amigablemente sonriendo al lado del inventor que los observa asombrado. Estilo Pixar.",
+      "audio_design_note": "Broom: '¡Tú puedes hacerlo! El mundo aún necesita tu gran invento.'"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "duration": "10s",
+      "video_prompt": "El anciano inventor sonríe feliz dibujando nuevos planos en su mesa de dibujo. Estilo Pixar.",
+      "audio_design_note": "Nova: '¡Lecturas estables! Su mente vuelve a encender la chispa creativa.'"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "duration": "10s",
+      "video_prompt": "El inventor trabajando felizmente construyendo una pieza de su máquina. Estilo Pixar.",
+      "audio_design_note": "Broom: '¡Mira, está construyendo la máquina otra vez! ¡Lo está logrando!'"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "duration": "10s",
+      "video_prompt": "El barco del inventor navegando en el océano azul limpiando la superficie bajo el sol brillante. Estilo Pixar.",
+      "audio_design_note": "Nova: 'El barco limpiador está operativo. Las aguas vuelven a brillar.'"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "duration": "10s",
+      "video_prompt": "La esfera del sueño del inventor brilla intensamente de color dorado en la biblioteca. Estilo Pixar.",
+      "audio_design_note": "Broom: '¡La esfera brilla con más fuerza que nunca! ¡Primer sueño salvado!'"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "director": {
+    "selected_music": "orchestral",
+    "selected_flavor": "Pixar Wonder",
+    "logline": "Broom y Nova encuentran el mapa de las estrellas perdidas y viajan para restaurar la luz."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "3s",
+      "video_prompt": "Broom y Nova miran el horizonte so\u00f1ando con nuevas aventuras",
+      "audio_design_note": "Broom: '\u00bfLista para descubrir algo incre\u00edble hoy, Nova?' Nova: '\u00a1Siempre!'"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "3s",
+      "video_prompt": "Encuentran un mapa antiguo que brilla misteriosamente",
+      "audio_design_note": "NOVA: '\u00a1Mira, Broom! Este mapa... \u00a1es m\u00e1gico!'"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "3s",
+      "video_prompt": "El mapa los gu\u00eda a un portal que los transporta",
+      "audio_design_note": "Broom: '\u00a1Aguanta fuerte!' NOVA: '\u00a1Woooooow!'"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "3s",
+      "video_prompt": "Llegan a un mundo oscuro sin estrellas",
+      "audio_design_note": "NOVA: '\u00bfPor qu\u00e9 est\u00e1 tan oscuro?' Broom: 'Debemos encontrar las estrellas.'"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "3s",
+      "video_prompt": "Una criatura llamada Sombr\u00edo les impide el paso",
+      "audio_design_note": "Sombr\u00edo: 'Nadie puede recuperarlas.' Broom: 'No tenemos miedo.'"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "duration": "3s",
+      "video_prompt": "Broom y Nova combinan sus habilidades",
+      "audio_design_note": "Broom: '\u00a1Con mi fuerza!' NOVA: '\u00a1Y con mi luz!'"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "duration": "3s",
+      "video_prompt": "Encuentran la primera Estrella Perdida",
+      "audio_design_note": "NOVA: '\u00a1La primera! \u00a1Brillar\u00e1 otra vez!'"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "duration": "3s",
+      "video_prompt": "Deben cruzar un camino lleno de trampas y peligros",
+      "audio_design_note": "Broom: 'Cuidado con ese salto.' NOVA: '\u00a1Conf\u00eda en m\u00ed!'"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "duration": "3s",
+      "video_prompt": "Llegan al coraz\u00f3n del universo",
+      "audio_design_note": "NOVA: '\u00a1Es hermosa!' Broom: 'Devolver\u00e1 la luz a todo.'"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "duration": "3s",
+      "video_prompt": "Para tomar la estrella deben hacer un sacrificio",
+      "audio_design_note": "NOVA: '\u00bfY si la dejamos ir?' Broom: 'Si es por todos, lo haremos.'"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "duration": "3s",
+      "video_prompt": "La luz regresa a todo el universo",
+      "audio_design_note": "NOVA: '\u00a1Lo logramos!' Broom: '\u00a1Lo logramos juntos!'"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "duration": "3s",
+      "video_prompt": "Miran el horizonte listos para nuevas aventuras",
+      "audio_design_note": "Broom: '\u00bfQu\u00e9 aventura sigue?' NOVA: '\u00a1Las mejores a\u00fan est\u00e1n por venir!'"
+    }
+  ]
+}

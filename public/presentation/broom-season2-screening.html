@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sagar Animation Studio - BROOM y la Última Flor - Temporada 2: El Tesoro del Amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #020617;
+      --card-bg: rgba(15, 23, 42, 0.75);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --primary-cyan: #06b6d4;
+      --primary-amber: #f59e0b;
+      --primary-purple: #a855f7;
+      --primary-rose: #f43f5e;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --glow-purple: 0 0 20px rgba(168, 85, 247, 0.4);
+      --glow-rose: 0 0 20px rgba(244, 63, 94, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Outfit', sans-serif;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(244, 63, 94, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 40%);
+      background-attachment: fixed;
+    }
+
+    header {
+      padding: 2rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(2, 6, 23, 0.8);
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      background: linear-gradient(to right, var(--primary-rose), var(--primary-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-rose);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 6rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-tagline {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--primary-rose);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(to bottom, #ffffff, #e2e8f0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(244, 63, 94, 0.1);
+      border: 1px solid rgba(244, 63, 94, 0.2);
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      color: var(--primary-rose);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-poster {
+      flex: 0 0 450px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), var(--glow-rose);
+      border: 1px solid rgba(244, 63, 94, 0.3);
+      position: relative;
+    }
+
+    .hero-poster img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Main Grid: Episodes & Metrics */
+    .screening-container {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 3rem;
+    }
+
+    .sidebar {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 1.5rem;
+      height: fit-content;
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    .sidebar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sidebar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .sidebar::-webkit-scrollbar-thumb {
+      background: rgba(244, 63, 94, 0.4);
+      border-radius: 10px;
+    }
+    .sidebar::-webkit-scrollbar-thumb:hover {
+      background: rgba(244, 63, 94, 0.7);
+    }
+
+    .sidebar-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .episode-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .episode-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 1rem;
+      border-radius: 12px;
+      color: var(--text-main);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .episode-btn:hover {
+      background: rgba(244, 63, 94, 0.05);
+      border-color: var(--primary-rose);
+    }
+
+    .episode-btn.active {
+      background: rgba(244, 63, 94, 0.15);
+      border-color: var(--primary-rose);
+      box-shadow: var(--glow-rose);
+    }
+
+    .episode-num {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--primary-rose);
+      font-weight: 700;
+    }
+
+    .episode-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Screening Screen */
+    .viewer {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .player-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .player-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .player-meta h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .player-meta p {
+      color: var(--text-muted);
+    }
+
+    .format-selector {
+      display: flex;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 0.25rem;
+      border-radius: 12px;
+    }
+
+    .format-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .format-btn.active {
+      background: var(--primary-rose);
+      color: var(--text-main);
+      box-shadow: var(--glow-rose);
+    }
+
+    .video-frame {
+      width: 100%;
+      background: #000;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .ratio-16-9 {
+      aspect-ratio: 16/9;
+    }
+
+    .ratio-9-16 {
+      width: 380px;
+      margin: 0 auto;
+      aspect-ratio: 9/16;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Metrics and Data info */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 1.5rem;
+    }
+
+    .metric-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .chart-bar-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .bar-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .bar-label {
+      color: var(--text-muted);
+      width: 120px;
+    }
+
+    .bar-bg {
+      flex: 1;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 9999px;
+      margin: 0 1rem;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.8s ease;
+    }
+
+    .rose-fill {
+      background: var(--primary-rose);
+      box-shadow: 0 0 10px rgba(244, 63, 94, 0.5);
+    }
+
+    .cyan-fill {
+      background: var(--primary-cyan);
+      box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+    }
+
+    .bar-val {
+      font-weight: 700;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Characters info */
+    .characters-section {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .char-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2rem;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .char-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 20px;
+      border: 2px solid var(--primary-rose);
+      box-shadow: var(--glow-rose);
+      object-fit: cover;
+    }
+
+    .char-card:last-child .char-img {
+      border-color: var(--primary-cyan);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .char-details h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .char-role {
+      color: var(--primary-rose);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .char-card:last-child .char-role {
+      color: var(--primary-cyan);
+    }
+
+    .char-desc {
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Quality Reports section */
+    .reports-section {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+    }
+
+    .reports-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .report-tab-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      padding: 0.8rem 1.5rem;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .report-tab-btn.active {
+      background: rgba(244, 63, 94, 0.15);
+      border-color: var(--primary-rose);
+      color: var(--text-main);
+    }
+
+    .report-content-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2.5rem;
+      line-height: 1.7;
+      min-height: 400px;
+      max-height: 600px;
+      overflow-y: auto;
+      font-size: 1.05rem;
+    }
+
+    .report-content-box h1, .report-content-box h2, .report-content-box h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin-bottom: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .report-content-box h1 { font-size: 2rem; }
+    .report-content-box h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+
+    .report-content-box ul, .report-content-box ol {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .report-content-box table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+
+    .report-content-box th, .report-content-box td {
+      border: 1px solid var(--border-color);
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    .report-content-box th {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .report-content-box blockquote {
+      border-left: 4px solid var(--primary-rose);
+      padding-left: 1rem;
+      margin: 1.5rem 0;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><span>SAGAR</span> ANIMATION STUDIO - T2</div>
+    <div class="nav-links">
+      <a href="#series-info">Sinopsis T2</a>
+      <a href="#season-episodes">Episodios</a>
+      <a href="#characters">Personajes</a>
+      <a href="#quality-reports">Calidad T2</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="series-info">
+    <div class="hero-content">
+      <div class="hero-badge">Temporada 2: El Tesoro del Amor</div>
+      <div class="hero-tagline">Una Serie Original de Sagar Animation Studio</div>
+      <h1 class="hero-title">BROOM y la<br>Última Flor: T2</h1>
+      <p class="hero-desc">La flor revela que contiene miles de memorias preservadas. BROOM y la inteligente NOVA se embarcan en un viaje existencial para comprender el primer gran tesoro desbloqueado: <strong>El Amor</strong>. ¿Qué era? ¿Por qué se sacrificaban los humanos?</p>
+    </div>
+    <div class="hero-poster">
+      <img src="/projects/season1_poster.png" alt="Broom y la Última Flor Poster T2">
+    </div>
+  </section>
+
+  <!-- Screening and Selector Section -->
+  <h2 class="section-title" id="season-episodes">Temporada 2 - Sala de Proyecciones</h2>
+  <section class="screening-container">
+    
+    <!-- Episode Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-title">Episodios T2</div>
+      <div class="episode-list">
+        <button class="episode-btn active" onclick="loadEpisode(1, 'La Memoria del Abrazo', 'BROOM observa por primera vez a una madre abrazando a su hijo en el Jardín de los Recuerdos.')">
+          <span class="episode-num">Episodio 1</span>
+          <span class="episode-title">La Memoria del Abrazo</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(2, 'Promesa', 'Dos personas prometen solemnemente encontrarse de nuevo en el Bosque de Cristal.')">
+          <span class="episode-num">Episodio 2</span>
+          <span class="episode-title">Promesa</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(3, 'El Mejor Amigo', 'BROOM descubre la amistad humana en la Biblioteca de Emociones.')">
+          <span class="episode-num">Episodio 3</span>
+          <span class="episode-title">El Mejor Amigo</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(4, 'La Carta', 'Una carta de amor manuscrita de tiempos antiguos es proyectada en el Río de Luz.')">
+          <span class="episode-num">Episodio 4</span>
+          <span class="episode-title">La Carta</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(5, 'El Regreso', 'Un ser querido vuelve después de muchos años en la Cámara del Tiempo.')">
+          <span class="episode-num">Episodio 5</span>
+          <span class="episode-title">El Regreso</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(6, 'La Despedida', 'BROOM presencia la dolorosa pero bella pérdida en el Observatorio Humano.')">
+          <span class="episode-num">Episodio 6</span>
+          <span class="episode-title">La Despedida</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(7, 'El Sacrificio', 'Un humano renuncia a algo vital por otra persona en la Galería de Memorias.')">
+          <span class="episode-num">Episodio 7</span>
+          <span class="episode-title">El Sacrificio</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(8, 'El Perdón', 'NOVA intenta explicarle a BROOM la lógica del perdón en el Valle de las Promesas.')">
+          <span class="episode-num">Episodio 8</span>
+          <span class="episode-title">El Perdón</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(9, 'La Última Promesa', 'La flor revela una memoria crítica de Arthur en el Templo de las Estrellas.')">
+          <span class="episode-num">Episodio 9</span>
+          <span class="episode-title">La Última Promesa</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(10, 'El Corazón de la Humanidad', 'BROOM comprende por qué los humanos eran especiales en la Cámara del Corazón.')">
+          <span class="episode-num">Episodio 10</span>
+          <span class="episode-title">El Corazón de la Humanidad</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(11, 'Rescatando el Amor', 'BROOM intenta descifrar el amor usando inteligencias artificiales y siente algo hermoso que quiere rescatar.')">
+          <span class="episode-num">Episodio 11</span>
+          <span class="episode-title">Rescatando el Amor</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Screen viewer -->
+    <div class="viewer">
+      
+      <!-- Video Player Card -->
+      <div class="player-card">
+        <div class="player-header">
+          <div class="player-meta">
+            <h2 id="current-title">La Memoria del Abrazo</h2>
+            <p id="current-desc">BROOM observa por primera vez a una madre abrazando a su hijo en el Jardín de los Recuerdos.</p>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <div class="format-selector">
+              <button class="format-btn active" id="btn-16-9" onclick="setFormat('horizontal')">Horizontal (16:9)</button>
+              <button class="format-btn" id="btn-9-16" onclick="setFormat('vertical')">TikTok (9:16)</button>
+            </div>
+            <a id="download-link" href="/projects/season2/s02e01/final_youtube_16x9.mp4" download class="format-btn" style="text-decoration:none; display:inline-flex; align-items:center; background:rgba(255,255,255,0.08); border:1px solid var(--border-color); color:var(--text-main);">
+              📥 Descargar
+            </a>
+          </div>
+        </div>
+
+        <div class="video-frame ratio-16-9" id="video-frame">
+          <video id="video-player" controls poster="/projects/season2/s02e01/SHOT_01.png">
+            <source id="video-source" src="/projects/season2/s02e01/final_youtube_16x9.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+          </video>
+        </div>
+      </div>
+
+      <!-- Metrics Panel -->
+      <div class="metrics-grid">
+        
+        <!-- Emotion mix -->
+        <div class="metric-card">
+          <div class="metric-title">Curva Emocional (Emotion Engine T2)</div>
+          <div class="chart-bar-container">
+            <div class="bar-item">
+              <span class="bar-label">Curiosidad / Asombro</span>
+              <div class="bar-bg"><div class="bar-fill rose-fill" id="emo-curiosity" style="width: 95%;"></div></div>
+              <span class="bar-val" id="val-curiosity">95%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Ternura / Alegría</span>
+              <div class="bar-bg"><div class="bar-fill rose-fill" id="emo-joy" style="width: 90%;"></div></div>
+              <span class="bar-val" id="val-joy">90%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Pérdida / Sacrificio</span>
+              <div class="bar-bg"><div class="bar-fill rose-fill" id="emo-loss" style="width: 30%;"></div></div>
+              <span class="bar-val" id="val-loss">30%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Esperanza</span>
+              <div class="bar-bg"><div class="bar-fill rose-fill" id="emo-hope" style="width: 95%;"></div></div>
+              <span class="bar-val" id="val-hope">95%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Retention hook -->
+        <div class="metric-card">
+          <div class="metric-title">Métricas de Audiencia (Audience Engine T2)</div>
+          <div class="chart-bar-container">
+            <div class="bar-item">
+              <span class="bar-label">Hook Retención</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="aud-hook" style="width: 98%;"></div></div>
+              <span class="bar-val" id="val-hook">98%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Potencial Viral</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="aud-viral" style="width: 96%;"></div></div>
+              <span class="bar-val" id="val-viral">96%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Engagement Loop</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="aud-loop" style="width: 97%;"></div></div>
+              <span class="bar-val" id="val-loop">97%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Puntaje General</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="aud-score" style="width: 97%;"></div></div>
+              <span class="bar-val" id="val-score">97%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Characters Section -->
+  <h2 class="section-title" id="characters">Personajes Principales</h2>
+  <section class="characters-section">
+    <div class="char-grid">
+      <div class="char-card">
+        <img class="char-img" src="/projects/broom_season1/S01E06/SHOT_01.png" alt="BROOM Character">
+        <div class="char-details">
+          <h3>BROOM</h3>
+          <div class="char-role">Entidad de Luz Infantil - Voz: es-ES-AlvaroNeural</div>
+          <p class="char-desc">El pequeño robot de mantenimiento es ahora mucho más expresivo y visible. Protagoniza cada escena buscando entender qué hacía que los humanos se sacrificaran y amaran tanto.</p>
+        </div>
+      </div>
+      <div class="char-card">
+        <img class="char-img" src="/projects/broom_season1/S01E01/SHOT_02.png" alt="NOVA Character">
+        <div class="char-details">
+          <h3>NOVA</h3>
+          <div class="char-role">Luz Cuántica Constante - Voz: es-ES-ElviraNeural</div>
+          <p class="char-desc">Más sabia, empática y cercana a BROOM. Actúa como mentora y guía en el desciframiento de las paradojas sentimentales de las memorias orgánicas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Reports Section -->
+  <h2 class="section-title" id="quality-reports">Calidad y Reportes de Auditoría T2</h2>
+  <section class="reports-section">
+    <div class="reports-tabs">
+      <button class="report-tab-btn active" onclick="showReport('production')">Ficha Técnica T2</button>
+      <button class="report-tab-btn" onclick="showReport('language')">Auditoría de Idioma</button>
+      <button class="report-tab-btn" onclick="showReport('voice')">Auditoría de Voces</button>
+      <button class="report-tab-btn" onclick="showReport('visual')">Auditoría Visual</button>
+      <button class="report-tab-btn" onclick="showReport('emotion')">Reporte Emocional</button>
+      <button class="report-tab-btn" onclick="showReport('continuity')">Continuidad T2</button>
+    </div>
+
+    <div class="report-content-box" id="report-view">
+      <h2>Especificaciones de Producción - Sagar Labs Stories T2</h2>
+      <p>Cargando información oficial...</p>
+    </div>
+  </section>
+
+  <script>
+    const episodeData = {
+      1: {
+        title: "La Memoria del Abrazo",
+        desc: "BROOM observa por primera vez a una madre abrazando a su hijo en el Jardín de los Recuerdos.",
+        path: "season2/s02e01",
+        emo: { curiosity: 95, joy: 90, loss: 15, hope: 95 },
+        aud: { hook: 98, viral: 96, loop: 97, score: 97 }
+      },
+      2: {
+        title: "Promesa",
+        desc: "Dos personas prometen solemnemente encontrarse de nuevo en el Bosque de Cristal.",
+        path: "season2/s02e02",
+        emo: { curiosity: 90, joy: 85, loss: 20, hope: 95 },
+        aud: { hook: 96, viral: 94, loop: 95, score: 95 }
+      },
+      3: {
+        title: "El Mejor Amigo",
+        desc: "BROOM descubre la amistad humana en la Biblioteca de Emociones.",
+        path: "season2/s02e03",
+        emo: { curiosity: 85, joy: 95, loss: 10, hope: 95 },
+        aud: { hook: 97, viral: 95, loop: 98, score: 97 }
+      },
+      4: {
+        title: "La Carta",
+        desc: "Una carta de amor manuscrita de tiempos antiguos es proyectada en el Río de Luz.",
+        path: "season2/s02e04",
+        emo: { curiosity: 95, joy: 90, loss: 25, hope: 90 },
+        aud: { hook: 95, viral: 93, loop: 95, score: 94 }
+      },
+      5: {
+        title: "El Regreso",
+        desc: "Un ser querido vuelve después de muchos años en la Cámara del Tiempo.",
+        path: "season2/s02e05",
+        emo: { curiosity: 90, joy: 95, loss: 15, hope: 95 },
+        aud: { hook: 97, viral: 96, loop: 96, score: 96 }
+      },
+      6: {
+        title: "La Despedida",
+        desc: "BROOM presencia la dolorosa pero bella pérdida en el Observatorio Humano.",
+        path: "season2/s02e06",
+        emo: { curiosity: 75, joy: 40, hope: 95, loss: 90 },
+        aud: { hook: 98, viral: 95, loop: 96, score: 96 }
+      },
+      7: {
+        title: "El Sacrificio",
+        desc: "Un humano renuncia a algo vital por otra persona en la Galería de Memorias.",
+        path: "season2/s02e07",
+        emo: { curiosity: 80, joy: 50, hope: 95, loss: 85 },
+        aud: { hook: 97, viral: 94, loop: 96, score: 96 }
+      },
+      8: {
+        title: "El Perdón",
+        desc: "NOVA intenta explicarle a BROOM la lógica del perdón en el Valle de las Promesas.",
+        path: "season2/s02e08",
+        emo: { curiosity: 90, joy: 85, hope: 95, loss: 20 },
+        aud: { hook: 96, viral: 93, loop: 95, score: 95 }
+      },
+      9: {
+        title: "La Última Promesa",
+        desc: "La flor revela una memoria crítica de Arthur en el Templo de las Estrellas.",
+        path: "season2/s02e09",
+        emo: { curiosity: 95, joy: 80, hope: 99, loss: 30 },
+        aud: { hook: 99, viral: 97, loop: 98, score: 98 }
+      },
+      10: {
+        title: "El Corazón de la Humanidad",
+        desc: "BROOM comprende por qué los humanos eran especiales en la Cámara del Corazón. La flor desbloquea un nuevo tesoro al final.",
+        path: "season2/s02e10",
+        emo: { curiosity: 99, joy: 95, hope: 99, loss: 10 },
+        aud: { hook: 99, viral: 99, loop: 99, score: 99 }
+      },
+      11: {
+        title: "Rescatando el Amor",
+        desc: "BROOM intenta descifrar el amor usando inteligencias artificiales y siente algo hermoso que quiere rescatar.",
+        path: "season2/s02e11",
+        emo: { curiosity: 98, joy: 97, hope: 99, loss: 5 },
+        aud: { hook: 99, viral: 98, loop: 99, score: 99 }
+      }
+    };
+
+    let activeEpisode = 1;
+    let activeFormat = 'horizontal';
+
+    function loadEpisode(num, title, desc) {
+      activeEpisode = num;
+      document.getElementById('current-title').innerText = title;
+      document.getElementById('current-desc').innerText = desc;
+      
+      const buttons = document.querySelectorAll('.episode-btn');
+      buttons.forEach((btn, idx) => {
+        if (idx === (num - 1)) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      const data = episodeData[num];
+      updateProgress('emo-curiosity', 'val-curiosity', data.emo.curiosity);
+      updateProgress('emo-joy', 'val-joy', data.emo.joy);
+      updateProgress('emo-loss', 'val-loss', data.emo.loss);
+      updateProgress('emo-hope', 'val-hope', data.emo.hope);
+
+      updateProgress('aud-hook', 'val-hook', data.aud.hook);
+      updateProgress('aud-viral', 'val-viral', data.aud.viral);
+      updateProgress('aud-loop', 'val-loop', data.aud.loop);
+      updateProgress('aud-score', 'val-score', data.aud.score);
+
+      updateVideoSource();
+    }
+
+    function updateProgress(barId, valId, value) {
+      document.getElementById(barId).style.width = value + '%';
+      document.getElementById(valId).innerText = value + '%';
+    }
+
+    function setFormat(format) {
+      activeFormat = format;
+      const frame = document.getElementById('video-frame');
+      const btn16 = document.getElementById('btn-16-9');
+      const btn9 = document.getElementById('btn-9-16');
+
+      if (format === 'horizontal') {
+        frame.className = 'video-frame ratio-16-9';
+        btn16.classList.add('active');
+        btn9.classList.remove('active');
+      } else {
+        frame.className = 'video-frame ratio-9-16';
+        btn16.classList.remove('active');
+        btn9.classList.add('active');
+      }
+
+      updateVideoSource();
+    }
+
+    function updateVideoSource() {
+      const data = episodeData[activeEpisode];
+      const filename = activeFormat === 'horizontal' ? 'final_youtube_16x9.mp4' : 'final_tiktok_9x16.mp4';
+      const sourceUrl = `/projects/${data.path}/${filename}?t=${Date.now()}`;
+      const posterUrl = `/projects/${data.path}/SHOT_01.png?t=${Date.now()}`;
+
+      const player = document.getElementById('video-player');
+      const source = document.getElementById('video-source');
+      const downloadLink = document.getElementById('download-link');
+
+      if (downloadLink) {
+        downloadLink.setAttribute('href', `/projects/${data.path}/${filename}`);
+        downloadLink.setAttribute('download', `${data.path.replace(/\//g, '_')}_${filename}`);
+      }
+
+      player.pause();
+      player.src = sourceUrl;
+      source.setAttribute('src', sourceUrl);
+      player.setAttribute('poster', posterUrl);
+      player.load();
+      player.play().catch(err => {
+        console.log("Play interrupted or blocked: ", err);
+      });
+    }
+
+    const reports = {
+      production: `
+        <h2>Ficha Técnica y Reporte de Producción T2: El Tesoro del Amor</h2>
+        <table>
+          <tr><th>Episodio T2</th><th>Escenario T2</th><th>Resolución YT</th><th>Estado</th></tr>
+          <tr><td>S02E01</td><td>Jardín de los Recuerdos</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E02</td><td>Bosque de Cristal</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E03</td><td>Biblioteca de Emociones</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E04</td><td>Río de Luz</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E05</td><td>Cámara del Tiempo</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E06</td><td>Observatorio Humano</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E07</td><td>Galería de Memorias</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E08</td><td>Valle de las Promesas</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E09</td><td>Templo de las Estrellas</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+          <tr><td>S02E10</td><td>Cámara del Corazón</td><td>1920x1080</td><td>🟢 COMPILADO</td></tr>
+        </table>
+        <blockquote>Banda sonora con calidad emocional incrementada (más piano, más cuerdas al estilo Pixar, Wall-E, Up e Interstellar).</blockquote>
+      `,
+      language: `
+        <h2>Auditoría de Idioma T2</h2>
+        <p><strong>Resultado:</strong> 🟢 PASSED - Español Completo</p>
+        <ul>
+          <li>Se auditaron todos los prompts e indicaciones para evitar descriptores sonoros en inglés.</li>
+          <li>Los subtítulos de la Temporada 2 respetan la continuidad ortográfica y narrativa.</li>
+        </ul>
+      `,
+      voice: `
+        <h2>Auditoría de Voces T2</h2>
+        <p><strong>Voces fijadas para la Temporada 2:</strong></p>
+        <ul>
+          <li><strong>BROOM (Voz):</strong> es-ES-AlvaroNeural (LOCKED)</li>
+          <li><strong>NOVA (Voz):</strong> es-ES-ElviraNeural (LOCKED)</li>
+        </ul>
+      `,
+      visual: `
+        <h2>Auditoría Visual T2 (Visual Diversity Engine)</h2>
+        <p><strong>Resultado:</strong> 🟢 PASSED</p>
+        <ul>
+          <li>Composiciones exclusivas para cada uno de los 10 escenarios de memoria.</li>
+          <li>Uso intensivo de partículas luminiscentes, pétalos flotantes y brillo orgánico.</li>
+        </ul>
+      `,
+      emotion: `
+        <h2>Reporte Emocional T2: Curva de El Tesoro del Amor</h2>
+        <p>La curva de esta temporada fluye a través de:</p>
+        <ol>
+          <li>Curiosidad y Asombro (Episodios 1 y 2)</li>
+          <li>Ternura y Alegría (Episodios 3, 4 y 5)</li>
+          <li>Pérdida y Sacrificio (Episodios 6 y 7)</li>
+          <li>Esperanza e Iluminación (Episodios 8, 9 y 10)</li>
+        </ol>
+      `,
+      continuity: `
+        <h2>Continuidad T2</h2>
+        <p>Garantía de preservación de las identidades visuales de BROOM y NOVA, integrando sus roles en entornos de memoria holográfica cálidos.</p>
+      `
+    };
+
+    function showReport(tab) {
+      const buttons = document.querySelectorAll('.report-tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      document.getElementById('report-view').innerHTML = reports[tab];
+    }
+
+    document.getElementById('report-view').innerHTML = reports['production'];
+  </script>
+
+</body>
+</html>

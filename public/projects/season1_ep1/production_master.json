@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "NOVA descubre el Gran Invernadero y siente su primera emoci\u00f3n existencial.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "NOVA descubre el Gran Invernadero y siente su primera emoci\u00f3n existencial."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E01 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'Despertando en el fr\u00edo espacio profundo, el n\u00facleo cian de NOVA se enciende en el Gran Invernadero.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E01 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'De repente, un peque\u00f1o ser de luz azul-violeta con ojos turquesa parpadea. Es BROOM, lleno de curiosidad.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Juntos, observan un peque\u00f1o brote org\u00e1nico que brilla con un tono \u00e1mbar en el centro.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E01 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'BROOM acerca sus manitas de luz hacia los p\u00e9talos con inmensa ternura.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA analiza los datos, sintiendo por primera vez una extra\u00f1a calidez existencial.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

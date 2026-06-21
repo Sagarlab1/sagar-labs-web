@@ -1,0 +1,81 @@
+{
+  "director": {
+    "selected_music": "upbeat",
+    "selected_flavor": "Pixar Wonder",
+    "logline": "Broom y Nova viajan a traves del tiempo para descubrir la perseverancia humana."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova observan la Tierra desde el futuro, plano general",
+      "audio_design_note": "Broom: '\u00bfQu\u00e9 hace tan especial a los humanos?' Nova: 'Su perseverancia. \u00a1Vamos a descubrirlo!'"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "10s",
+      "video_prompt": "Presencian humanos antiguos moviendo una gran roca, plano medio",
+      "audio_design_note": "Nova: 'Es enorme... \u00bfc\u00f3mo lo lograr\u00e1n?' Broom: 'Con uni\u00f3n y sin rendirse.'"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "10s",
+      "video_prompt": "Humanos se ayudan mutuamente a levantarse bajo la tormenta, plano general",
+      "audio_design_note": "Broom: 'Caer es parte del camino.' Nova: '\u00a1Pero levantarse es lo que los hace incre\u00edbles!'"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "10s",
+      "video_prompt": "Descubren la invencion de la lampara y la imprenta, plano panoramico",
+      "audio_design_note": "Nova: '\u00a1Qu\u00e9 brillante!' Broom: 'Cada idea naci\u00f3 de no rendirse.'"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "10s",
+      "video_prompt": "Alpinistas desafiando cumbres congeladas, plano americano",
+      "audio_design_note": "Broom: 'No importan los obst\u00e1culos...' Nova: '\u00a1Su determinaci\u00f3n los lleva m\u00e1s all\u00e1!'"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "duration": "10s",
+      "video_prompt": "Humanos se apoyan en una ciudad en reconstruccion, plano medio",
+      "audio_design_note": "Broom: 'Juntos somos m\u00e1s fuertes.' Nova: 'La esperanza los gu\u00eda.'"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "duration": "10s",
+      "video_prompt": "Astronautas mirando las estrellas y el espacio, primer plano",
+      "audio_design_note": "Nova: '\u00a1Llegaron al espacio!' Broom: 'Porque un sue\u00f1o tambi\u00e9n es perseverancia.'"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "duration": "10s",
+      "video_prompt": "Ciudad ecologica del futuro sostenible, plano general",
+      "audio_design_note": "Broom: 'Perseverar tambi\u00e9n es cuidar.' Nova: 'Por nosotros, por el futuro.'"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "duration": "10s",
+      "video_prompt": "Mural con retratos de cientificos e inventores de la historia, plano general",
+      "audio_design_note": "Nova: 'Cada uno dej\u00f3 su luz.' Broom: 'Y su ejemplo inspira a otros.'"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova sosteniendo una estrella brillante, plano medio",
+      "audio_design_note": "Broom: 'Nunca rendirse transforma el mundo.' Nova: 'Esa luz vive en cada coraz\u00f3n humano.'"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "duration": "10s",
+      "video_prompt": "Humanos caminando hacia una metropolis brillante del futuro, plano panoramico",
+      "audio_design_note": "Nova: 'El futuro es brillante.' Broom: 'Porque nunca dejan de intentar.'"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "duration": "10s",
+      "video_prompt": "Broom y Nova mirando el horizonte, listos para mas viajes, plano general",
+      "audio_design_note": "Broom: 'Sigamos inspirando y aprendiendo.' Nova: 'Siempre juntos, siempre adelante.'"
+    }
+  ]
+}

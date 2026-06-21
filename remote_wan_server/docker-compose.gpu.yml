@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  remote_wan_server:
+    build: .
+    image: sagar-labs/remote-wan-server:latest
+    container_name: remote_wan_server
+    ports:
+      - "8000:8000"
+    environment:
+      - REMOTE_WAN_API_KEY=your_secure_api_key_here
+      - WAN_REPO_PATH=/workspace/Wan2.2
+      - WAN_MODEL_DIR=/workspace/models/Wan2.2-T2V-A14B
+      - WAN_TASK=t2v-A14B
+      - WAN_SIZE=1280*720
+      - WAN_SAMPLE_STEPS=30
+      - WAN_GUIDE_SCALE=5
+      - WAN_OFFLOAD_MODEL=true
+    volumes:
+      - /workspace:/workspace
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped

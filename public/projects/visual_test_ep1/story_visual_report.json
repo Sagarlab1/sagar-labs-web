@@ -1,0 +1,9 @@
+{
+  "presetUsed": "Pixar Wonder",
+  "description": "Bright saturated whimsical 3D style suitable for family adventures.",
+  "emotionTargeted": "Alegría",
+  "cameraStyle": "Virtual 35mm Prime, soft character-driven pan",
+  "lightingStyle": "Soft global illumination, high key lighting, volumetric light shafts",
+  "colorGrading": "Saturated warm colors, primary tone separation",
+  "reasonForSelection": "Se seleccionó el preset 'Pixar Wonder' basado en la emoción detectada 'Alegría' del concepto. Modula la cámara con 'Virtual 35mm Prime, soft character-driven pan', la luz con 'Soft global illumination, high key lighting, volumetric light shafts' y el color con 'Saturated warm colors, primary tone separation' para crear una firma estética única."
+}

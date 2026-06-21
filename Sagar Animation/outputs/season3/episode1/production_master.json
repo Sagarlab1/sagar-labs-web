@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "concept": "Temporada 3 Episodio 1: La Última Canción. Broom encuentra el cristal de melodía agrietado y siente el primer sonido de un piano humano.",
+    "critic_score": 97,
+    "status": "APPROVED FOR PRODUCTION",
+    "quality_status": "BLOCKED_UNDER_THRESHOLD",
+    "quality_report": {
+      "scores": {
+        "visualQuality": 89,
+        "storyQuality": 89,
+        "emotionalQuality": 84,
+        "characterQuality": 85,
+        "audioQuality": 93,
+        "cinematicQuality": 95
+      },
+      "masterScore": 89.2,
+      "status": "BLOCKED_UNDER_THRESHOLD",
+      "breakdown": "Master Score: 89.2/100. [Visual: 89, Story: 89, Emotion: 84, Character: 85, Audio: 93, Cinematic: 95]. Status: BLOCKED_UNDER_THRESHOLD"
+    },
+    "emotion_report": {
+      "projectId": "season3/episode1",
+      "qualityScores": {
+        "emotion_score": 92,
+        "story_score": 94,
+        "continuity_score": 98,
+        "character_score": 96
+      },
+      "scenes": [
+        {
+          "sceneIndex": 0,
+          "dominantEmotion": "Asombro",
+          "metrics": {
+            "curiosidad": 80,
+            "asombro": 40,
+            "esperanza": 50,
+            "tension": 27,
+            "alegria": 50,
+            "tristeza": 0,
+            "melancolia": 40,
+            "revelacion": 10,
+            "cliffhanger": 0
+          },
+          "characterEmotions": {
+            "nova": {
+              "wonder": 40,
+              "compassion": 30,
+              "curiosity": 80,
+              "cosmicMelancholy": 40
+            },
+            "broom": {
+              "joy": 50,
+              "curiosity": 85,
+              "surprise": 50,
+              "fearOfIsolation": 20
+            }
+          },
+          "relationship": {
+            "confianza": 40,
+            "mentoria": 50,
+            "conexionEmocional": 30,
+            "crecimientoConjunto": 20
+          },
+          "dialogueSummary": "BROOM standing near the glowing flower in the glass sanctuary, looking at it with curious blue-violet eyes.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: Gran Invernadero conservatory with bio-luminescent plants under massive glass arches, pose: [hovering in place, filaments weaving into complex scanning meshes], expression: [beautiful fractal rings of light expanding from the center at high speed], camera type: [CloseUp - movement: slow-in slow-out horizontal truck shot sliding left-to-right, lens: 50mm prime lens, ultra-sharp rendering, depth: selective focus, dramatic falloff], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [gentle organic breathing movement of the glowing core], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars"
+        },
+        {
+          "sceneIndex": 1,
+          "dominantEmotion": "Asombro",
+          "metrics": {
+            "curiosidad": 68,
+            "asombro": 79,
+            "esperanza": 65,
+            "tension": 71,
+            "alegria": 38,
+            "tristeza": 10,
+            "melancolia": 72,
+            "revelacion": 15,
+            "cliffhanger": 21
+          },
+          "characterEmotions": {
+            "nova": {
+              "wonder": 79,
+              "compassion": 45,
+              "curiosity": 68,
+              "cosmicMelancholy": 72
+            },
+            "broom": {
+              "joy": 38,
+              "curiosity": 78,
+              "surprise": 60,
+              "fearOfIsolation": 38
+            }
+          },
+          "relationship": {
+            "confianza": 54,
+            "mentoria": 61,
+            "conexionEmocional": 46,
+            "crecimientoConjunto": 39
+          },
+          "dialogueSummary": "Close up of BROOM's metallic face, eyes blinking in surprise.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: digital grid plane with glowing wireframe mountains on the horizon, pose: [tilting back slightly, scanning light beams projected forward], expression: [brilliant white-cyan core with gold filaments forming a solar flare design], camera type: [ExtremeCloseUp - movement: slow forward dolly tracking shot, gentle rise, lens: 100mm macro lens, revealing microscopic details of energy channels, depth: soft focus glow, ethereal blooming highlights], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [subtle camera tremor simulating a handheld cinema frame], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars"
+        },
+        {
+          "sceneIndex": 2,
+          "dominantEmotion": "Asombro",
+          "metrics": {
+            "curiosidad": 55,
+            "asombro": 95,
+            "esperanza": 78,
+            "tension": 90,
+            "alegria": 25,
+            "tristeza": 20,
+            "melancolia": 79,
+            "revelacion": 30,
+            "cliffhanger": 30
+          },
+          "characterEmotions": {
+            "nova": {
+              "wonder": 95,
+              "compassion": 60,
+              "curiosity": 55,
+              "cosmicMelancholy": 79
+            },
+            "broom": {
+              "joy": 25,
+              "curiosity": 70,
+              "surprise": 70,
+              "fearOfIsolation": 55
+            }
+          },
+          "relationship": {
+            "confianza": 68,
+            "mentoria": 73,
+            "conexionEmocional": 63,
+            "crecimientoConjunto": 57
+          },
+          "dialogueSummary": "NOVA (Luz cian) (Luz cian) floating down to stand beside BROOM, illuminating the glass chamber.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: canyon of glowing minerals under a starry twilight sky, pose: [revolving slowly on its axis, trailing loose tendrils of light], expression: [energy field radiating intense golden rays, filaments shimmering in awe], camera type: [CloseUp - movement: gentle rotational roll camera shift, Dutch angle orientation, lens: 70mm IMAX lens, grand scale definition, depth: selective focus, dramatic falloff], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [micro-movements in the neural filaments pulsing at 2Hz], environment physics: [delicate streams of digital energy drifting in the background, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars"
+        },
+        {
+          "sceneIndex": 3,
+          "dominantEmotion": "Asombro",
+          "metrics": {
+            "curiosidad": 43,
+            "asombro": 79,
+            "esperanza": 87,
+            "tension": 76,
+            "alegria": 13,
+            "tristeza": 30,
+            "melancolia": 58,
+            "revelacion": 55,
+            "cliffhanger": 21
+          },
+          "characterEmotions": {
+            "nova": {
+              "wonder": 79,
+              "compassion": 75,
+              "curiosity": 43,
+              "cosmicMelancholy": 58
+            },
+            "broom": {
+              "joy": 13,
+              "curiosity": 63,
+              "surprise": 60,
+              "fearOfIsolation": 72
+            }
+          },
+          "relationship": {
+            "confianza": 81,
+            "mentoria": 84,
+            "conexionEmocional": 79,
+            "crecimientoConjunto": 76
+          },
+          "dialogueSummary": "Holographic projection showing a mother holding her child in a warm sunset garden.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: cybernetic archive hall with infinite shelves of glowing digital blocks, pose: [hanging suspended, core filaments radiating out like a star burst], expression: [core pulsing in massive synchronized waves of light and color], camera type: [CloseUp - movement: crane shot descending from the ceiling down to floor level, lens: 70mm IMAX lens, grand scale definition, depth: shallow depth of field, soft background bokeh], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [micro-movements in the neural filaments pulsing at 2Hz], environment physics: [sparkling golden micro-fractals drifting like pollen, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars"
+        },
+        {
+          "sceneIndex": 4,
+          "dominantEmotion": "Asombro",
+          "metrics": {
+            "curiosidad": 30,
+            "asombro": 40,
+            "esperanza": 90,
+            "tension": 35,
+            "alegria": 0,
+            "tristeza": 40,
+            "melancolia": 20,
+            "revelacion": 90,
+            "cliffhanger": 95
+          },
+          "characterEmotions": {
+            "nova": {
+              "wonder": 40,
+              "compassion": 90,
+              "curiosity": 30,
+              "cosmicMelancholy": 20
+            },
+            "broom": {
+              "joy": 0,
+              "curiosity": 55,
+              "surprise": 50,
+              "fearOfIsolation": 90
+            }
+          },
+          "relationship": {
+            "confianza": 95,
+            "mentoria": 95,
+            "conexionEmocional": 95,
+            "crecimientoConjunto": 95
+          },
+          "dialogueSummary": "Close up of BROOM's metal hand gently reaching out towards the hologram., glowing golden mouth opening and moving in lip-sync rhythm with voice. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: biomechanical greenhouse dome with mechanical roots wrapping organic flowers, pose: [leaning into the light, core filaments glowing intensely in sequence], expression: [spectacular crown of cyan and gold energy filaments vibrating in pure wonder], camera type: [ExtremeCloseUp - movement: crane shot descending from the ceiling down to floor level, lens: 85mm cinema lens, flattering focal compression, depth: razor-sharp edge-to-edge depth, infinite focal plane], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [dynamic depth of field shifting focus slowly across the scene plane], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars"
+        }
+      ],
+      "optimization": {
+        "lowEmotions": [],
+        "suggestions": [
+          "Sostener un ritmo dinámico en la transición del Clímax."
+        ],
+        "proposedDialogues": [
+          "BROOM: '¿Las estrellas también sueñan, NOVA?'"
+        ],
+        "proposedScenes": [
+          "Escena de interacción directa entre NOVA y BROOM mirando la nebulosa."
+        ]
+      }
+    }
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Shallow depth of field, soft background bokeh",
+    "logline": "Un capítulo existencial de la Temporada 2 de Sagar Animation Studio.",
+    "conflict": "Comprender la paradoja de los sentimientos humanos orgánicos.",
+    "transformational_arc": "De analizar lógicamente a experimentar la emoción pura.",
+    "wow_moment": "Un destello holográfico que cambia la perspectiva del robot."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "6s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "BROOM standing near the glowing flower in the glass sanctuary, looking at it with curious blue-violet eyes.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: Gran Invernadero conservatory with bio-luminescent plants under massive glass arches, pose: [hovering in place, filaments weaving into complex scanning meshes], expression: [beautiful fractal rings of light expanding from the center at high speed], camera type: [CloseUp - movement: slow-in slow-out horizontal truck shot sliding left-to-right, lens: 50mm prime lens, ultra-sharp rendering, depth: selective focus, dramatic falloff], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [gentle organic breathing movement of the glowing core], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars",
+      "audio_design_note": "Quiet drone sound rising slowly. SFX: Volumetric pulse of light. (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.) (Transition: volumetric light flare dissolve, Music: soaring orchestral symphony with cosmic synths)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico.",
+      "directedCamera": {
+        "name": "push in",
+        "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder.",
+        "cameraMovement": "Slow forward dolly tracking shot, gentle rise",
+        "lighting": "35mm anamorphic lens, warm vintage feel",
+        "emotion": "Asombro",
+        "colorGrading": "Shallow depth of field, soft background bokeh",
+        "duration": 6,
+        "prompt_fragment": "35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "lente": "35mm anamorphic lens, warm vintage feel",
+        "movimiento": "Slow forward dolly tracking shot, gentle rise",
+        "profundidad": "Shallow depth of field, soft background bokeh",
+        "duración": 6,
+        "emoción": "Asombro",
+        "movementType": "Inward linear tracking zoom",
+        "zoompanParams": "zoompan=z='zoom+0.002':d=125:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'",
+        "compositionRule": "Symmetric Center Focus"
+      },
+      "lightingStyle": "stark cybernetic cyan glowing neon bars",
+      "musicMood": "soaring orchestral symphony with cosmic synths",
+      "transition": "volumetric light flare dissolve"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "6s",
+      "shot_type": "Close Up",
+      "video_prompt": "Close up of BROOM's metallic face, eyes blinking in surprise.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: digital grid plane with glowing wireframe mountains on the horizon, pose: [tilting back slightly, scanning light beams projected forward], expression: [brilliant white-cyan core with gold filaments forming a solar flare design], camera type: [ExtremeCloseUp - movement: slow forward dolly tracking shot, gentle rise, lens: 100mm macro lens, revealing microscopic details of energy channels, depth: soft focus glow, ethereal blooming highlights], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [subtle camera tremor simulating a handheld cinema frame], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars",
+      "audio_design_note": "BROOM dice con curiosidad: '¿Qué es esta luz que brota de la flor, NOVA?' (SFX: Efecto de viento espacial profundo y drone sutil.) (Transition: volumetric light flare dissolve, Music: soaring orchestral symphony with cosmic synths)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil.",
+      "directedCamera": {
+        "name": "push in",
+        "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder.",
+        "cameraMovement": "Slow forward dolly tracking shot, gentle rise",
+        "lighting": "35mm anamorphic lens, warm vintage feel",
+        "emotion": "Asombro",
+        "colorGrading": "Shallow depth of field, soft background bokeh",
+        "duration": 6,
+        "prompt_fragment": "35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "lente": "35mm anamorphic lens, warm vintage feel",
+        "movimiento": "Slow forward dolly tracking shot, gentle rise",
+        "profundidad": "Shallow depth of field, soft background bokeh",
+        "duración": 6,
+        "emoción": "Asombro",
+        "movementType": "Inward linear tracking zoom",
+        "zoompanParams": "zoompan=z='zoom+0.002':d=125:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'",
+        "compositionRule": "Symmetric Center Focus"
+      },
+      "lightingStyle": "stark cybernetic cyan glowing neon bars",
+      "musicMood": "soaring orchestral symphony with cosmic synths",
+      "transition": "volumetric light flare dissolve"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "6s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA (Luz cian) (Luz cian) floating down to stand beside BROOM, illuminating the glass chamber.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: canyon of glowing minerals under a starry twilight sky, pose: [revolving slowly on its axis, trailing loose tendrils of light], expression: [energy field radiating intense golden rays, filaments shimmering in awe], camera type: [CloseUp - movement: gentle rotational roll camera shift, Dutch angle orientation, lens: 70mm IMAX lens, grand scale definition, depth: selective focus, dramatic falloff], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [micro-movements in the neural filaments pulsing at 2Hz], environment physics: [delicate streams of digital energy drifting in the background, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars",
+      "audio_design_note": "NOVA responde con suavidad: 'Es un recuerdo, BROOM. Algo que los humanos llamaban amor.' (SFX: Efecto de viento espacial profundo y drone sutil.) (Transition: volumetric light flare dissolve, Music: soaring orchestral symphony with cosmic synths)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil.",
+      "directedCamera": {
+        "name": "push in",
+        "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder.",
+        "cameraMovement": "Slow forward dolly tracking shot, gentle rise",
+        "lighting": "35mm anamorphic lens, warm vintage feel",
+        "emotion": "Asombro",
+        "colorGrading": "Shallow depth of field, soft background bokeh",
+        "duration": 6,
+        "prompt_fragment": "35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "lente": "35mm anamorphic lens, warm vintage feel",
+        "movimiento": "Slow forward dolly tracking shot, gentle rise",
+        "profundidad": "Shallow depth of field, soft background bokeh",
+        "duración": 6,
+        "emoción": "Asombro",
+        "movementType": "Inward linear tracking zoom",
+        "zoompanParams": "zoompan=z='zoom+0.002':d=125:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'",
+        "compositionRule": "Symmetric Center Focus"
+      },
+      "lightingStyle": "stark cybernetic cyan glowing neon bars",
+      "musicMood": "soaring orchestral symphony with cosmic synths",
+      "transition": "volumetric light flare dissolve"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "6s",
+      "shot_type": "Medium Shot",
+      "video_prompt": "Holographic projection showing a mother holding her child in a warm sunset garden.. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: cybernetic archive hall with infinite shelves of glowing digital blocks, pose: [hanging suspended, core filaments radiating out like a star burst], expression: [core pulsing in massive synchronized waves of light and color], camera type: [CloseUp - movement: crane shot descending from the ceiling down to floor level, lens: 70mm IMAX lens, grand scale definition, depth: shallow depth of field, soft background bokeh], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [micro-movements in the neural filaments pulsing at 2Hz], environment physics: [sparkling golden micro-fractals drifting like pollen, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars",
+      "audio_design_note": "SFX: Suaves violines y piano. Murmullo cálido de risas lejanas. (SFX: Efecto de viento espacial profundo y drone sutil.) (Transition: volumetric light flare dissolve, Music: soaring orchestral symphony with cosmic synths)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil.",
+      "directedCamera": {
+        "name": "push in",
+        "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder.",
+        "cameraMovement": "Slow forward dolly tracking shot, gentle rise",
+        "lighting": "35mm anamorphic lens, warm vintage feel",
+        "emotion": "Asombro",
+        "colorGrading": "Shallow depth of field, soft background bokeh",
+        "duration": 6,
+        "prompt_fragment": "35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "lente": "35mm anamorphic lens, warm vintage feel",
+        "movimiento": "Slow forward dolly tracking shot, gentle rise",
+        "profundidad": "Shallow depth of field, soft background bokeh",
+        "duración": 6,
+        "emoción": "Asombro",
+        "movementType": "Inward linear tracking zoom",
+        "zoompanParams": "zoompan=z='zoom+0.002':d=125:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'",
+        "compositionRule": "Symmetric Center Focus"
+      },
+      "lightingStyle": "stark cybernetic cyan glowing neon bars",
+      "musicMood": "soaring orchestral symphony with cosmic synths",
+      "transition": "volumetric light flare dissolve"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "6s",
+      "shot_type": "Extreme Close Up",
+      "video_prompt": "Close up of BROOM's metal hand gently reaching out towards the hologram., glowing golden mouth opening and moving in lip-sync rhythm with voice. Cinematic, camera: Slow forward dolly tracking shot, gentle rise, lighting: 35mm anamorphic lens, warm vintage feel, color grade: Shallow depth of field, soft background bokeh. Style: 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, setting: biomechanical greenhouse dome with mechanical roots wrapping organic flowers, pose: [leaning into the light, core filaments glowing intensely in sequence], expression: [spectacular crown of cyan and gold energy filaments vibrating in pure wonder], camera type: [ExtremeCloseUp - movement: crane shot descending from the ceiling down to floor level, lens: 85mm cinema lens, flattering focal compression, depth: razor-sharp edge-to-edge depth, infinite focal plane], performance: [breathing style: [rapid, uneven pulses of golden light, accelerating as interest increases]], [gaze details: [eyes represented by dual golden light points scanning surrounding foliage in wide arc vectors]], [skeletal posture: [floating forward tilt, core filaments leaning in, trailing tendrils behind]], [gesture details: [filaments floating in slow, wave-like loops, waiting patiently]], motion details: [dynamic depth of field shifting focus slowly across the scene plane], environment physics: [volumetric light shafts slowly shifting through floating dust motes, constant fluid motion, no static layers, cinematic animation], lit with 35mm anamorphic lens, warm vintage feel, styled in 35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh, color graded as Shallow depth of field, soft background bokeh, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos, camera: Inward linear tracking zoom, composition: Symmetric Center Focus, lighting: stark cybernetic cyan glowing neon bars",
+      "audio_design_note": "Voiceover de BROOM: 'Sentí un calor extraño en mis circuitos... El abrazo de una madre.' (SFX: Efecto de viento espacial profundo y drone sutil.) (Transition: volumetric light flare dissolve, Music: soaring orchestral symphony with cosmic synths)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil.",
+      "directedCamera": {
+        "name": "push in",
+        "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder.",
+        "cameraMovement": "Slow forward dolly tracking shot, gentle rise",
+        "lighting": "35mm anamorphic lens, warm vintage feel",
+        "emotion": "Asombro",
+        "colorGrading": "Shallow depth of field, soft background bokeh",
+        "duration": 6,
+        "prompt_fragment": "35mm anamorphic lens, warm vintage feel, Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "lente": "35mm anamorphic lens, warm vintage feel",
+        "movimiento": "Slow forward dolly tracking shot, gentle rise",
+        "profundidad": "Shallow depth of field, soft background bokeh",
+        "duración": 6,
+        "emoción": "Asombro",
+        "movementType": "Inward linear tracking zoom",
+        "zoompanParams": "zoompan=z='zoom+0.002':d=125:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'",
+        "compositionRule": "Symmetric Center Focus"
+      },
+      "lightingStyle": "stark cybernetic cyan glowing neon bars",
+      "musicMood": "soaring orchestral symphony with cosmic synths",
+      "transition": "volumetric light flare dissolve"
+    }
+  ]
+}

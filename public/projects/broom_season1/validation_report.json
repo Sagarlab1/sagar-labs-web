@@ -1,0 +1,82 @@
+[
+  {
+    "episode": "S01E01",
+    "status": "PASSED",
+    "yt_size_mb": 11.05,
+    "tk_size_mb": 10.27,
+    "yt_duration": 46.3,
+    "tk_duration": 46.3
+  },
+  {
+    "episode": "S01E02",
+    "status": "PASSED",
+    "yt_size_mb": 10.6,
+    "tk_size_mb": 9.86,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E03",
+    "status": "PASSED",
+    "yt_size_mb": 11.58,
+    "tk_size_mb": 10.8,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E04",
+    "status": "PASSED",
+    "yt_size_mb": 10.96,
+    "tk_size_mb": 10.14,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E05",
+    "status": "PASSED",
+    "yt_size_mb": 11.19,
+    "tk_size_mb": 10.36,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E06",
+    "status": "PASSED",
+    "yt_size_mb": 10.58,
+    "tk_size_mb": 9.85,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E07",
+    "status": "PASSED",
+    "yt_size_mb": 11.57,
+    "tk_size_mb": 10.79,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E08",
+    "status": "PASSED",
+    "yt_size_mb": 10.96,
+    "tk_size_mb": 10.14,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E09",
+    "status": "PASSED",
+    "yt_size_mb": 11.2,
+    "tk_size_mb": 10.38,
+    "yt_duration": 45.0,
+    "tk_duration": 45.0
+  },
+  {
+    "episode": "S01E10",
+    "status": "PASSED",
+    "yt_size_mb": 10.63,
+    "tk_size_mb": 9.9,
+    "yt_duration": 45.9,
+    "tk_duration": 45.9
+  }
+]

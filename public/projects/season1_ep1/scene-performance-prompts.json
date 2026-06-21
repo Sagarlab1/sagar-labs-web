@@ -1,0 +1,58 @@
+{
+  "scenes": [
+    {
+      "scene_id": "SCENE_01",
+      "title": "NOVA despierta",
+      "before": {
+        "visual_prompt": "NOVA, a glowing cyan digital light entity with golden neural filaments, continues its path.",
+        "motion_prompt": "soft character-driven pan",
+        "score": 72.0
+      },
+      "after": {
+        "visual_prompt": "NOVA (Luz cian) as a glowing cyan digital light entity with golden neural filaments, floating with a quiet, contemplative vertical bobbing, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos",
+        "motion_prompt": "Slow forward dolly tracking shot, gentle rise, Shallow depth of field, soft background bokeh",
+        "camera_improvement": "Upgrade from generic pan to Pixar Wonder dolly tracking + gentle rise anamorphic 35mm lens, yielding 3D depth and cinematic layers.",
+        "lighting_improvement": "Switched from flat global lighting to 'Wonder' preset: vibrant primary color separation, warm sunset shafts filtering through greenhouse glass arches.",
+        "performance_improvement": "Microexpression: eyes widening, glowing points intensifying. Gaze: focused tracking on environment. Posture: balanced floating inclination. Gesture: cautious filament expansion.",
+        "score": 93.5,
+        "reason_of_improvement": "Deserialization of Character Bible V3 constraints into the visual prompt fixes continuity; the Cinematic Lighting Engine creates realistic solar light shafts, boosting the visual score by 21.5 points."
+      }
+    },
+    {
+      "scene_id": "SCENE_02",
+      "title": "NOVA observa la humanidad",
+      "before": {
+        "visual_prompt": "Close up of NOVA's core glowing intensely, golden data streams flowing.",
+        "motion_prompt": "soft character-driven pan",
+        "score": 68.0
+      },
+      "after": {
+        "visual_prompt": "Close up of NOVA (Luz cian)'s core glowing intensely, golden data streams flowing, reflecting silhouettes of ancient human archives and structures, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos",
+        "motion_prompt": "Extreme Close Up (ECU), portrait prime lens, micro-panning tracking core pulse",
+        "camera_improvement": "Upgrade to Emotional Close Up 85mm prime lens with extreme shallow depth of field, locking the focus onto the core reflections.",
+        "lighting_improvement": "Switched to 'Discovery' preset: cool cyan shadows mixed with directional key rays to create high readability of reflective surfaces.",
+        "performance_improvement": "Microexpression: core pulsing rapidly in golden-cyan patterns. Gaze: scanning the historical projection. Posture: hovering forward in deep focus.",
+        "score": 91.0,
+        "reason_of_improvement": "Inclusion of ancient archives in reflections adds dramatic irony; micro-panning matches the core's frequency, boosting the composition and readability scores by 23 points."
+      }
+    },
+    {
+      "scene_id": "SCENE_03",
+      "title": "NOVA siente su primera emoción",
+      "before": {
+        "visual_prompt": "NOVA extending cyan light filaments to touch the organic sprout.",
+        "motion_prompt": "soft character-driven pan",
+        "score": 70.0
+      },
+      "after": {
+        "visual_prompt": "NOVA (Luz cian) extending cyan light filaments to touch the delicate organic sprout with golden light outlines, setting: Gran Invernadero, physics: Gravedad cuántica y cuasicristales interactivos",
+        "motion_prompt": "Slow push-in tracking physical contact, 50mm anamorphic split-diopter cinematic look",
+        "camera_improvement": "Upgrade to Intimate 50mm anamorphic shot, focus pulling precisely as the light filament tip connects with the organic leaf.",
+        "lighting_improvement": "Switched to 'Spiritual Awakening' preset: dreamy low-contrast highlights, iridescent golden-cyan wrap-around glow, and warm ambient rebound.",
+        "performance_improvement": "Microexpression: gold and cyan filament channels synchronizing in warm resonance. Gaze: unwavering focus on the contact point. Gesture: delicate contact with single filament tip.",
+        "score": 94.2,
+        "reason_of_improvement": "Enforcing the 'Spiritual Awakening' lighting preset wraps the character and sprout in a shared glow, resolving the separation of elements and raising the beauty score by 24.2 points."
+      }
+    }
+  ]
+}

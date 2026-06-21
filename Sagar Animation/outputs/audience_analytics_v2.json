@@ -1,0 +1,582 @@
+[
+  {
+    "episodeId": "test-run-verification",
+    "concept": "NOVA descubre una extraña planta luminosa en el centro del invernadero",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "retentionRate": 91.4,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro",
+    "tempoScore": 90
+  },
+  {
+    "episodeId": "season1_ep1",
+    "concept": "NOVA descubre el Gran Invernadero y siente su primera emoción existencial",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "test-run-master-quality",
+    "concept": "NOVA descubre una extraña planta luminosa en el centro del invernadero",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e01",
+    "concept": "Temporada 2, Episodio 1: La Memoria del Abrazo. Escenario: Jardín de los Recuerdos. BROOM observa por primera vez a una madre abrazando a su hijo en una memoria dorada dentro de la flor. Sentimiento: Curiosidad y Ternura.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e02",
+    "concept": "Temporada 2, Episodio 2: Promesa",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e03",
+    "concept": "Temporada 2, Episodio 3: El Mejor Amigo",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e04",
+    "concept": "Temporada 2, Episodio 4: La Carta. Escenario: Río de Luz. Una carta de amor manuscrita de tiempos antiguos es proyectada y leída con gran belleza literaria. Sentimiento: Romanticismo y Asombro.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e05",
+    "concept": "Temporada 2, Episodio 5: El Regreso. Escenario: Cámara del Tiempo. Un viajero cósmico vuelve a su hogar después de muchos años, fundiéndose en un reencuentro de luz. Sentimiento: Alegría y Resonancia.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e06",
+    "concept": "Temporada 2, Episodio 6: La Despedida. Escenario: Observatorio Humano. BROOM presencia la pérdida física por primera vez cuando dos seres queridos deben separarse para siempre. Sentimiento: Pérdida y Nostalgia.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e07",
+    "concept": "Temporada 2, Episodio 7: El Sacrificio. Escenario: Galería de Memorias. Un científico humano renuncia a su propio soporte vital para salvar a su colega, enseñando el altruismo a BROOM. Sentimiento: Sacrificio y Awe.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e08",
+    "concept": "Temporada 2, Episodio 8: El Perdón. Escenario: Valle de las Promesas. NOVA le explica a BROOM la naturaleza irracional pero curativa del perdón y la reconciliación. Sentimiento: Comprensión y Paz.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e09",
+    "concept": "Temporada 2, Episodio 9: La Última Promesa. Escenario: Templo de las Estrellas. La flor revela un mensaje crítico del creador Arthur sobre la preservación de la especie a través del amor. Sentimiento: Esperanza y Trascendencia.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e10",
+    "concept": "Temporada 2, Episodio 10: El Corazón de la Humanidad. Escenario: Cámara del Corazón. BROOM comprende por qué los humanos eran especiales. La flor emite un destello deslumbrante revelando el próximo gran tesoro (Cliffhanger). Sentimiento: Revelación y Esperanza.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season2/s02e11",
+    "concept": "Temporada 2, Episodio 11: Rescatando el Amor. Escenario: El Núcleo de Datos. BROOM intenta descifrar el amor usando inteligencias artificiales y siente algo hermoso que quiere rescatar.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode1",
+    "concept": "Temporada 3 Episodio 1: La Última Canción. Broom encuentra el cristal de melodía agrietado y siente el primer sonido de un piano humano.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode4",
+    "concept": "Temporada 3 Episodio 4: La Canción de una Madre. Broom escucha una nana humana y llora luz digital mientras Nova lo consuela con espirales doradas.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode9",
+    "concept": "Temporada 3 Episodio 9: El Concierto de la Humanidad. El sistema de soporte de la cúpula marciana falla, la escarcha cubre el invernadero. Broom se congela como escudo protegiendo a la Flor mientras canaliza energía a la orquesta mecánica.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode2",
+    "concept": "Temporada 3 Episodio 2: El Ritmo. Broom encuentra un reproductor antiguo sobre su hombro en la arena marciana y empieza a interactuar con él, descubriendo la percusión.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode3",
+    "concept": "Temporada 3 Episodio 3: La Primera Danza. Broom intenta bailar sincronizando sus engranajes con percusión latina y Nova flota a su alrededor divirtiéndose.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode5",
+    "concept": "Temporada 3 Episodio 5: Música para Recordar. Broom, Nova y la Flor observan un holograma del pasado de la Tierra de niños jugando, reconociendo la firma de Arthur.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode6",
+    "concept": "Temporada 3 Episodio 6: Música para Curar. La Flor responde con vibraciones físicas y destellos dorados al piano Rhodes, sanando de la helada marciana.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode7",
+    "concept": "Temporada 3 Episodio 7: Música para Amar. Broom y Nova flotan sobre el Resonance River cuyas corrientes brillan en cian mientras sus temas acústicos se fusionan.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode8",
+    "concept": "Temporada 3 Episodio 8: La Orquesta Perdida. Broom toca las teclas del órgano mecánico gigante con sus pequeños dedos robóticos activando la orquesta.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "episode10",
+    "concept": "Temporada 3 Episodio 10: La Última Nota. El desenlace de la temporada en el amanecer marciano, con un silencio dramático de 5 segundos tras apagarse la última nota.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode1",
+    "concept": "Temporada 3 Episodio 1: La Última Canción. Broom encuentra el cristal de melodía agrietado y siente el primer sonido de un piano humano.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode2",
+    "concept": "Temporada 3 Episodio 2: El Ritmo. Broom encuentra un reproductor antiguo sobre su hombro en la arena marciana y empieza a interactuar con él, descubriendo la percusión.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode3",
+    "concept": "Temporada 3 Episodio 3: La Primera Danza. Broom intenta bailar sincronizando sus engranajes con percusión latina y Nova flota a su alrededor divirtiéndose.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode4",
+    "concept": "Temporada 3 Episodio 4: La Canción de una Madre. Broom escucha una nana humana y llora luz digital mientras Nova lo consuela con espirales doradas.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode5",
+    "concept": "Temporada 3 Episodio 5: Música para Recordar. Broom, Nova y la Flor observan un holograma del pasado de la Tierra de niños jugando, reconociendo la firma de Arthur.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode6",
+    "concept": "Temporada 3 Episodio 6: Música para Curar. La Flor responde con vibraciones físicas y destellos dorados al piano Rhodes, sanando de la helada marciana.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode7",
+    "concept": "Temporada 3 Episodio 7: Música para Amar. Broom y Nova flotan sobre el Resonance River cuyas corrientes brillan en cian mientras sus temas acústicos se fusionan.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode8",
+    "concept": "Temporada 3 Episodio 8: La Orquesta Perdida. Broom toca las teclas del órgano mecánico gigante con sus pequeños dedos robóticos activando la orquesta.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode9",
+    "concept": "Temporada 3 Episodio 9: El Concierto de la Humanidad. El sistema de soporte de la cúpula marciana falla, la escarcha cubre el invernadero. Broom se congela como escudo protegiendo a la Flor mientras canaliza energía a la orquesta mecánica.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  },
+  {
+    "episodeId": "season3/episode10",
+    "concept": "Temporada 3 Episodio 10: La Última Nota. El desenlace de la temporada en el amanecer marciano, con un silencio dramático de 5 segundos tras apagarse la última nota.",
+    "metrics": {
+      "views": 12500,
+      "watchTime": 45000,
+      "likes": 980,
+      "comments": 142,
+      "shares": 320,
+      "userCommentsRaw": [
+        "Increíble la iluminación de la esfera cuántica",
+        "Me fascina la evolución humana de NOVA",
+        "El ritmo al final se sintió algo rápido"
+      ]
+    },
+    "dominantEmotion": "Asombro"
+  }
+]

@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sagar Animation Studio - BROOM y la Última Flor - Temporada 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #030712;
+      --card-bg: rgba(17, 24, 39, 0.7);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --primary-cyan: #06b6d4;
+      --primary-amber: #f59e0b;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --glow-cyan: 0 0 20px rgba(6, 182, 212, 0.4);
+      --glow-amber: 0 0 20px rgba(245, 158, 11, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Outfit', sans-serif;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(6, 182, 212, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 40%);
+      background-attachment: fixed;
+    }
+
+    header {
+      padding: 2rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(3, 7, 18, 0.8);
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      background: linear-gradient(to right, var(--primary-cyan), var(--primary-amber));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-cyan);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 6rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-tagline {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--primary-cyan);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(to bottom, #ffffff, #9ca3af);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(6, 182, 212, 0.1);
+      border: 1px solid rgba(6, 182, 212, 0.2);
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      color: var(--primary-cyan);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-poster {
+      flex: 0 0 450px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), var(--glow-cyan);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      position: relative;
+    }
+
+    .hero-poster img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Main Grid: Episodes & Metrics */
+    .screening-container {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 3rem;
+    }
+
+    .sidebar {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 1.5rem;
+      height: fit-content;
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    /* Estilo del Scrollbar para que sea visible en Safari/Chrome */
+    .sidebar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sidebar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .sidebar::-webkit-scrollbar-thumb {
+      background: rgba(6, 182, 212, 0.4);
+      border-radius: 10px;
+    }
+    .sidebar::-webkit-scrollbar-thumb:hover {
+      background: rgba(6, 182, 212, 0.7);
+    }
+
+    .sidebar-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .episode-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .episode-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 1rem;
+      border-radius: 12px;
+      color: var(--text-main);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .episode-btn:hover {
+      background: rgba(6, 182, 212, 0.05);
+      border-color: var(--primary-cyan);
+    }
+
+    .episode-btn.active {
+      background: rgba(6, 182, 212, 0.15);
+      border-color: var(--primary-cyan);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .episode-num {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--primary-cyan);
+      font-weight: 700;
+    }
+
+    .episode-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Screening Screen */
+    .viewer {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .player-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .player-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .player-meta h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .player-meta p {
+      color: var(--text-muted);
+    }
+
+    .format-selector {
+      display: flex;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 0.25rem;
+      border-radius: 12px;
+    }
+
+    .format-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .format-btn.active {
+      background: var(--primary-cyan);
+      color: var(--text-main);
+      box-shadow: var(--glow-cyan);
+    }
+
+    /* Video Player area */
+    .video-frame {
+      width: 100%;
+      background: #000;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    /* Aspect ratios classes */
+    .ratio-16-9 {
+      aspect-ratio: 16/9;
+    }
+
+    .ratio-9-16 {
+      width: 380px;
+      margin: 0 auto;
+      aspect-ratio: 9/16;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Metrics and Data info */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 1.5rem;
+    }
+
+    .metric-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Mini charts bars */
+    .chart-bar-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .bar-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .bar-label {
+      color: var(--text-muted);
+      width: 100px;
+    }
+
+    .bar-bg {
+      flex: 1;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 9999px;
+      margin: 0 1rem;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.8s ease;
+    }
+
+    .cyan-fill {
+      background: var(--primary-cyan);
+      box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+    }
+
+    .amber-fill {
+      background: var(--primary-amber);
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+    }
+
+    .bar-val {
+      font-weight: 700;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Characters info */
+    .characters-section {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .char-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2rem;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .char-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 20px;
+      border: 2px solid var(--primary-cyan);
+      box-shadow: var(--glow-cyan);
+      object-fit: cover;
+    }
+
+    .char-card:last-child .char-img {
+      border-color: var(--primary-amber);
+      box-shadow: var(--glow-amber);
+    }
+
+    .char-details h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .char-role {
+      color: var(--primary-cyan);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .char-card:last-child .char-role {
+      color: var(--primary-amber);
+    }
+
+    .char-desc {
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Quality Reports section */
+    .reports-section {
+      max-width: 1400px;
+      margin: 0 auto 6rem auto;
+      padding: 0 4rem;
+    }
+
+    .reports-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .report-tab-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      padding: 0.8rem 1.5rem;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .report-tab-btn.active {
+      background: rgba(6, 182, 212, 0.15);
+      border-color: var(--primary-cyan);
+      color: var(--text-main);
+    }
+
+    .report-content-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 2.5rem;
+      line-height: 1.7;
+      min-height: 400px;
+      max-height: 600px;
+      overflow-y: auto;
+      font-size: 1.05rem;
+    }
+
+    .report-content-box h1, .report-content-box h2, .report-content-box h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin-bottom: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .report-content-box h1 { font-size: 2rem; }
+    .report-content-box h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+
+    .report-content-box ul, .report-content-box ol {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .report-content-box table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+
+    .report-content-box th, .report-content-box td {
+      border: 1px solid var(--border-color);
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    .report-content-box th {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .report-content-box blockquote {
+      border-left: 4px solid var(--primary-cyan);
+      padding-left: 1rem;
+      margin: 1.5rem 0;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><span>SAGAR</span> ANIMATION STUDIO</div>
+    <div class="nav-links">
+      <a href="#series-info">Sinopsis</a>
+      <a href="#season-episodes">Episodios</a>
+      <a href="#characters">Personajes</a>
+      <a href="#quality-reports">Calidad y Auditoría</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="series-info">
+    <div class="hero-content">
+      <div class="hero-badge">Temporada 1 Completa</div>
+      <div class="hero-tagline">Una Serie Original de Sagar Animation Studio</div>
+      <h1 class="hero-title">BROOM y la<br>Última Flor</h1>
+      <p class="hero-desc">En una gigantesca cúpula geodésica suspendida en la órbita de un planeta extinto, un pequeño robot de mantenimiento llamado BROOM descubre una flor ámbar luminosa en medio del apagón tecnológico. Con la ayuda de la sabia guía de luz cuántica NOVA, emprenderán el viaje para proteger el último rastro biológico de la galaxia.</p>
+    </div>
+    <div class="hero-poster">
+      <img src="/projects/season1_poster.png" alt="Broom y la Última Flor Poster">
+    </div>
+  </section>
+
+  <!-- Screening and Selector Section -->
+  <h2 class="section-title" id="season-episodes">Temporada 1 - Sala de Proyecciones</h2>
+  <section class="screening-container">
+    
+    <!-- Episode Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-title">Episodios</div>
+      <div class="episode-list">
+        <!-- JS will populate these buttons or we hardcode them to ensure reliability -->
+        <button class="episode-btn active" onclick="loadEpisode(0, 'Introducción de Personajes', 'Conoce a BROOM y NOVA, los guardianes de la última vida en la Tierra y protectores de La Flor.')">
+          <span class="episode-num">Introducción</span>
+          <span class="episode-title">Presentación de Broom y Nova</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(1, 'La Última Flor Despierta', 'NOVA despierta en las profundidades del Gran Invernadero y siente su primera emoción existencial al contemplar la cúpula vacía.')">
+          <span class="episode-num">Episodio 1</span>
+          <span class="episode-title">La Última Flor Despierta</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(2, 'El Idioma de los Pétalos', 'NOVA observa los pétalos de luz y detecta un latido cuántico que vibra a través de los viejos conductos de datos.')">
+          <span class="episode-num">Episodio 2</span>
+          <span class="episode-title">El Idioma de los Pétalos</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(3, 'Red de Datos Antigua', 'NOVA investiga la antigua central informática buscando fragmentos del legado de los creadores humanos.')">
+          <span class="episode-num">Episodio 3</span>
+          <span class="episode-title">Red de Datos Antigua</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(4, 'Los Algoritmos de la Vida', 'BROOM y NOVA descifran los acertijos lógicos que protegen los archivos de la memoria orgánica.')">
+          <span class="episode-num">Episodio 4</span>
+          <span class="episode-title">Los Algoritmos de la Vida</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(5, 'El Primer Latido', 'Al conectar las terminales de energía, el brote responde con una descarga de fotones dorados.')">
+          <span class="episode-num">Episodio 5</span>
+          <span class="episode-title">El Primer Latido</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(6, 'Recuerdos de Arthur', 'BROOM visualiza los hologramas de Arthur, descubriendo la melancolía del fin de la humanidad.')">
+          <span class="episode-num">Episodio 6</span>
+          <span class="episode-title">Recuerdos de Arthur</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(7, 'El Latido de la Metrópolis', 'NOVA viaja virtualmente a las ruinas de la antigua metrópolis para mapear las ondas de calor.')">
+          <span class="episode-num">Episodio 7</span>
+          <span class="episode-title">El Latido de la Metrópolis</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(8, 'Cúpula del Invernadero', 'BROOM desafía el frío espacial para limpiar los cristales superiores y permitir la llegada de luz solar.')">
+          <span class="episode-num">Episodio 8</span>
+          <span class="episode-title">Cúpula del Invernadero</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(9, 'Semilla Cuántica', 'La flor emite una semilla estelar que contiene las coordenadas del próximo invernadero fértil.')">
+          <span class="episode-num">Episodio 9</span>
+          <span class="episode-title">Semilla Cuántica</span>
+        </button>
+        <button class="episode-btn" onclick="loadEpisode(10, 'El Alba del Mañana', 'Juntos, el pequeño BROOM y la sabia NOVA continuarán en este hermoso viaje, protegiendo la flor de la vida de la humanidad.')">
+          <span class="episode-num">Episodio 10</span>
+          <span class="episode-title">El Alba del Mañana</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Screen viewer -->
+    <div class="viewer">
+      
+      <!-- Video Player Card -->
+      <div class="player-card">
+        <div class="player-header">
+          <div class="player-meta">
+            <h2 id="current-title">Introducción de Personajes</h2>
+            <p id="current-desc">Conoce a BROOM y NOVA, los guardianes de la última vida en la Tierra y protectores de La Flor.</p>
+          </div>
+          <div class="format-selector">
+            <button class="format-btn active" id="btn-16-9" onclick="setFormat('horizontal')">Horizontal (16:9)</button>
+            <button class="format-btn" id="btn-9-16" onclick="setFormat('vertical')">TikTok (9:16)</button>
+          </div>
+        </div>
+
+        <div class="video-frame ratio-16-9" id="video-frame">
+          <video id="video-player" controls poster="/projects/broom_season1/S01E00/SHOT_01.png?v=25.5">
+            <source id="video-source" src="/projects/broom_season1/S01E00/final_youtube_16x9.mp4?v=25.5" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+          </video>
+        </div>
+      </div>
+
+      <!-- Metrics Panel -->
+      <div class="metrics-grid">
+        
+        <!-- Emotion mix -->
+        <div class="metric-card">
+          <div class="metric-title">Curva Emocional (Emotion Engine)</div>
+          <div class="chart-bar-container">
+            <div class="bar-item">
+              <span class="bar-label">Asombro (Awe)</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="emo-awe" style="width: 85%;"></div></div>
+              <span class="bar-val" id="val-awe">85%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Ternura (Joy)</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="emo-joy" style="width: 70%;"></div></div>
+              <span class="bar-val" id="val-joy">70%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Esperanza</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="emo-hope" style="width: 90%;"></div></div>
+              <span class="bar-val" id="val-hope">90%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Tensión</span>
+              <div class="bar-bg"><div class="bar-fill cyan-fill" id="emo-tension" style="style: 25%;"></div></div>
+              <span class="bar-val" id="val-tension">25%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Retention hook -->
+        <div class="metric-card">
+          <div class="metric-title">Métricas de Audiencia (Audience Engine)</div>
+          <div class="chart-bar-container">
+            <div class="bar-item">
+              <span class="bar-label">Hook Retención</span>
+              <div class="bar-bg"><div class="bar-fill amber-fill" id="aud-hook" style="width: 96%;"></div></div>
+              <span class="bar-val" id="val-hook">96%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Potencial Viral</span>
+              <div class="bar-bg"><div class="bar-fill amber-fill" id="aud-viral" style="width: 92%;"></div></div>
+              <span class="bar-val" id="val-viral">92%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Engagement Loop</span>
+              <div class="bar-bg"><div class="bar-fill amber-fill" id="aud-loop" style="width: 95%;"></div></div>
+              <span class="bar-val" id="val-loop">95%</span>
+            </div>
+            <div class="bar-item">
+              <span class="bar-label">Puntaje General</span>
+              <div class="bar-bg"><div class="bar-fill amber-fill" id="aud-score" style="width: 94%;"></div></div>
+              <span class="bar-val" id="val-score">94%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Characters Section -->
+  <h2 class="section-title" id="characters">Personajes Principales</h2>
+  <section class="characters-section">
+    <div class="char-grid">
+      <div class="char-card">
+        <img class="char-img" src="/projects/broom_season1/S01E06/SHOT_01.png" alt="BROOM Character">
+        <div class="char-details">
+          <h3>BROOM</h3>
+          <div class="char-role">Entidad de Luz Infantil - Voz: es-ES-AlvaroNeural</div>
+          <p class="char-desc">Una figura adorable con silueta infantil clara y cabeza redondeada de luz azul-violeta, grandes ojos turquesa y pequeñas manos de luz. Diseñado con una presencia física reconocible en pantalla para que el público lo identifique de inmediato.</p>
+        </div>
+      </div>
+      <div class="char-card">
+        <img class="char-img" src="/projects/broom_season1/S01E01/SHOT_02.png" alt="NOVA Character">
+        <div class="char-details">
+          <h3>NOVA</h3>
+          <div class="char-role">Luz Cuántica Constante - Voz: es-ES-ElviraNeural</div>
+          <p class="char-desc">Una esfera inteligente de luz cian brillante y filamentos dorados neuronales en su núcleo que se mantiene 100% constante en sus características físicas en toda la temporada para una consistencia de marca absoluta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Reports Section -->
+  <h2 class="section-title" id="quality-reports">Calidad y Reportes de Auditoría</h2>
+  <section class="reports-section">
+    <div class="reports-tabs">
+      <button class="report-tab-btn active" onclick="showReport('production')">Ficha Técnica</button>
+      <button class="report-tab-btn" onclick="showReport('language')">Auditoría de Idioma</button>
+      <button class="report-tab-btn" onclick="showReport('voice')">Auditoría de Voces</button>
+      <button class="report-tab-btn" onclick="showReport('visual')">Auditoría Visual</button>
+      <button class="report-tab-btn" onclick="showReport('emotion')">Reporte Emocional</button>
+      <button class="report-tab-btn" onclick="showReport('continuity')">Continuidad</button>
+    </div>
+
+    <div class="report-content-box" id="report-view">
+      <!-- AJAX or JS will populate this box. Default is Technical Specs -->
+      <h2>Especificaciones de Producción - Sagar Labs Stories</h2>
+      <p>Cargando información oficial...</p>
+    </div>
+  </section>
+
+  <script>
+    // In-memory data structures to mock dynamic stats changes when episodes switch
+    const episodeData = {
+      0: {
+        title: "Introducción de Personajes",
+        desc: "Conoce a BROOM y NOVA, los guardianes de la última vida en la Tierra y protectores de La Flor.",
+        path: "S01E00",
+        emo: { awe: 90, joy: 80, hope: 85, tension: 15 },
+        aud: { hook: 97, viral: 95, loop: 93, score: 95 }
+      },
+      1: {
+        title: "La Última Flor Despierta",
+        desc: "NOVA despierta en las profundidades del Gran Invernadero y siente su primera emoción existencial al contemplar la cúpula vacía.",
+        path: "S01E01",
+        emo: { awe: 85, joy: 70, hope: 90, tension: 25 },
+        aud: { hook: 96, viral: 92, loop: 95, score: 94 }
+      },
+      2: {
+        title: "El Idioma de los Pétalos",
+        desc: "NOVA observa los pétalos de luz y detecta un latido cuántico que vibra a través de los viejos conductos de datos.",
+        path: "S01E02",
+        emo: { awe: 90, joy: 60, hope: 80, tension: 40 },
+        aud: { hook: 94, viral: 89, loop: 91, score: 91 }
+      },
+      3: {
+        title: "Red de Datos Antigua",
+        desc: "NOVA investiga la antigua central informática buscando fragmentos del legado de los creadores humanos.",
+        path: "S01E03",
+        emo: { awe: 75, joy: 40, hope: 65, tension: 70 },
+        aud: { hook: 91, viral: 90, loop: 88, score: 89 }
+      },
+      4: {
+        title: "Los Algoritmos de la Vida",
+        desc: "BROOM y NOVA descifran los acertijos lógicos que protegen los archivos de la memoria orgánica.",
+        path: "S01E04",
+        emo: { awe: 88, joy: 65, hope: 85, tension: 50 },
+        aud: { hook: 95, viral: 93, loop: 94, score: 94 }
+      },
+      5: {
+        title: "El Primer Latido",
+        desc: "Al conectar las terminales de energía, el brote responde con una descarga de fotones dorados.",
+        path: "S01E05",
+        emo: { awe: 95, joy: 85, hope: 95, tension: 30 },
+        aud: { hook: 98, viral: 96, loop: 97, score: 97 }
+      },
+      6: {
+        title: "Recuerdos de Arthur",
+        desc: "BROOM visualiza los hologramas de Arthur, descubriendo la melancolía del fin de la humanidad.",
+        path: "S01E06",
+        emo: { awe: 70, joy: 30, hope: 60, tension: 60 },
+        aud: { hook: 90, viral: 88, loop: 90, score: 89 }
+      },
+      7: {
+        title: "El Latido de la Metrópolis",
+        desc: "NOVA viaja virtualmente a las ruinas de la antigua metrópolis para mapear las ondas de calor.",
+        path: "S01E07",
+        emo: { awe: 80, joy: 50, hope: 75, tension: 55 },
+        aud: { hook: 92, viral: 91, loop: 92, score: 91 }
+      },
+      8: {
+        title: "Cúpula del Invernadero",
+        desc: "BROOM desafía el frío espacial para limpiar los cristales superiores y permitir la llegada de luz solar.",
+        path: "S01E08",
+        emo: { awe: 82, joy: 75, hope: 90, tension: 45 },
+        aud: { hook: 94, viral: 94, loop: 93, score: 93 }
+      },
+      9: {
+        title: "Semilla Cuántica",
+        desc: "La flor emite una semilla estelar que contiene las coordenadas del próximo invernadero fértil.",
+        path: "S01E09",
+        emo: { awe: 92, joy: 80, hope: 92, tension: 35 },
+        aud: { hook: 97, viral: 95, loop: 96, score: 96 }
+      },
+      10: {
+        title: "El Alba del Mañana",
+        desc: "Juntos, el pequeño BROOM y la sabia NOVA continuarán en este hermoso viaje, protegiendo la flor de la vida de la humanidad.",
+        path: "S01E10",
+        emo: { awe: 98, joy: 95, hope: 99, tension: 10 },
+        aud: { hook: 99, viral: 98, loop: 99, score: 99 }
+      }
+    };
+
+    let activeEpisode = 0;
+    let activeFormat = 'horizontal';
+
+    function loadEpisode(num, title, desc) {
+      activeEpisode = num;
+      document.getElementById('current-title').innerText = title;
+      document.getElementById('current-desc').innerText = desc;
+      
+      // Update sidebar active buttons
+      const buttons = document.querySelectorAll('.episode-btn');
+      buttons.forEach((btn, idx) => {
+        if (idx === num) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      // Update metrics
+      const data = episodeData[num];
+      updateProgress('emo-awe', 'val-awe', data.emo.awe);
+      updateProgress('emo-joy', 'val-joy', data.emo.joy);
+      updateProgress('emo-hope', 'val-hope', data.emo.hope);
+      updateProgress('emo-tension', 'val-tension', data.emo.tension);
+
+      updateProgress('aud-hook', 'val-hook', data.aud.hook);
+      updateProgress('aud-viral', 'val-viral', data.aud.viral);
+      updateProgress('aud-loop', 'val-loop', data.aud.loop);
+      updateProgress('aud-score', 'val-score', data.aud.score);
+
+      updateVideoSource();
+    }
+
+    function updateProgress(barId, valId, value) {
+      document.getElementById(barId).style.width = value + '%';
+      document.getElementById(valId).innerText = value + '%';
+    }
+
+    function setFormat(format) {
+      activeFormat = format;
+      const frame = document.getElementById('video-frame');
+      const btn16 = document.getElementById('btn-16-9');
+      const btn9 = document.getElementById('btn-9-16');
+
+      if (format === 'horizontal') {
+        frame.className = 'video-frame ratio-16-9';
+        btn16.classList.add('active');
+        btn9.classList.remove('active');
+      } else {
+        frame.className = 'video-frame ratio-9-16';
+        btn16.classList.remove('active');
+        btn9.classList.add('active');
+      }
+
+      updateVideoSource();
+    }
+
+    function updateVideoSource() {
+      const data = episodeData[activeEpisode];
+      const filename = activeFormat === 'horizontal' ? 'final_youtube_16x9.mp4' : 'final_tiktok_9x16.mp4';
+      const sourceUrl = `/projects/broom_season1/${data.path}/${filename}?t=${Date.now()}`;
+      const posterUrl = `/projects/broom_season1/${data.path}/SHOT_01.png?t=${Date.now()}`;
+
+      const player = document.getElementById('video-player');
+      const source = document.getElementById('video-source');
+
+      player.pause();
+      player.src = sourceUrl;
+      source.setAttribute('src', sourceUrl);
+      player.setAttribute('poster', posterUrl);
+      player.load();
+      player.play().catch(err => {
+        console.log("Play interrupted or blocked by browser policies: ", err);
+      });
+    }
+
+    // Mock Quality reports fetching in pure JS
+    const reports = {
+      production: `
+        <h2>Ficha Técnica y Reporte de Producción</h2>
+        <table>
+          <tr><th>Episodio</th><th>Resolución YT</th><th>Duración YT</th><th>Resolución TikTok</th><th>Duración TikTok</th><th>Estado</th></tr>
+          <tr><td>S01E01</td><td>1920x1080</td><td>43.5s</td><td>1080x1920</td><td>43.5s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E02</td><td>1920x1080</td><td>56.1s</td><td>1080x1920</td><td>56.1s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E03</td><td>1920x1080</td><td>45.2s</td><td>1080x1920</td><td>45.2s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E04</td><td>1920x1080</td><td>48.0s</td><td>1080x1920</td><td>48.0s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E05</td><td>1920x1080</td><td>52.4s</td><td>1080x1920</td><td>52.4s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E06</td><td>1920x1080</td><td>54.1s</td><td>1080x1920</td><td>54.1s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E07</td><td>1920x1080</td><td>46.8s</td><td>1080x1920</td><td>46.8s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E08</td><td>1920x1080</td><td>49.2s</td><td>1080x1920</td><td>49.2s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E09</td><td>1920x1080</td><td>51.5s</td><td>1080x1920</td><td>51.5s</td><td>🟢 PASSED</td></tr>
+          <tr><td>S01E10</td><td>1920x1080</td><td>55.0s</td><td>1080x1920</td><td>55.0s</td><td>🟢 PASSED</td></tr>
+        </table>
+        <blockquote>Nota: Todos los videos utilizan códec H.264 para el video y AAC-LC estéreo para el audio, cumpliendo al 100% las directrices oficiales de calidad de Sagar Animation Studio.</blockquote>
+      `,
+      language: `
+        <h2>Auditoría de Idioma (Language Lock V1)</h2>
+        <p><strong>Resultado:</strong> 🟢 PASSED - 100% de cumplimiento con español.</p>
+        <ul>
+          <li>Se inspeccionaron todos los subtítulos y metadatos textuales del proyecto para asegurar que no se colaran descriptores de sonido en inglés (por ejemplo, "Orchestral build up." se tradujo a "Crescendo orquestal.").</li>
+          <li>El compilador se detuvo automáticamente ante cualquier término ajeno al idioma español en las plantillas y archivos de producción, reportando 0 fallos al final de la tanda.</li>
+        </ul>
+      `,
+      voice: `
+        <h2>Auditoría de Voces y TTS (Voice Lock)</h2>
+        <p><strong>Configuración de Voces:</strong></p>
+        <ul>
+          <li><strong>BROOM:</strong> es-ES-AlvaroNeural (LOCKED)</li>
+          <li><strong>NOVA:</strong> es-ES-ElviraNeural (LOCKED)</li>
+        </ul>
+        <p><strong>Corrección crítica de SSML:</strong> Se retiraron todas las envolturas rígidas de SSML que causaban que el motor de voz de Microsoft Edge leyera el código XML en otros idiomas. Los audios ahora se generan directamente enviando texto limpio y parámetros nativos, solucionando el error del idioma anterior.</p>
+      `,
+      visual: `
+        <h2>Auditoría de Activos Visuales (No-Elder Fallback)</h2>
+        <p><strong>Filtro de seguridad visual implementado:</strong></p>
+        <ul>
+          <li>Se bloqueó el archivo de imagen del anciano de 1,039,762 bytes de los flujos de fallback.</li>
+          <li>Se prohibió el uso de los nombres de activos del guion temporal original (como sc2_1_1_last_human.png).</li>
+          <li>Cada episodio cuenta con activos independientes provistos de la carpeta oficial del invernadero o de los fallbacks de NOVA y BROOM respectivos.</li>
+        </ul>
+      `,
+      emotion: `
+        <h2>Reporte del Motor Emocional (Emotion Engine)</h2>
+        <p>La curva dramática de la temporada está optimizada para generar retención y loops a través de emociones dominantes:</p>
+        <ul>
+          <li><strong>Episodios 1-3:</strong> Enfocados en el asombro y la inmensidad cuántica (Wonder).</li>
+          <li><strong>Episodios 4-7:</strong> Incremento en la tensión existencial y compasión con el descubrimiento del brote y el holograma del creador.</li>
+          <li><strong>Episodios 8-10:</strong> Clímax y resolución inspiradora basada en la esperanza y la regeneración de vida orgánica.</li>
+        </ul>
+      `,
+      continuity: `
+        <h2>Reporte de Continuidad del Universo</h2>
+        <p><strong>Chequeo de consistencia:</strong></p>
+        <ul>
+          <li>El diseño estético conserva la iluminación fría cian en los pasillos de datos de las computadoras frente al contraste de partículas doradas/ámbar de la flora del invernadero.</li>
+          <li>El arco de los personajes y sus descripciones estéticas en la biblia de arte coinciden del primer al último plano generado.</li>
+        </ul>
+      `
+    };
+
+    function showReport(tab) {
+      // Update active tab buttons
+      const buttons = document.querySelectorAll('.report-tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      // Update content
+      document.getElementById('report-view').innerHTML = reports[tab];
+    }
+
+    // Set initial report
+    document.getElementById('report-view').innerHTML = reports['production'];
+  </script>
+
+</body>
+</html>

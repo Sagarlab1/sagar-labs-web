@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "BROOM desaf\u00eda el fr\u00edo para limpiar los cristales superiores y permitir luz solar.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "BROOM desaf\u00eda el fr\u00edo para limpiar los cristales superiores y permitir luz solar."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E08 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'Una tormenta de polvo ha cubierto los paneles solares superiores de la gran c\u00fapula.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E08 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'BROOM flota valientemente hacia el exterior fr\u00edo, usando sus manos de luz para limpiar el polvo.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'La escarcha espacial ralentiza sus movimientos, pero su determinaci\u00f3n no decae.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E08 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA canaliza un campo de fuerza para proteger al peque\u00f1o de los vientos c\u00f3smicos.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Los cristales se limpian y los primeros rayos de luz solar real ba\u00f1an a La Flor.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

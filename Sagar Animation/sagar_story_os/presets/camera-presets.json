@@ -1,0 +1,94 @@
+{
+  "presets": {
+    "Pixar Wonder": {
+      "name": "Pixar Wonder",
+      "lente": "35mm anamorphic lens, warm vintage feel",
+      "movimiento": "Slow forward dolly tracking shot, gentle rise",
+      "profundidad": "Shallow depth of field, soft background bokeh",
+      "duración": 6.0,
+      "emoción": "Asombro",
+      "description": "Inspires a magical sense of discovery, bright colors, and childlike wonder."
+    },
+    "Marvel Hero": {
+      "name": "Marvel Hero",
+      "lente": "24mm wide-angle lens, dramatic low-angle",
+      "movimiento": "Fast orbital 360 rotation panning upward",
+      "profundidad": "Deep depth of field, sharp edge-to-edge details",
+      "duración": 5.0,
+      "emoción": "Éxtasis",
+      "description": "Power, scale, and high tension. Emphasizes heroic status and intense action beats."
+    },
+    "Nolan Epic": {
+      "name": "Nolan Epic",
+      "lente": "70mm IMAX lens, high contrast lighting",
+      "movimiento": "Slow vertical boom down, grand scale perspective",
+      "profundidad": "Deep depth of field, architectural sharpness",
+      "duración": 8.0,
+      "emoción": "Trascendencia",
+      "description": "Stark realism, cosmic grandeur, and philosophical seriousness."
+    },
+    "Interstellar Journey": {
+      "name": "Interstellar Journey",
+      "lente": "50mm split-diopter lens, cinematic flare",
+      "movimiento": "Continuous forward pull-in towards infinity, slow roll",
+      "profundidad": "Medium depth of field, dust particles floating in light shafts",
+      "duración": 9.0,
+      "emoción": "Nostalgia",
+      "description": "Deep space loneliness mixed with beautiful cosmic scale and hope."
+    },
+    "Emotional Close Up": {
+      "name": "Emotional Close Up",
+      "lente": "85mm prime portrait lens, extreme macro",
+      "movimiento": "Micro-panning tracking facial expressions or core pulse",
+      "profundidad": "Extreme shallow depth of field, razor-sharp focus on eyes/core",
+      "duración": 4.5,
+      "emoción": "Tristeza",
+      "description": "Maximum empathy. Intimate, vulnerable, and deeply emotional."
+    },
+    "Discovery Shot": {
+      "name": "Discovery Shot",
+      "lente": "28mm wide prime lens, natural light",
+      "movimiento": "Pan and tilt revealing the environment from behind a foreground block",
+      "profundidad": "High depth of field, tracking focus shifts",
+      "duración": 7.0,
+      "emoción": "Serenidad",
+      "description": "Quiet moments of awakening or uncovering ancient bio-logic."
+    },
+    "God Reveal": {
+      "name": "God Reveal",
+      "lente": "18mm ultra-wide lens, majestic framing",
+      "movimiento": "Extreme crane boom up and tilt down to reveal massive structures",
+      "profundidad": "Infinite focus, volumetric solar rays",
+      "duración": 10.0,
+      "emoción": "Asombro",
+      "description": "Massive scale reveal. Makes the observer feel tiny in front of the infinite."
+    },
+    "Cosmic Scale": {
+      "name": "Cosmic Scale",
+      "lente": "100mm space telescope telephoto emulation",
+      "movimiento": "Slow panning across galaxies, stars, and solar flares",
+      "profundidad": "Infinite depth of field, glowing nebula background",
+      "duración": 8.5,
+      "emoción": "Trascendencia",
+      "description": "Connects character details to the infinite matrix of space-time."
+    },
+    "Hope Ending": {
+      "name": "Hope Ending",
+      "lente": "50mm anamorphic lens, warm golden flares",
+      "movimiento": "Slow push-in transition to bright white/golden horizon glow",
+      "profundidad": "Soft focus edges, volumetric lighting",
+      "duración": 7.5,
+      "emoción": "Esperanza",
+      "description": "A sense of resolution, growth, and warm bright futures."
+    },
+    "Fear Sequence": {
+      "name": "Fear Sequence",
+      "lente": "16mm documentary lens, high film grain",
+      "movimiento": "Jittery handheld camera shake, quick tracking moves",
+      "profundidad": "Narrow variable depth of field, sudden autofocus search",
+      "duración": 5.5,
+      "emoción": "Miedo",
+      "description": "Urgency, impending danger, and high-tension character conflict."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "director": {
+    "selected_music": "upbeat",
+    "selected_flavor": "Pixar Wonder",
+    "logline": "Broom y NOVA disfrutan del mundial de f\u00fatbol en Marte con gran entusiasmo."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "6s",
+      "video_prompt": "Broom y NOVA sentados en Marte viendo la pantalla de f\u00fatbol de la copa mundial, plano general, zoom lento hacia adentro, ambiente de samba alegre",
+      "audio_design_note": "Broom: '\u00a1Mira Nova! \u00a1El mundial empez\u00f3!' (Music: upbeat)"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "6s",
+      "video_prompt": "Broom sosteniendo el bal\u00f3n y sonriendo emocionado con su bufanda, primer plano de Broom, c\u00e1mara vibrando con ritmo",
+      "audio_design_note": "Broom: '\u00a1Gool! \u00a1Gol de Brasil!' (Music: upbeat)"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "6s",
+      "video_prompt": "Nova proyectando los hologramas del partido en el aire, primer plano de Nova con luces destellando al ritmo de la samba",
+      "audio_design_note": "NOVA: 'El algoritmo del juego es fascinante, Broom.' (Music: upbeat)"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "6s",
+      "video_prompt": "Holograma del partido de f\u00fatbol flotando sobre el suelo de Marte, plano de detalle de la pantalla interactiva",
+      "audio_design_note": "Broom: '\u00a1Vamos! \u00a1Falta poco para ganar!' (Music: upbeat)"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "6s",
+      "video_prompt": "Broom y NOVA celebrando juntos bajo el cielo estrellado de Marte, plano general con c\u00e1mara rebotando y sacudi\u00e9ndose con alegr\u00eda de samba",
+      "audio_design_note": "Broom: '\u00a1Brasil Campe\u00f3n del Universo! \u00a1Samba!' (Music: upbeat)"
+    }
+  ]
+}

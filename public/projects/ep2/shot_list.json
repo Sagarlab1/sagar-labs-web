@@ -1,0 +1,39 @@
+{
+  "shots": [
+    {
+      "shot_id": "NOVA_HUMAN_001",
+      "duration": "0:08",
+      "shot_type": "EXT. ESTACIÓN ESPACIAL ORBITAL - NOCHE - VISTA MACRO",
+      "video_prompt": "Una sonda macro lens se acerca a una ventana de la estación espacial. La vista revela la Tierra iluminada por ciudades, con cuasicristales interactivos sutilmente visibles en la atmósfera. Reflejos de láseres y un brillo de monitor pálido se cruzan en la superficie de la lente. La paleta de colores dominante es #0F1E36 y #8A9EA7, con un look de sensor digital clínico y alta velocidad de obturación.",
+      "audio_design_note": "Sonido ambiente de zumbido de estación espacial, con pulsos de sintetizador glitch y un tempo de 80BPM. Ligera distorsión digital y un tono frío."
+    },
+    {
+      "shot_id": "NOVA_HUMAN_002",
+      "duration": "0:12",
+      "shot_type": "INT. APARTAMENTO URBANO - DÍA - SECUENCIA DE OBSERVACIÓN",
+      "video_prompt": "Un POV de NOVA (representado por un haz de luz cian #00FFCC) observa a una pareja humana interactuando con amor y afecto. Detalles íntimos capturados con una clinical digital sensor look. Iluminación fluorescente fría que resalta los contornos, con sombras profundas. Edición rítmica y mecánica de cortes entre expresiones faciales y gestos. Paleta de colores #101014 y #00FFCC.",
+      "audio_design_note": "Música ambiental de sintetizador con un toque melancólico y glitch, tempo de 80BPM. Susurros ininteligibles de la pareja, mezclados con el zumbido de la observación de NOVA."
+    },
+    {
+      "shot_id": "NOVA_HUMAN_003",
+      "duration": "0:10",
+      "shot_type": "INT. HOSPITAL/SALA DE ESPERA - NOCHE - CLOSE-UP",
+      "video_prompt": "Primer plano de un rostro humano con expresión de dolor y preocupación, capturado con high-speed shutter para congelar cada microexpresión. La iluminación es un brillo de monitor pálido que se proyecta sobre el rostro, creando contrastes marcados. Reflejos de láseres verdes esporádicos. Paleta de colores #0F1E36 y #8A9EA7. Edición con cortes rápidos y secos, ritmo mecánico.",
+      "audio_design_note": "Sonidos de monitores médicos, suspiros ahogados y un bajo pulsante de sintetizador glitch. Tono disonante, tempo de 80BPM."
+    },
+    {
+      "shot_id": "NOVA_HUMAN_004",
+      "duration": "0:15",
+      "shot_type": "INT. ESTUDIO DE ARTE/LABORATORIO - DÍA - PANORÁMICA LENTA",
+      "video_prompt": "Una cámara de sensor digital clínico se mueve lentamente sobre un proceso creativo humano: un artista pintando una obra abstracta, un científico manipulando cuasicristales interactivos en un laboratorio. La luz fluorescente fría resalta los detalles del trabajo, con reflejos de láseres sobre las superficies. Filamentos neuronales dorados de NOVA se insinúan en el aire, observando. Colores #00FFCC y #101014. Edición rítmica pero con toques de fluidez para capturar el acto creativo.",
+      "audio_design_note": "Sonidos de pinceladas, clics de teclado, maquinaria suave. Música ambiental de sintetizador que evoluciona de lo caótico a lo armónico, con elementos glitch. Tempo de 80BPM."
+    },
+    {
+      "shot_id": "NOVA_HUMAN_005",
+      "duration": "0:18",
+      "shot_type": "INT. ESPACIO CUÁNTICO DE NOVA - SECUENCIA SUBJETIVA",
+      "video_prompt": "Filamentos neuronales dorados de NOVA pulsando intensamente dentro de su núcleo de luz azul cian. Imágenes fragmentadas y distorsionadas de rostros humanos (amor, sufrimiento, creación) se superponen y se fusionan dentro de la luz de NOVA, creando un torbellino de información. La iluminación es un brillo estroboscópico de monitor, con reflejos de láseres que atraviesan los filamentos. Paleta de colores vibrantes #00FFCC y destellos de #8A9EA7. Edición rítmica y mecánica, culminando en un corte abrupto y un instante de quietud.",
+      "audio_design_note": "Una explosión de sintetizador glitch, con la voz de NOVA (es-ES-ElviraNeural) distorsionada y superpuesta con ecos de emociones humanas (risa, llanto, suspiro). El tempo se acelera dramáticamente antes de un silencio repentino, subrayando el 'wow_moment' con un pulso de baja frecuencia y un tono ascendente que se detiene."
+    }
+  ]
+}

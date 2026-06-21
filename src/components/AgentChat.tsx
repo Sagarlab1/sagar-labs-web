@@ -508,17 +508,17 @@ export default function AgentChat({ language }: AgentChatProps) {
       <div className="lg:col-span-4 flex flex-col space-y-4">
         
         {/* Interactive Advanced Voice Companion Launch Block */}
-        <div className="p-5 rounded-[24px] border border-[#FFAB00]/20 bg-[#FFAB00]/5 backdrop-blur-md relative overflow-hidden group">
-          <div className="absolute top-0 right-0 w-24 h-24 bg-[#FFAB00]/10 rounded-full blur-2xl group-hover:scale-150 transition-all duration-700 pointer-events-none" />
+        <div className="p-5 rounded-[24px] border border-[#c8ff00]/20 bg-[#c8ff00]/5 backdrop-blur-md relative overflow-hidden group">
+          <div className="absolute top-0 right-0 w-24 h-24 bg-[#c8ff00]/10 rounded-full blur-2xl group-hover:scale-150 transition-all duration-700 pointer-events-none" />
           
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2 text-[#FFAB00]">
-              <Radio className="h-4.5 w-4.5 animate-pulse text-[#FFAB00]" />
+            <div className="flex items-center space-x-2 text-[#c8ff00]">
+              <Radio className="h-4.5 w-4.5 animate-pulse text-[#c8ff00]" />
               <span className="font-mono text-xs font-bold uppercase tracking-[0.12em]">
                 {language === "es" ? "Copiloto Vocativo" : "Voice Copilot"}
               </span>
             </div>
-            <span className="px-2 py-0.5 rounded text-[8px] font-mono bg-[#FFAB00]/10 text-[#FFAB00] tracking-widest uppercase">
+            <span className="px-2 py-0.5 rounded text-[8px] font-mono bg-[#c8ff00]/10 text-[#c8ff00] tracking-widest uppercase">
               BETA LIVE
             </span>
           </div>
@@ -532,7 +532,7 @@ export default function AgentChat({ language }: AgentChatProps) {
           <button
             onClick={startVoiceMode}
             id="launch-voice-mode-btn"
-            className="w-full mt-4 py-2.5 rounded-[16px] bg-white text-[#0a0a0b] hover:bg-[#FFAB00] hover:text-[#0a0a0b] active:scale-95 transition-all text-xs font-bold tracking-wider uppercase flex items-center justify-center space-x-2 cursor-pointer shadow-lg shadow-[#FFAB00]/5"
+            className="w-full mt-4 py-2.5 rounded-[16px] bg-white text-[#0a0a0b] hover:bg-[#c8ff00] hover:text-[#0a0a0b] active:scale-95 transition-all text-xs font-bold tracking-wider uppercase flex items-center justify-center space-x-2 cursor-pointer shadow-lg shadow-[#c8ff00]/5"
           >
             <Activity className="h-3.5 w-3.5" />
             <span>{language === "es" ? "HABLAR POR VOZ" : "TALK WITH VOICE"}</span>
@@ -540,8 +540,8 @@ export default function AgentChat({ language }: AgentChatProps) {
         </div>
 
         <div className="p-5 rounded-[24px] border border-white/5 bg-[#0a0a0b]/60 backdrop-blur-md">
-          <div className="flex items-center space-x-2 text-[#FFAB00] mb-2.5">
-            <Sparkles className="h-4 w-4 text-[#FFAB00]" />
+          <div className="flex items-center space-x-2 text-[#c8ff00] mb-2.5">
+            <Sparkles className="h-4 w-4 text-[#c8ff00]" />
             <span className="font-mono text-xs font-bold uppercase tracking-[0.15em]">
               {language === "es" ? `Canales (${AGENTS_DATA.length} Nodos)` : `Channels (${AGENTS_DATA.length} Nodes)`}
             </span>
@@ -568,12 +568,12 @@ export default function AgentChat({ language }: AgentChatProps) {
                 id={`agent-tab-${agent.id}`}
                 className={`w-full text-left p-3.5 rounded-[18px] border transition-all duration-300 relative flex items-center space-x-3 group cursor-pointer ${
                   isSelected
-                    ? "bg-[#FFAB00]/10 border-[#FFAB00]/40 text-white"
-                    : "bg-white/[0.01] border-white/5 text-slate-400 hover:bg-[#FFAB00]/5 hover:text-white hover:border-[#FFAB00]/30"
+                    ? "bg-[#c8ff00]/10 border-[#c8ff00]/40 text-white"
+                    : "bg-white/[0.01] border-white/5 text-slate-400 hover:bg-[#c8ff00]/5 hover:text-white hover:border-[#c8ff00]/30"
                 }`}
               >
                 <div className={`p-2 rounded-xl ${
-                  isSelected ? "bg-[#FFAB00]/10 text-[#FFAB00]" : "bg-white/5 text-slate-400 group-hover:text-[#FFAB00]"
+                  isSelected ? "bg-[#c8ff00]/10 text-[#c8ff00]" : "bg-white/5 text-slate-400 group-hover:text-[#c8ff00]"
                 } transition-all duration-300`}>
                   <ActiveIcon className="h-4 w-4" />
                 </div>
@@ -588,7 +588,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                 {isSelected && (
                   <motion.div 
                     layoutId="currentAgentIndicator"
-                    className="absolute right-3.5 top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-[#FFAB00]"
+                    className="absolute right-3.5 top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-[#c8ff00]"
                   />
                 )}
               </button>
@@ -604,7 +604,7 @@ export default function AgentChat({ language }: AgentChatProps) {
         <div className="p-6 rounded-[24px] border border-white/5 bg-[#0a0a0b]/60 backdrop-blur-md">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <span className="font-mono text-[9px] text-[#FFAB00] uppercase tracking-[0.2em] font-semibold pl-0.5 select-none">
+              <span className="font-mono text-[9px] text-[#c8ff00] uppercase tracking-[0.2em] font-semibold pl-0.5 select-none">
                 {language === "es" ? "ÁREA CIENTÍFICA ACTIVA EN CONSOLA" : "PROMPT CONSTRAINTS & CONTEXT SYSTEM"}
               </span>
               <h2 className="text-2xl font-bold tracking-tight text-white uppercase mt-0.5 font-rajdhani">
@@ -615,8 +615,8 @@ export default function AgentChat({ language }: AgentChatProps) {
               </p>
             </div>
             
-            <div className="flex items-center space-x-2 self-start sm:self-center px-3 py-1.5 rounded-full bg-[#FFAB00]/5 border border-[#FFAB00]/20 text-[#FFAB00] font-mono text-[9px] tracking-wider shrink-0 font-geist">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FFAB00] animate-pulse" />
+            <div className="flex items-center space-x-2 self-start sm:self-center px-3 py-1.5 rounded-full bg-[#c8ff00]/5 border border-[#c8ff00]/20 text-[#c8ff00] font-mono text-[9px] tracking-wider shrink-0 font-geist">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#c8ff00] animate-pulse" />
               <span>DIAGNOSTIC CORE: {selectedAgent.id.toUpperCase()}</span>
             </div>
           </div>
@@ -628,7 +628,7 @@ export default function AgentChat({ language }: AgentChatProps) {
           {/* Header Console */}
           <div className="border-b border-white/5 px-6 py-3 flex items-center justify-between bg-white/[0.01]">
             <div className="flex items-center space-x-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FFAB00]" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#c8ff00]" />
               <p className="font-mono text-[9px] text-[#86868b] uppercase tracking-[0.2em]">
                 {language === "es" ? "Terminal de Calibración de Datos" : "CALIBRATION LOG STREAM"}
               </p>
@@ -658,7 +658,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                   <div
                     className={`max-w-[85%] rounded-[18px] px-4 py-3.5 text-[12.5px] leading-relaxed relative group ${
                       isUser
-                        ? "bg-[#FFAB00]/5 border border-[#FFAB00]/20 text-slate-100"
+                        ? "bg-[#c8ff00]/5 border border-[#c8ff00]/20 text-slate-100"
                         : "bg-white/[0.02] border border-white/5 text-slate-300"
                     }`}
                   >
@@ -674,7 +674,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                         onClick={() => speakText(msg.content, msg.id)}
                         className={`p-1 rounded-md transition-colors cursor-pointer ${
                           isSpeakingThis 
-                            ? "bg-[#FFAB00]/20 text-[#FFAB00] animate-pulse" 
+                            ? "bg-[#c8ff00]/20 text-[#c8ff00] animate-pulse" 
                             : "text-slate-500 hover:text-white hover:bg-white/5"
                         }`}
                         title={language === "es" ? "Leer en voz alta" : "Speak text out loud"}
@@ -683,7 +683,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                       </button>
                     </div>
 
-                    <div className="whitespace-pre-line font-sans prose prose-invert max-w-none leading-relaxed text-xs">
+                    <div className="whitespace-pre-line font-sans leading-relaxed text-xs text-slate-200">
                       {msg.content}
                     </div>
 
@@ -693,7 +693,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                         <span>|</span>
                         <span>PRECISION: GEMINI FLASH FP8</span>
                         <span>|</span>
-                        <span className="text-[#FFAB00]/50 font-bold">SECURE DISPATCHED</span>
+                        <span className="text-[#c8ff00]/50 font-bold">SECURE DISPATCHED</span>
                       </div>
                     )}
                   </div>
@@ -705,7 +705,7 @@ export default function AgentChat({ language }: AgentChatProps) {
             {isLoading && (
               <div className="flex justify-start font-geist">
                 <div className="bg-white/[0.01] border border-white/5 rounded-xl px-4 py-3 flex items-center space-x-3 text-xs text-[#86868b]">
-                  <Loader2 className="h-3.5 w-3.5 animate-spin text-[#FFAB00]" />
+                  <Loader2 className="h-3.5 w-3.5 animate-spin text-[#c8ff00]" />
                   <span className="font-mono tracking-wider animate-pulse text-[9.5px]">
                     {language === "es" ? "COMPUTANDO MODELOS ESTOCÁSTICOS..." : "COMMUNICATING WITH CORTICAL CLUSTER..."}
                   </span>
@@ -741,9 +741,9 @@ export default function AgentChat({ language }: AgentChatProps) {
               <button
                 onClick={() => handleStarterPromptClick(language === "es" ? selectedAgent.samplePromptEs : selectedAgent.samplePromptEn)}
                 id="starter-prompt-suggest"
-                className="text-[11px] text-[#FFAB00] border border-[#FFAB00]/20 bg-[#FFAB00]/5 hover:bg-[#FFAB00]/10 hover:border-[#FFAB00]/30 transition px-3 py-1.5 rounded-xl flex items-center space-x-2 text-left cursor-pointer"
+                className="text-[11px] text-[#c8ff00] border border-[#c8ff00]/20 bg-[#c8ff00]/5 hover:bg-[#c8ff00]/10 hover:border-[#c8ff00]/30 transition px-3 py-1.5 rounded-xl flex items-center space-x-2 text-left cursor-pointer"
               >
-                <Sparkles className="h-3.5 w-3.5 text-[#FFAB00] shrink-0" />
+                <Sparkles className="h-3.5 w-3.5 text-[#c8ff00] shrink-0" />
                 <span className="truncate max-w-[420px] font-light">
                   {language === "es" ? selectedAgent.samplePromptEs : selectedAgent.samplePromptEn}
                 </span>
@@ -784,7 +784,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                     : (language === "es" ? `Formule su dilema a ${selectedAgent.nameEs}...` : `Inquire to ${selectedAgent.nameEn}...`)
                 }
                 id="message-text-input"
-                className="flex-1 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-3 text-xs text-white placeholder-slate-600 focus:border-[#FFAB00]/40 focus:outline-none focus:ring-1 focus:ring-[#FFAB00]/20 transition-all font-light"
+                className="flex-1 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-3 text-xs text-white placeholder-slate-600 focus:border-[#c8ff00]/40 focus:outline-none focus:ring-1 focus:ring-[#c8ff00]/20 transition-all font-light"
                 disabled={isLoading}
               />
               
@@ -819,7 +819,7 @@ export default function AgentChat({ language }: AgentChatProps) {
             {/* Top Close Controller */}
             <div className="absolute top-6 right-6 flex items-center space-x-4 font-geist">
               <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#86868b] bg-white/5 border border-white/10 px-3 py-1 rounded-full flex items-center space-x-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#FFAB00] animate-ping" />
+                <span className="h-1.5 w-1.5 rounded-full bg-[#c8ff00] animate-ping" />
                 <span>VOICE_COPILOT_ONLINE; {selectedAgent.id.toUpperCase()}</span>
               </div>
               <button
@@ -835,7 +835,7 @@ export default function AgentChat({ language }: AgentChatProps) {
               
               {/* Header section with active researcher channel */}
               <div className="space-y-2">
-                <span className="font-mono text-[9px] text-[#FFAB00] tracking-[0.25em] uppercase font-bold block">
+                <span className="font-mono text-[9px] text-[#c8ff00] tracking-[0.25em] uppercase font-bold block">
                   {language === "es" ? "ORÁCULO VOCAL INTERACTIVO" : "ACTIVE QUANTUM VOICE SYNAPSE"}
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-white uppercase font-sans">
@@ -850,7 +850,7 @@ export default function AgentChat({ language }: AgentChatProps) {
               <div className="relative w-64 h-64 flex items-center justify-center">
                 
                 {/* Concentric ambient background light rings */}
-                <div className={`absolute inset-0 rounded-full bg-[#FFAB00]/5 border border-[#FFAB00]/10 blur-xl transition-all duration-1000 ${
+                <div className={`absolute inset-0 rounded-full bg-[#c8ff00]/5 border border-[#c8ff00]/10 blur-xl transition-all duration-1000 ${
                   voiceModeState === "listening" || voiceModeState === "speaking" ? "scale-125" : "scale-100"
                 }`} />
 
@@ -864,7 +864,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                     rotate: { duration: 15, repeat: Infinity, ease: "linear" },
                     scale: { duration: 2, repeat: Infinity, ease: "easeInOut" }
                   }}
-                  className="absolute w-56 h-56 rounded-full border border-dashed border-[#FFAB00]/25 flex items-center justify-center"
+                  className="absolute w-56 h-56 rounded-full border border-dashed border-[#c8ff00]/25 flex items-center justify-center"
                 />
 
                 {/* Ring 2 (Processing spin) */}
@@ -879,7 +879,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                   }}
                   className={`absolute w-44 h-44 rounded-full border border-double transition-colors duration-500 ${
                     voiceModeState === "processing" 
-                      ? "border-[#FFAB00]/60" 
+                      ? "border-[#c8ff00]/60" 
                       : "border-white/10"
                   }`}
                 />
@@ -887,17 +887,17 @@ export default function AgentChat({ language }: AgentChatProps) {
                 {/* Heart Center/Core Core */}
                 <div className={`absolute w-32 h-32 rounded-full backdrop-blur-md flex flex-col items-center justify-center transition-all duration-500 shadow-2xl border ${
                   voiceModeState === "listening" 
-                    ? "bg-[#FFAB00]/20 border-[#FFAB00]/50 shadow-[#FFAB00]/30"
+                    ? "bg-[#c8ff00]/20 border-[#c8ff00]/50 shadow-[#c8ff00]/30"
                     : voiceModeState === "speaking"
-                    ? "bg-[#FFAB00]/20 border-[#FFAB00]/50 shadow-[#FFAB00]/30"
+                    ? "bg-[#c8ff00]/20 border-[#c8ff00]/50 shadow-[#c8ff00]/30"
                     : voiceModeState === "processing"
-                    ? "bg-[#FFAB00]/40 border-[#FFAB00]/80 animate-pulse shadow-[#FFAB00]/50"
+                    ? "bg-[#c8ff00]/40 border-[#c8ff00]/80 animate-pulse shadow-[#c8ff00]/50"
                     : "bg-[#0a0a0b]/80 border-white/5 shadow-black"
                 }`}>
                   <Activity className={`h-8 w-8 mb-2 transition-transform duration-500 ${
-                    voiceModeState === "listening" ? "scale-110 text-[#FFAB00] animate-pulse" :
-                    voiceModeState === "speaking" ? "scale-110 text-[#FFAB00]" :
-                    voiceModeState === "processing" ? "scale-125 text-[#FFAB00] rotate-45" : "text-slate-400"
+                    voiceModeState === "listening" ? "scale-110 text-[#c8ff00] animate-pulse" :
+                    voiceModeState === "speaking" ? "scale-110 text-[#c8ff00]" :
+                    voiceModeState === "processing" ? "scale-125 text-[#c8ff00] rotate-45" : "text-slate-400"
                   }`} />
                   
                   <span className="font-mono text-[9px] tracking-widest font-extrabold uppercase">
@@ -925,7 +925,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                           ease: "easeInOut"
                         }}
                         className={`w-1 rounded-full ${
-                          voiceModeState === "speaking" ? "bg-[#FFAB00]" : "bg-[#FFAB00]"
+                          voiceModeState === "speaking" ? "bg-[#c8ff00]" : "bg-[#c8ff00]"
                         }`}
                         style={{ height: "8px" }}
                       />
@@ -941,7 +941,7 @@ export default function AgentChat({ language }: AgentChatProps) {
                 {/* User input speech transcript */}
                 {voiceTranscript && (
                   <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/5 space-y-1">
-                    <span className="text-[8px] font-mono tracking-widest text-[#FFAB00] uppercase block">
+                    <span className="text-[8px] font-mono tracking-widest text-[#c8ff00] uppercase block">
                       {language === "es" ? "SU PETICIÓN RECIBIDA" : "DICTATED TELEMETRY"}
                     </span>
                     <p className="text-xs text-slate-300 font-light italic leading-relaxed">

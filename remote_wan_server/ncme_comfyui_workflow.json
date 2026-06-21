@@ -1,0 +1,99 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "nova_character_input.png",
+      "upload": "image"
+    },
+    "title": "NOVA Character Input Image"
+  },
+  "2": {
+    "class_type": "LivePortraitProcess",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "driving_video": "driving_face_expression.mp4",
+      "expression_scale": 1.0,
+      "eyeblink_scale": 1.0,
+      "wink_scale": 1.0,
+      "smile_scale": 1.2,
+      "gaze_scale": 1.0
+    },
+    "title": "LivePortrait Face Acting Engine"
+  },
+  "3": {
+    "class_type": "MimicMotionPipeline",
+    "inputs": {
+      "ref_image": [
+        "2",
+        0
+      ],
+      "pose_video": "samba_dance_pose.mp4",
+      "steps": 25,
+      "cfg_scale": 3.5,
+      "fps": 24,
+      "keep_identity": true
+    },
+    "title": "MimicMotion Body Motion Transfer"
+  },
+  "4": {
+    "class_type": "MusePoseSequence",
+    "inputs": {
+      "character_image": [
+        "1",
+        0
+      ],
+      "pose_skeleton": [
+        "3",
+        0
+      ],
+      "alignment": "strict"
+    },
+    "title": "MusePose Alignment Node"
+  },
+  "5": {
+    "class_type": "AnimateDiffSampler",
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "motion_module": "mm_sd_v15_v2.ckpt",
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler_ancestral",
+      "scheduler": "karras"
+    },
+    "title": "AnimateDiff Cinematic Smoother"
+  },
+  "6": {
+    "class_type": "WanAnimateAdvanced",
+    "inputs": {
+      "video_latent": [
+        "5",
+        0
+      ],
+      "text_prompt": "NOVA, cinematic 3D digital entity dancing samba, high detailed, 8k, Disney style, consistent face and clothes",
+      "aspect_ratio": "16:9",
+      "guide_scale": 5.0,
+      "sample_steps": 30,
+      "offload": true
+    },
+    "title": "Wan Animate Latent Optimizer"
+  },
+  "7": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "6",
+        0
+      ],
+      "filename_prefix": "NCME_NOVA_SAMBA",
+      "fps": 24,
+      "format": "video/h264-mp4"
+    },
+    "title": "Output Cinematic Video"
+  }
+}

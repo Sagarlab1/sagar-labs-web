@@ -1,0 +1,52 @@
+{
+  "categories": {
+    "emotional": {
+      "distancia": "Extreme Close Up (ECU) of character center or eyes",
+      "lente": "85mm focal length, portrait prime lens",
+      "duración": 5.0,
+      "movimiento": "Micro-panning tracking facial expressions or core pulse",
+      "emoción": "Tristeza",
+      "description": "Designed to maximize viewer empathy and focus on emotional nuance."
+    },
+    "epic": {
+      "distancia": "Extreme Wide Shot (EWS) of landscape or structures",
+      "lente": "24mm wide angle, low angle perspective",
+      "duración": 7.0,
+      "movimiento": "Fast orbital 360-degree rotation panning upward",
+      "emoción": "Éxtasis",
+      "description": "Emphasizes scale, grandeur, and intense action environments."
+    },
+    "intimate": {
+      "distancia": "Medium Close Up (MCU) focused on character interactions",
+      "lente": "50mm anamorphic, split-diopter cinematic look",
+      "duración": 6.0,
+      "movimiento": "Slow push-in tracking physical contact or details",
+      "emoción": "Serenidad",
+      "description": "Captures close relationships, quiet discoveries, and subtle bonding."
+    },
+    "mystery": {
+      "distancia": "Over the Shoulder (OTS) or partial silhouette views",
+      "lente": "35mm prime lens, natural light balance",
+      "duración": 6.5,
+      "movimiento": "Pan and tilt revealing the environment from behind foreground elements",
+      "emoción": "Misterio",
+      "description": "Suspends expectations and highlights environmental secrets."
+    },
+    "revelation": {
+      "distancia": "Wide Shot (WS) revealing massive environmental structures",
+      "lente": "18mm ultra-wide, cinematic perspective",
+      "duración": 8.0,
+      "movimiento": "Extreme crane boom up and tilt down to reveal the scale of structures",
+      "emoción": "Asombro",
+      "description": "Highlights major narrative shifts and grand, awe-inspiring discoveries."
+    },
+    "spiritual": {
+      "distancia": "Medium Shot (MS) capturing character and local light aura",
+      "lente": "70mm IMAX lens, high contrast lighting",
+      "duración": 7.5,
+      "movimiento": "Continuous slow forward pull-in towards infinity",
+      "emoción": "Trascendencia",
+      "description": "Captures transcendence, philosophical depth, and spiritual awakening."
+    }
+  }
+}

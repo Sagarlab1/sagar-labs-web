@@ -16,8 +16,8 @@ export default function Footer({ language }: FooterProps) {
           
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <SagarLogo className="w-8 h-8" glowing={false} orangeTheme={false} />
-              <span className="font-display text-lg font-bold tracking-[0.25em] text-white">S_LABS</span>
+              <img src="/logo.png" alt="Sagar Labs" className="w-10 h-auto object-contain mix-blend-screen rounded-lg" />
+              <span className="font-display text-lg font-bold tracking-[0.1em] text-white uppercase">Sagar Labs</span>
             </div>
             <p className="text-sm text-white/50 leading-relaxed max-w-xs font-body">
               {language === "es" 
@@ -45,6 +45,11 @@ export default function Footer({ language }: FooterProps) {
               <li>
                 <a href="#research" className="text-white/60 hover:text-[#c8ff00] transition duration-200">
                   {language === "es" ? "Publicaciones Científicas" : "Scientific Preprints"}
+                </a>
+              </li>
+              <li className="pt-2">
+                <a href="mailto:sagarlabsss@gmail.com?subject=Access%20Request%3A%20Pre-Seed%20Data%20Room" className="text-[#c8ff00] hover:text-white transition duration-200 font-mono text-[11px] border-b border-[#c8ff00]/30 hover:border-white flex items-center gap-1 w-max">
+                  {language === "es" ? "Portal Inversores (Data Room) 🔒" : "Investors Portal (Data Room) 🔒"}
                 </a>
               </li>
             </ul>
@@ -90,7 +95,7 @@ export default function Footer({ language }: FooterProps) {
         </div>
 
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50 gap-4 font-body">
-          <p>© {currentYear} S_Labs Co. Todos los derechos reservados. Diseñado bajo estándares de ingeniería exponencial.</p>
+          <p>© {currentYear} Sagar Labs Co. Todos los derechos reservados. Diseñado bajo estándares de ingeniería exponencial.</p>
           <div className="flex items-center space-x-6">
             <span className="flex items-center text-[#c8ff00]">
               <ShieldCheck className="h-4 w-4 mr-1.5" />

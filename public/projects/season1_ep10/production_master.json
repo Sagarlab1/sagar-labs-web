@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "NOVA y BROOM abren las compuertas, y la luz del amanecer ilumina el ecosistema.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "NOVA y BROOM abren las compuertas, y la luz del amanecer ilumina el ecosistema."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E10 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'El Gran Invernadero llega finalmente a su destino estelar, rodeado de un mar de estrellas.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E10 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA activa los propulsores de desaceleraci\u00f3n y abre suavemente las c\u00fapulas de vidrio.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'La c\u00e1lida luz del nuevo sol ba\u00f1a el invernadero y BROOM libera las esporas de luz al viento.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E10 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'Cientos de flores de cristal comienzan a brotar en el suelo, devolviendo la vida al universo.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Juntos, el peque\u00f1o BROOM y la sabia NOVA continuar\u00e1n en este hermoso viaje, protegiendo la flor de la vida de la humanidad.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

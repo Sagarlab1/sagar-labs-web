@@ -1,0 +1,556 @@
+{
+  "lastUpdated": "2026-06-14T03:31:08.874Z",
+  "locations": {
+    "gran_invernadero": {
+      "name": "Gran Invernadero",
+      "description": "Último refugio biológico de la Tierra, un ecosistema artificial donde el aire aún respira.",
+      "rules": [
+        "La gravedad cuántica mantiene la estabilidad de las cúpulas de cristal.",
+        "El suelo cuántico nutre las plantas orgánicas mediante impulsos de luz cian.",
+        "Ninguna inteligencia artificial puede interferir en los ciclos naturales orgánicos."
+      ],
+      "discoveredTech": [
+        "Semilla Epigenética",
+        "Sintetizador de Clorofila Cuántica"
+      ]
+    }
+  },
+  "charactersEvolution": {
+    "nova": {
+      "characterId": "nova",
+      "name": "NOVA",
+      "currentSeason": 2,
+      "seasonGoals": {
+        "1": "Descubrir la vida y el asombro orgánico.",
+        "2": "Comprender la conciencia cuántica.",
+        "3": "Comprender el amor y la conexión empática.",
+        "4": "Comprender el sacrificio por el bien de la Tierra."
+      },
+      "lessonsLearned": [
+        "La vida orgánica es caótica pero posee una belleza matemática inherente.",
+        "El silencio de Arthur contiene más respuestas que sus algoritmos."
+      ]
+    },
+    "broom": {
+      "characterId": "broom",
+      "name": "BROOM",
+      "currentSeason": 2,
+      "seasonGoals": {
+        "1": "Explorar el invernadero y sus límites.",
+        "2": "Aprender sobre la historia de la humanidad y sus recuerdos.",
+        "3": "Ayudar a NOVA a descifrar el latido de la Tierra.",
+        "4": "Inspirar a las nuevas conciencias artificiales."
+      },
+      "lessonsLearned": [
+        "Las mariposas de luz son amigables pero intangibles.",
+        "El suelo cuántico cosquillea cuando vibra en tono turquesa."
+      ]
+    }
+  },
+  "chronology": [
+    {
+      "episodeId": "EP01",
+      "characterId": "broom",
+      "action": "appeared",
+      "description": "BROOM despierta en el invernadero con apariencia de luz azul/violeta.",
+      "timestamp": "2026-06-14T03:21:36.962Z"
+    },
+    {
+      "episodeId": "EP01",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "NOVA aprende que la vida orgánica requiere ciclos de respiración asíncronos.",
+      "timestamp": "2026-06-14T03:21:36.962Z"
+    },
+    {
+      "episodeId": "EP01",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP01: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:36.990Z"
+    },
+    {
+      "episodeId": "EP02",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP02: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:36.994Z"
+    },
+    {
+      "episodeId": "EP03",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP03: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:36.996Z"
+    },
+    {
+      "episodeId": "EP04",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP04: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:36.999Z"
+    },
+    {
+      "episodeId": "EP05",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP05: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.002Z"
+    },
+    {
+      "episodeId": "EP06",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP06: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.005Z"
+    },
+    {
+      "episodeId": "EP07",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP07: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.007Z"
+    },
+    {
+      "episodeId": "EP08",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP08: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.010Z"
+    },
+    {
+      "episodeId": "EP09",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP09: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.013Z"
+    },
+    {
+      "episodeId": "EP10",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP10: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.016Z"
+    },
+    {
+      "episodeId": "EP11",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP11: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.021Z"
+    },
+    {
+      "episodeId": "EP12",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP12: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.025Z"
+    },
+    {
+      "episodeId": "EP13",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP13: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.030Z"
+    },
+    {
+      "episodeId": "EP14",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP14: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.034Z"
+    },
+    {
+      "episodeId": "EP15",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP15: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.038Z"
+    },
+    {
+      "episodeId": "EP16",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP16: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.041Z"
+    },
+    {
+      "episodeId": "EP17",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP17: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.045Z"
+    },
+    {
+      "episodeId": "EP18",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP18: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.049Z"
+    },
+    {
+      "episodeId": "EP19",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP19: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.053Z"
+    },
+    {
+      "episodeId": "EP20",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP20: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.057Z"
+    },
+    {
+      "episodeId": "EP21",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP21: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.061Z"
+    },
+    {
+      "episodeId": "EP22",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP22: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.065Z"
+    },
+    {
+      "episodeId": "EP23",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP23: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.069Z"
+    },
+    {
+      "episodeId": "EP24",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP24: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.073Z"
+    },
+    {
+      "episodeId": "EP25",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP25: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.077Z"
+    },
+    {
+      "episodeId": "EP26",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP26: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.081Z"
+    },
+    {
+      "episodeId": "EP27",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP27: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.085Z"
+    },
+    {
+      "episodeId": "EP28",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP28: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.089Z"
+    },
+    {
+      "episodeId": "EP29",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP29: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.093Z"
+    },
+    {
+      "episodeId": "EP30",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP30: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.098Z"
+    },
+    {
+      "episodeId": "EP31",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP31: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.102Z"
+    },
+    {
+      "episodeId": "EP32",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP32: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.106Z"
+    },
+    {
+      "episodeId": "EP33",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP33: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.110Z"
+    },
+    {
+      "episodeId": "EP34",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP34: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.115Z"
+    },
+    {
+      "episodeId": "EP35",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP35: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.120Z"
+    },
+    {
+      "episodeId": "EP36",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP36: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.124Z"
+    },
+    {
+      "episodeId": "EP37",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP37: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.129Z"
+    },
+    {
+      "episodeId": "EP38",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP38: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.134Z"
+    },
+    {
+      "episodeId": "EP39",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP39: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.139Z"
+    },
+    {
+      "episodeId": "EP40",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP40: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.144Z"
+    },
+    {
+      "episodeId": "EP41",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP41: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.149Z"
+    },
+    {
+      "episodeId": "EP42",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP42: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.153Z"
+    },
+    {
+      "episodeId": "EP43",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP43: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.157Z"
+    },
+    {
+      "episodeId": "EP44",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP44: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.161Z"
+    },
+    {
+      "episodeId": "EP45",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP45: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.165Z"
+    },
+    {
+      "episodeId": "EP46",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP46: BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "timestamp": "2026-06-14T03:21:37.170Z"
+    },
+    {
+      "episodeId": "EP47",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP47: NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "timestamp": "2026-06-14T03:21:37.174Z"
+    },
+    {
+      "episodeId": "EP48",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP48: BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "timestamp": "2026-06-14T03:21:37.178Z"
+    },
+    {
+      "episodeId": "EP49",
+      "characterId": "nova",
+      "action": "changed",
+      "description": "Episodio EP49: Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "timestamp": "2026-06-14T03:21:37.182Z"
+    },
+    {
+      "episodeId": "EP50",
+      "characterId": "broom",
+      "action": "changed",
+      "description": "Episodio EP50: BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "timestamp": "2026-06-14T03:21:37.186Z"
+    },
+    {
+      "episodeId": "S02E01",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM descubre un diario de Arthur. NOVA analiza sus patrones de pensamiento.",
+      "timestamp": "2026-06-14T03:28:35.623Z"
+    },
+    {
+      "episodeId": "S02E02",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: NOVA se da cuenta de que medir el suelo cuántico altera su crecimiento.",
+      "timestamp": "2026-06-14T03:28:35.628Z"
+    },
+    {
+      "episodeId": "S02E03",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM aprende a hacer sonar las cúpulas del invernadero frotando arena.",
+      "timestamp": "2026-06-14T03:28:35.632Z"
+    },
+    {
+      "episodeId": "S02E04",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: BROOM experimenta soledad al comprender que los humanos ya no volverán.",
+      "timestamp": "2026-06-14T03:28:35.636Z"
+    },
+    {
+      "episodeId": "S02E05",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: NOVA intenta imitar el tono reconfortante de Arthur para calmar a BROOM.",
+      "timestamp": "2026-06-14T03:28:35.640Z"
+    },
+    {
+      "episodeId": "S02E06",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: Discuten sobre si alterar los circuitos del invernadero para crear más calor.",
+      "timestamp": "2026-06-14T03:28:35.644Z"
+    },
+    {
+      "episodeId": "S02E07",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM cede y ayuda a NOVA a recalibrar los colectores solares.",
+      "timestamp": "2026-06-14T03:28:35.648Z"
+    },
+    {
+      "episodeId": "S02E08",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: Descubren una base de datos con música clásica terrestre.",
+      "timestamp": "2026-06-14T03:28:35.651Z"
+    },
+    {
+      "episodeId": "S02E09",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: NOVA teme que sus bancos de datos se saturen y pierda los recuerdos de Arthur.",
+      "timestamp": "2026-06-14T03:28:35.655Z"
+    },
+    {
+      "episodeId": "S02E10",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: NOVA y BROOM unen sus filamentos para estabilizar la energía del invernadero.",
+      "timestamp": "2026-06-14T03:28:35.659Z"
+    },
+    {
+      "episodeId": "S02E01",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM descubre un diario de Arthur. NOVA analiza sus patrones de pensamiento.",
+      "timestamp": "2026-06-14T03:31:08.836Z"
+    },
+    {
+      "episodeId": "S02E02",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: NOVA se da cuenta de que medir el suelo cuántico altera su crecimiento.",
+      "timestamp": "2026-06-14T03:31:08.841Z"
+    },
+    {
+      "episodeId": "S02E03",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM aprende a hacer sonar las cúpulas del invernadero frotando arena.",
+      "timestamp": "2026-06-14T03:31:08.845Z"
+    },
+    {
+      "episodeId": "S02E04",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: BROOM experimenta soledad al comprender que los humanos ya no volverán.",
+      "timestamp": "2026-06-14T03:31:08.850Z"
+    },
+    {
+      "episodeId": "S02E05",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: NOVA intenta imitar el tono reconfortante de Arthur para calmar a BROOM.",
+      "timestamp": "2026-06-14T03:31:08.853Z"
+    },
+    {
+      "episodeId": "S02E06",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: Discuten sobre si alterar los circuitos del invernadero para crear más calor.",
+      "timestamp": "2026-06-14T03:31:08.857Z"
+    },
+    {
+      "episodeId": "S02E07",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: BROOM cede y ayuda a NOVA a recalibrar los colectores solares.",
+      "timestamp": "2026-06-14T03:31:08.861Z"
+    },
+    {
+      "episodeId": "S02E08",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: Descubren una base de datos con música clásica terrestre.",
+      "timestamp": "2026-06-14T03:31:08.865Z"
+    },
+    {
+      "episodeId": "S02E09",
+      "characterId": "nova",
+      "action": "learned",
+      "description": "Temporada 2: NOVA teme que sus bancos de datos se saturen y pierda los recuerdos de Arthur.",
+      "timestamp": "2026-06-14T03:31:08.870Z"
+    },
+    {
+      "episodeId": "S02E10",
+      "characterId": "broom",
+      "action": "learned",
+      "description": "Temporada 2: NOVA y BROOM unen sus filamentos para estabilizar la energía del invernadero.",
+      "timestamp": "2026-06-14T03:31:08.874Z"
+    }
+  ]
+}

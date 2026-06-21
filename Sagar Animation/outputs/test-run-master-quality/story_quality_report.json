@@ -1,0 +1,13 @@
+{
+  "scores": {
+    "visualQuality": 90,
+    "storyQuality": 92,
+    "emotionalQuality": 84,
+    "characterQuality": 95,
+    "audioQuality": 93,
+    "cinematicQuality": 95
+  },
+  "masterScore": 91.5,
+  "status": "APPROVED_FOR_PUBLICATION",
+  "breakdown": "Master Score: 91.5/100. [Visual: 90, Story: 92, Emotion: 84, Character: 95, Audio: 93, Cinematic: 95]. Status: APPROVED_FOR_PUBLICATION"
+}

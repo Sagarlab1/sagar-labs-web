@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "NOVA investiga la antigua central inform\u00e1tica buscando fragmentos del creador.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "NOVA investiga la antigua central inform\u00e1tica buscando fragmentos del creador."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E03 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA se conecta a los viejos terminales de datos, buscando el legado de los creadores.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E03 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'BROOM la sigue de cerca, iluminando los oscuros pasillos met\u00e1licos de la c\u00fapula.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Un holograma parpadea, mostrando antiguas coordenadas terrestres cubiertas de vegetaci\u00f3n.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E03 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'BROOM se\u00f1ala la pantalla con entusiasmo, reconociendo el patr\u00f3n de la flor.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA decodifica el mensaje: La vida no es un error de c\u00e1lculo, es la raz\u00f3n por la que calculamos.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "director": {
+    "selected_music": "Epic cinematic",
+    "selected_flavor": "Pixar Wonder",
+    "logline": "Broom y Nova descubren la Biblioteca de los Sueños Perdidos, una estructura cósmica infinita donde los sueños abandonados de la humanidad se están apagando."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "10s",
+      "video_prompt": "Broom, a cute child-like space spirit made of blue-violet nebula light with turquoise eyes, and Nova, a small floating round robot with glowing blue LED eyes, travel through beautiful cosmic nebulas. Pixar style, cinematic lighting.",
+      "audio_design_note": "Broom: '¡Mira esa luz, Nova! Hay algo flotando en medio de la nebulosa.'"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "10s",
+      "video_prompt": "A giant cosmic door floating alone in the deep space universe, glowing with ancient golden runes. Pixar style, cinematic composition.",
+      "audio_design_note": "Nova: 'Lecturas de energía inusuales detectadas. Es una puerta colosal... y no figura en nuestros mapas.'"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "10s",
+      "video_prompt": "Nova, a small floating round robot with glowing blue LED eyes, scans the giant floating cosmic door with a cyan light beam. Pixar style, volumetric light shafts.",
+      "audio_design_note": "Nova: 'Detectando firmas de energía emocional humana... Esto es extremadamente antiguo.'"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "10s",
+      "video_prompt": "The giant cosmic door slowly opening, spilling out a bright flood of golden and silver light into the dark space. Pixar style, dramatic lighting.",
+      "audio_design_note": "Broom: '¡Se está abriendo! ¡Prepara los sensores, Nova! ¡Es increíble!'"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "10s",
+      "video_prompt": "Inside the Library of Lost Dreams, an infinite structure of glowing crystal shelves holding glowing spheres. Pixar style, warm global illumination, beautiful colors.",
+      "audio_design_note": "Broom: 'Es una biblioteca... pero no hay libros. ¡Son esferas de luz por todas partes!'"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "duration": "10s",
+      "video_prompt": "Broom, a cute child-like space spirit made of blue-violet nebula light with turquoise eyes, floats close to a glowing dream sphere showing a hologram of an astronaut. Pixar style, soft glow.",
+      "audio_design_note": "Broom: 'Cada esfera es un sueño... escribir un libro, componer música, viajar a las estrellas...'"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "duration": "10s",
+      "video_prompt": "Nova, a small floating round robot with glowing blue LED eyes, floats among shelves of dreams, looking worried as some spheres flicker and turn grey. Pixar style, high contrast.",
+      "audio_design_note": "Nova: 'Alerta. Las esferas no solo están guardadas... muchas de ellas están perdiendo su brillo. Se están apagando.'"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "duration": "10s",
+      "video_prompt": "Close up of a glowing dream sphere turning grey and dissolving into digital dust. Pixar style, dramatic macro shot.",
+      "audio_design_note": "Nova: 'Si estos sueños mueren por completo, la humanidad perderá su capacidad de imaginar el futuro.'"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "duration": "10s",
+      "video_prompt": "Broom, a cute child-like space spirit made of blue-violet nebula light with turquoise eyes, looks determined as she holds her glowing staff, alongside Nova. Pixar style, epic lighting.",
+      "audio_design_note": "Broom: 'No podemos permitirlo. ¡Vamos a salvar cada uno de estos sueños!'"
+    }
+  ]
+}

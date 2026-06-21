@@ -1,0 +1,97 @@
+export class PoseDiversityEngine {
+  private poses: Record<string, string[]> = {
+    "Curiosity": [
+      "floating slightly tilted, filaments extending forward like delicate feelers",
+      "hovering with a gentle forward inclination, core pulsing in rhythmic sequence",
+      "circling slowly, scanning the environment with light filaments spread wide",
+      "head-equivalent region tilted 15 degrees, filaments vibrating in curiosity",
+      "drifting horizontally, light fibers forming spiral searching patterns",
+      "hovering low to inspect details, energy threads converging to a single point",
+      "pulsing light forward, filaments creating an open flower structure",
+      "tilting up and down gently, core expanding as if taking in details",
+      "revolving slowly on its axis, trailing loose tendrils of light",
+      "hovering in place, filaments weaving into complex scanning meshes",
+      "leaning into the light, core filaments glowing intensely in sequence",
+      "floating forward with filaments aligned horizontally like wings",
+      "contracting and expanding filaments in rapid curiosity loops",
+      "tilting back slightly, scanning light beams projected forward",
+      "hovering at an angle, filaments forming concentric circle designs",
+      "drifting forward, threads touching ambient particles gently",
+      "spinning slowly, casting patterns of glowing cyan rays around",
+      "hanging suspended, core filaments radiating out like a star burst",
+      "gliding sideways, filaments waving in long ocean-like waves",
+      "hovering upside down, filaments sweeping the floor surface"
+    ],
+    "Tristeza": [
+      "hovering low to the ground, filaments drooping limply in cold blue hues",
+      "core contracted tightly, filaments wrapped close like protective arms",
+      "floating with a slow, downward descent, light pulsing faintly",
+      "leaning backward, filaments trailing listlessly behind in deep shadow",
+      "sagging hover position, core light flickering at low frequency",
+      "resting almost motionless, filaments spread flat on the surface",
+      "hovering low, filaments forming a tight defensive shell around the core",
+      "drifting slowly downward, light intensity fading to a dim glimmer",
+      "floating with slow vertical breathing movements, filaments limp",
+      "core dimming and brightening in long, slow cycles of sorrow",
+      "hovering with a slight list to the left, filaments hanging loose",
+      "floating slowly away from the camera, filaments trailing downwards",
+      "core compressed, filaments retracted inside the cyan light envelope",
+      "drifting in deep shadows, filaments motionless and dark",
+      "hovering with erratic micro-pulses, filaments trembling weakly",
+      "floating low, filaments creating a dense downward funnel structure",
+      "core light shifting to a cold, pale indigo tone, filaments limp",
+      "hovering in a corner of the frame, filaments coiled tightly",
+      "drifting downwards in a slow spiral, filaments sagging",
+      "hovering with a slow, heavy rhythmic breathing pulse, dim light"
+    ],
+    "Asombro": [
+      "floating high, core expanding rapidly, filaments radiating outward in awe",
+      "hovering in absolute stillness, filaments glowing intensely in gold",
+      "rising slowly with filaments flared open like a halo of light",
+      "core pulsing in bright synchronized waves, filaments trembling in wonder",
+      "floating upright, filaments stretching upward toward the light source",
+      "hovering with core glowing at peak brilliance, filaments spread wide",
+      "drifting upward, light energy filaments forming complex geometric loops",
+      "core vibrating rapidly, shedding tiny sparkling particles of cyan light",
+      "hovering with filaments fully extended in a starburst shape",
+      "floating with a gentle backward tilt, core expanding with cyan rays",
+      "rising vertically, filaments waving in slow, elegant patterns",
+      "hovering in a halo of volumetric light, filaments vibrating with joy",
+      "core glowing with dual cyan and gold helix streams flowing outward",
+      "floating with filaments curled into delicate fractal patterns",
+      "hovering in place, core expanding to twice its normal size",
+      "drifting forward slowly, filaments emitting bright sparks of energy",
+      "rising in a slow spiral, filaments trailing in golden helixes",
+      "hovering with core pulsing in sync with ambient greenhouse lights",
+      "floating high, filaments forming a wide open umbrella of light",
+      "core glowing with infinite depth, filaments vibrating in frequency resonance"
+    ],
+    "Miedo": [
+      "core contracted, filaments shivering erratically in rapid pulses",
+      "hovering defensively, filaments wrapped around the core like spikes",
+      "retreating backward quickly, filaments flickering and dimming",
+      "core shaking with unstable energy discharge, filaments retracted",
+      "hovering low, pulsing erratically, filaments coiled in tension",
+      "floating away from the source, light threads dimming in panic",
+      "core contracted to a pinpoint of cold light, filaments shivering",
+      "hovering with filaments pointing outward like sharp needles",
+      "retreating in a jagged motion, filaments vibrating at high frequency",
+      "core dimming rapidly, filaments collapsing inwards in fear",
+      "floating defensively behind ambient objects, filaments hidden",
+      "hovering with rapid color shifts from cyan to deep indigo",
+      "core pulsating erratically, filaments forming a protective cocoon",
+      "retreating upwards, filaments pointing downwards in alert pose",
+      "hovering in absolute stillness, core dimmed to survival levels",
+      "floating in short, sudden jumps, filaments vibrating in distress",
+      "core flashing in emergency rhythms, filaments retracted",
+      "hovering with filaments forming a dense shield in front of the core",
+      "retreating downward, core glowing in deep red-cyan flickers",
+      "floating with filaments shivering in rapid erratic patterns"
+    ]
+  };
+
+  getRandomPose(emotion: string): string {
+    const category = this.poses[emotion] || this.poses["Curiosity"];
+    return category[Math.floor(Math.random() * category.length)];
+  }
+}

@@ -8,32 +8,43 @@
     "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
     "start": "node dist/server.cjs",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "diagnose:wan": "tsx \"Sagar Animation/sagar_story_os/diagnose_wan.ts\"",
+    "test:wan-one-shot": "tsx \"Sagar Animation/sagar_story_os/test_wan_oneshot.ts\"",
+    "test:remote-wan": "tsx \"Sagar Animation/sagar_story_os/test_remote_wan.ts\"",
+    "diagnose:remote-wan": "tsx \"Sagar Animation/sagar_story_os/diagnose_remote_wan.ts\"",
+    "test:remote-wan-one-shot": "tsx \"Sagar Animation/sagar_story_os/test_remote_wan.ts\"",
+    "produce:season2": "tsx \"Sagar Animation/sagar_story_os/produce-season2.ts\"",
+    "produce:s02e01-test": "tsx \"Sagar Animation/sagar_story_os/produce-s02e01-test.ts\""
   },
   "dependencies": {
     "@google/genai": "^1.29.0",
     "@tailwindcss/vite": "^4.1.14",
     "@vitejs/plugin-react": "^5.0.4",
+    "bullmq": "^5.78.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "gsap": "^3.12.5",
+    "ioredis": "^5.11.1",
+    "lenis": "^1.1.18",
     "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "pg": "^8.21.0",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
-    "vite": "^6.2.3",
-    "express": "^4.21.2",
-    "dotenv": "^17.2.3",
-    "motion": "^12.23.24",
     "three": "^0.128.0",
-    "gsap": "^3.12.5",
-    "lenis": "^1.1.18"
+    "vite": "^6.2.3"
   },
   "devDependencies": {
+    "@types/express": "^4.17.21",
     "@types/node": "^22.14.0",
+    "@types/pg": "^8.20.0",
+    "@types/three": "^0.128.0",
     "autoprefixer": "^10.4.21",
     "esbuild": "^0.25.0",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.21.0",
     "typescript": "~5.8.2",
-    "vite": "^6.2.3",
-    "@types/express": "^4.17.21",
-    "@types/three": "^0.128.0"
+    "vite": "^6.2.3"
   }
 }

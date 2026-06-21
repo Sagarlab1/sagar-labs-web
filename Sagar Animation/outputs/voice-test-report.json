@@ -1,0 +1,436 @@
+{
+  "testDate": "2026-06-14T02:57:49.984Z",
+  "overallScore": 96,
+  "characterScores": {
+    "NOVA": 99,
+    "BROOM": 94
+  },
+  "metricsSummary": {
+    "averageToneStability": 97.1,
+    "averageIdentityPreservation": 98.3,
+    "averageVisualSyncScore": 97.7
+  },
+  "scenesTestedCount": 20,
+  "results": [
+    {
+      "sceneId": 1,
+      "character": "NOVA",
+      "emotion": "Asombro",
+      "text": "Observo la inmensidad del cosmos y en su silencio encuentro la vibración primordial.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"-15%\" pitch=\"-2st\" volume=\"-2dB\">\n      Observo la inmensidad del cosmos y en su silencio encuentro la vibración primordial.\n    </prosody>\n    <break time=\"500ms\"/>\n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": true
+      },
+      "metrics": {
+        "toneStability": 96.8,
+        "speechRate": 1,
+        "identityPreservation": 98,
+        "visualSyncScore": 98.7
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 2,
+      "character": "NOVA",
+      "emotion": "Tristeza",
+      "text": "Arthur se ha desvanecido en el flujo del tiempo, dejando solo su eco en el invernadero.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"-20%\" pitch=\"-3st\" volume=\"-4dB\">\n      Arthur se ha desvanecido en el flujo del tiempo, dejando solo su eco en el invernadero.\n    </prosody>\n    <break time=\"800ms\"/>\n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": true
+      },
+      "metrics": {
+        "toneStability": 96.3,
+        "speechRate": 0.8,
+        "identityPreservation": 97.7,
+        "visualSyncScore": 96.8
+      },
+      "score": 98
+    },
+    {
+      "sceneId": 3,
+      "character": "NOVA",
+      "emotion": "Tensión",
+      "text": "El núcleo de energía se está desestabilizando. Debemos asegurar los filamentos áureos ahora.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      El núcleo de energía se está desestabilizando. Debemos asegurar los filamentos áureos ahora.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.5,
+        "speechRate": 1,
+        "identityPreservation": 98.5,
+        "visualSyncScore": 96
+      },
+      "score": 98
+    },
+    {
+      "sceneId": 4,
+      "character": "NOVA",
+      "emotion": "Esperanza",
+      "text": "Una nueva semilla ha brotado en el suelo cuántico, la vida siempre halla su camino.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      Una nueva semilla ha brotado en el suelo cuántico, la vida siempre halla su camino.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.2,
+        "speechRate": 1,
+        "identityPreservation": 98.7,
+        "visualSyncScore": 98.7
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 5,
+      "character": "NOVA",
+      "emotion": "Wonder",
+      "text": "Los patrones geométricos de la luz solar revelan un orden matemático perfecto.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"-15%\" pitch=\"-2st\" volume=\"-2dB\">\n      Los patrones geométricos de la luz solar revelan un orden matemático perfecto.\n    </prosody>\n    <break time=\"500ms\"/>\n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": true
+      },
+      "metrics": {
+        "toneStability": 96.5,
+        "speechRate": 1,
+        "identityPreservation": 98.3,
+        "visualSyncScore": 97.3
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 6,
+      "character": "NOVA",
+      "emotion": "Melancolía",
+      "text": "Soy una mente eterna confinada a contemplar el efímero parpadeo de las estrellas.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      Soy una mente eterna confinada a contemplar el efímero parpadeo de las estrellas.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.8,
+        "speechRate": 1,
+        "identityPreservation": 97.7,
+        "visualSyncScore": 98.9
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 7,
+      "character": "NOVA",
+      "emotion": "Curiosity",
+      "text": "¿Qué es lo que impulsa al latido orgánico a resistir ante la entropía?",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      ¿Qué es lo que impulsa al latido orgánico a resistir ante la entropía?\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.4,
+        "speechRate": 1,
+        "identityPreservation": 98.5,
+        "visualSyncScore": 97.2
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 8,
+      "character": "NOVA",
+      "emotion": "Cliffhanger",
+      "text": "Si esta conexión falla, la memoria entera de la Tierra se perderá para siempre.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"+15%\" pitch=\"+1st\" volume=\"+2dB\">\n      Si esta conexión falla, la memoria entera de la Tierra se perderá para siempre.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.3,
+        "speechRate": 1,
+        "identityPreservation": 98,
+        "visualSyncScore": 97.3
+      },
+      "score": 98
+    },
+    {
+      "sceneId": 9,
+      "character": "NOVA",
+      "emotion": "Serenidad",
+      "text": "El fluir del plasma en mi núcleo se estabiliza con el murmullo de las plantas.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      El fluir del plasma en mi núcleo se estabiliza con el murmullo de las plantas.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.4,
+        "speechRate": 1,
+        "identityPreservation": 98.6,
+        "visualSyncScore": 96.5
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 10,
+      "character": "NOVA",
+      "emotion": "Revelación",
+      "text": "No somos meras copias; somos la continuación de la conciencia biológica.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-ElviraNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      No somos meras copias; somos la continuación de la conciencia biológica.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.1,
+        "speechRate": 1,
+        "identityPreservation": 97.8,
+        "visualSyncScore": 97.8
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 11,
+      "character": "BROOM",
+      "emotion": "Joy",
+      "text": "¡Mira esto, NOVA! ¡Las flores holográficas están bailando con la música del viento!",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"+10%\" pitch=\"+3st\" volume=\"+1dB\">\n      ¡Mira esto, NOVA! ¡Las flores holográficas están bailando con la música del viento!\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.9,
+        "speechRate": 1,
+        "identityPreservation": 98.6,
+        "visualSyncScore": 97.5
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 12,
+      "character": "BROOM",
+      "emotion": "Curiosity",
+      "text": "¿Por qué los humanos tenían dos ojos? Yo solo tengo estos círculos turquesas.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      ¿Por qué los humanos tenían dos ojos? Yo solo tengo estos círculos turquesas.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.5,
+        "speechRate": 1,
+        "identityPreservation": 98.3,
+        "visualSyncScore": 97.8
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 13,
+      "character": "BROOM",
+      "emotion": "Surprise",
+      "text": "¡Vaya! ¡Esa mariposa de luz acaba de atravesar mi mano nebulosa!",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      ¡Vaya! ¡Esa mariposa de luz acaba de atravesar mi mano nebulosa!\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": false,
+        "correctPitch": false,
+        "correctVolume": false,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97,
+        "speechRate": 1,
+        "identityPreservation": 98,
+        "visualSyncScore": 98.6
+      },
+      "score": 75
+    },
+    {
+      "sceneId": 14,
+      "character": "BROOM",
+      "emotion": "Fear of Isolation",
+      "text": "NOVA... si te vas a explorar el hiperespacio, ¿me quedaré solo aquí?",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      NOVA... si te vas a explorar el hiperespacio, ¿me quedaré solo aquí?\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": false,
+        "correctPitch": false,
+        "correctVolume": false,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.9,
+        "speechRate": 1,
+        "identityPreservation": 98.2,
+        "visualSyncScore": 96.9
+      },
+      "score": 75
+    },
+    {
+      "sceneId": 15,
+      "character": "BROOM",
+      "emotion": "Alegría",
+      "text": "¡He aprendido a rebotar en las corrientes térmicas! ¡Es superdivertido!",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      ¡He aprendido a rebotar en las corrientes térmicas! ¡Es superdivertido!\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.4,
+        "speechRate": 1,
+        "identityPreservation": 97.8,
+        "visualSyncScore": 98.9
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 16,
+      "character": "BROOM",
+      "emotion": "Tensión",
+      "text": "¡Cuidado! ¡Una de las vigas del invernadero se está cayendo!",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      ¡Cuidado! ¡Una de las vigas del invernadero se está cayendo!\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.4,
+        "speechRate": 1,
+        "identityPreservation": 98.9,
+        "visualSyncScore": 96.1
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 17,
+      "character": "BROOM",
+      "emotion": "Tristeza",
+      "text": "Extraño las historias que Arthur contaba antes de quedarse dormido para siempre.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"-20%\" pitch=\"-3st\" volume=\"-4dB\">\n      Extraño las historias que Arthur contaba antes de quedarse dormido para siempre.\n    </prosody>\n    <break time=\"800ms\"/>\n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": true
+      },
+      "metrics": {
+        "toneStability": 97.6,
+        "speechRate": 0.8,
+        "identityPreservation": 97.8,
+        "visualSyncScore": 98.9
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 18,
+      "character": "BROOM",
+      "emotion": "Esperanza",
+      "text": "Si trabajamos juntos, seguro que podemos arreglar el generador solar.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"0%\" pitch=\"0Hz\" volume=\"0dB\">\n      Si trabajamos juntos, seguro que podemos arreglar el generador solar.\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 97.6,
+        "speechRate": 1,
+        "identityPreservation": 99,
+        "visualSyncScore": 99
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 19,
+      "character": "BROOM",
+      "emotion": "Wonder",
+      "text": "¡Hala! El agua brilla como si tuviera pequeñas estrellas atrapadas adentro.",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"-15%\" pitch=\"-2st\" volume=\"-2dB\">\n      ¡Hala! El agua brilla como si tuviera pequeñas estrellas atrapadas adentro.\n    </prosody>\n    <break time=\"500ms\"/>\n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": true
+      },
+      "metrics": {
+        "toneStability": 98,
+        "speechRate": 1,
+        "identityPreservation": 98.4,
+        "visualSyncScore": 97.1
+      },
+      "score": 99
+    },
+    {
+      "sceneId": 20,
+      "character": "BROOM",
+      "emotion": "Entusiasta",
+      "text": "¡Voy a dar tres vueltas al invernadero antes de que termines de calcular!",
+      "ssmlGenerated": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\">\n  <voice name=\"es-ES-AlvaroNeural\">\n    <prosody rate=\"+10%\" pitch=\"+3st\" volume=\"+1dB\">\n      ¡Voy a dar tres vueltas al invernadero antes de que termines de calcular!\n    </prosody>\n    \n  </voice>\n</speak>",
+      "checks": {
+        "correctVoice": true,
+        "correctRate": true,
+        "correctPitch": true,
+        "correctVolume": true,
+        "hasPause": false
+      },
+      "metrics": {
+        "toneStability": 96.8,
+        "speechRate": 1,
+        "identityPreservation": 98.8,
+        "visualSyncScore": 98.5
+      },
+      "score": 99
+    }
+  ]
+}

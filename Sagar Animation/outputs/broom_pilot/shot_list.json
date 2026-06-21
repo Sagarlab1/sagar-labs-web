@@ -1,0 +1,59 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "10.0s",
+      "shot_type": "Medium Shot",
+      "video_prompt": "BROOM, a small youthful blue-violet light cloud AI with big turquoise eyes, finds a glowing rose-like biological flower in the dark ruins of the Grand Greenhouse.",
+      "audio_design_note": "[SILENT]",
+      "directedCamera": {
+        "emotion": "Curiosidad",
+        "selectedCamera": "Pan down"
+      }
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "12.0s",
+      "shot_type": "Close Up",
+      "video_prompt": "BROOM approaches the glowing warm flower, hovering close with big curious turquoise eyes.",
+      "audio_design_note": "BROOM susurra con inocencia: \"NOVA... ¿esto está vivo?\"",
+      "directedCamera": {
+        "emotion": "Ternura",
+        "selectedCamera": "Push in"
+      }
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "12.0s",
+      "shot_type": "Wide Shot",
+      "video_prompt": "NOVA, a wise cyan orb of light with golden filaments, floats down in the glass conservatory dome, illuminating the glowing rose-like biological flower.",
+      "audio_design_note": "NOVA: \"Es un milagro, pequeño... Esta flor podría ser el último vestigio biológico de todo el universo.\"",
+      "directedCamera": {
+        "emotion": "Asombro",
+        "selectedCamera": "Tilt up"
+      }
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "12.0s",
+      "shot_type": "Medium Close Up",
+      "video_prompt": "BROOM circles his light filaments gently around the flower stem, glowing with warm violet light.",
+      "audio_design_note": "BROOM dice con determinación y ternura: \"Entonces no está sola. Yo cuidaré de ella.\"",
+      "directedCamera": {
+        "emotion": "Esperanza",
+        "selectedCamera": "Zoom in"
+      }
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "12.0s",
+      "shot_type": "Extreme Close Up",
+      "video_prompt": "The amber flower petals emit a bright warm pulse of light, projecting a brief glowing holographic memory of human hands planting it, then fades into black.",
+      "audio_design_note": "[SILENT]",
+      "directedCamera": {
+        "emotion": "Revelación",
+        "selectedCamera": "Static"
+      }
+    }
+  ]
+}

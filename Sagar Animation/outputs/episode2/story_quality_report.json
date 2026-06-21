@@ -1,0 +1,13 @@
+{
+  "scores": {
+    "visualQuality": 82,
+    "storyQuality": 89,
+    "emotionalQuality": 84,
+    "characterQuality": 85,
+    "audioQuality": 93,
+    "cinematicQuality": 95
+  },
+  "masterScore": 88,
+  "status": "BLOCKED_UNDER_THRESHOLD",
+  "breakdown": "Master Score: 88/100. [Visual: 82, Story: 89, Emotion: 84, Character: 85, Audio: 93, Cinematic: 95]. Status: BLOCKED_UNDER_THRESHOLD"
+}

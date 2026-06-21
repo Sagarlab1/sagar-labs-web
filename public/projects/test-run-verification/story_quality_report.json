@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "ritmo": 90,
+    "emoción": 92,
+    "claridad": 95,
+    "coherencia": 90,
+    "sorpresa": 88,
+    "profundidadFilosófica": 95,
+    "engagement": 90
+  },
+  "averageScore": 91.4,
+  "rationales": {
+    "ritmo": "El ritmo es deliberado y lento, lo cual es muy efectivo para construir una atmósfera de asombro y anticipación, permitiendo al espectador sumergirse en la experiencia de descubrimiento de NOVA. La duración uniforme de los planos contribuye a esta cadencia meditativa.",
+    "emoción": "La emoción principal de 'asombro' está explícitamente definida y se construye de manera excelente a lo largo de los planos, desde la observación inicial hasta la conexión mágica. La música y el diseño de sonido están perfectamente alineados para amplificar esta sensación de maravilla y revelación.",
+    "claridad": "El guion es excepcionalmente claro en sus intenciones, descripciones visuales y auditivas. Cada plano está detallado con prompts de video, notas de audio, movimientos de cámara y estilos de iluminación, dejando muy poco a la ambigüedad y facilitando la visualización de la escena.",
+    "coherencia": "Existe una fuerte coherencia estilística y narrativa. El estilo visual ('Pixar Wonder', lentes anamórficos, luz cálida), el movimiento de cámara (dolly tracking lento) y la emoción ('Asombro') se mantienen consistentes en todos los planos, guiando al espectador a través de una progresión lógica y temática del descubrimiento.",
+    "sorpresa": "La sorpresa no es un giro argumental, sino la revelación gradual y culminante de la planta cuasicristalina. El guion construye esta sorpresa de manera efectiva, pasando de un resplandor distante a un primer plano detallado, lo que maximiza el impacto del 'momento wow' de conexión mágica.",
+    "profundidadFilosófica": "El guion posee una notable profundidad filosófica, centrada en la exploración de la vida 'más allá de la comprensión racional' y el desafío de NOVA a su propia lógica para abrazar la 'maravilla y la imperfección de la existencia'. Este conflicto central eleva la narrativa más allá de una simple observación.",
+    "engagement": "El guion es muy atractivo, invitando al espectador a un viaje inmersivo de descubrimiento. La combinación de un ritmo pausado, una emoción palpable de asombro, una estética visual rica y una base filosófica intrigante, fomenta una conexión profunda con la experiencia de NOVA."
+  },
+  "status": "APPROVED"
+}

@@ -20,9 +20,12 @@ export default function Header({ language, setLanguage }: HeaderProps) {
 
   const tabs = [
     { id: "home", labelEs: "Inicio", labelEn: "Home", icon: Layers },
-    { id: "services", labelEs: "Servicios", labelEn: "Services", icon: Layers },
-    { id: "research", labelEs: "Investigación", labelEn: "Research", icon: Beaker },
-    { id: "simulator", labelEs: "Simulador", labelEn: "Simulator", icon: BrainCircuit, badge: "AI Core" },
+    { id: "capital", labelEs: "Sagar Capital", labelEn: "Sagar Capital", icon: Layers, badge: "VC" },
+    { id: "litio", labelEs: "Sagar Litio", labelEn: "Sagar Litio", icon: Beaker, badge: "Twin" },
+    { id: "animation", labelEs: "Sagar Animation", labelEn: "Sagar Animation", icon: Sparkles, badge: "Studio" },
+    { id: "ventures", labelEs: "Sagar Ventures", labelEn: "Sagar Ventures", icon: BrainCircuit, badge: "Radar" },
+    { id: "experiments", labelEs: "Sagar Experiments", labelEn: "Sagar Experiments", icon: BrainCircuit, badge: "Labs" },
+    { id: "desarrollo-web", labelEs: "Desarrollo Web", labelEn: "Web Dev", icon: Sparkles, badge: "Engine" },
     { id: "contact", labelEs: "Contacto", labelEn: "Contact", icon: MessageSquare, badge: "Hotline" }
   ];
 
@@ -43,9 +46,9 @@ export default function Header({ language, setLanguage }: HeaderProps) {
           onClick={() => handleScrollTo("home")}
           className="flex cursor-pointer items-center space-x-3 select-none group"
         >
-          <SagarLogo className="w-8 h-8 transition-transform duration-500 group-hover:scale-105" glowing={true} orangeTheme={false} />
+          <img src="/logo.png" alt="Sagar Labs" className="h-9 w-auto object-contain transition-transform duration-500 group-hover:scale-105 rounded-lg mix-blend-screen" />
           <div className="flex flex-col">
-            <span className="text-xl font-bold text-white tracking-widest uppercase font-display">S_LABS</span>
+            <span className="text-xl font-bold text-white tracking-widest uppercase font-display hidden sm:block">Sagar Labs</span>
           </div>
         </div>
 

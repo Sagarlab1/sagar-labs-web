@@ -1,0 +1,152 @@
+[
+  {
+    "episode": 1,
+    "episode_id": "season1_ep1",
+    "project_directory": "public/projects/season1_ep1",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep1.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep1.mp4",
+      "duration_seconds": 90
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep1.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep1.mp4",
+      "duration_seconds": 90
+    }
+  },
+  {
+    "episode": 2,
+    "episode_id": "season1_ep2",
+    "project_directory": "public/projects/season1_ep2",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep2.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep2.mp4",
+      "duration_seconds": 90
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep2.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep2.mp4",
+      "duration_seconds": 90
+    }
+  },
+  {
+    "episode": 3,
+    "episode_id": "season1_ep3",
+    "project_directory": "public/projects/season1_ep3",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep3.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep3.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep3.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep3.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 4,
+    "episode_id": "season1_ep4",
+    "project_directory": "public/projects/season1_ep4",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep4.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep4.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep4.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep4.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 5,
+    "episode_id": "season1_ep5",
+    "project_directory": "public/projects/season1_ep5",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep5.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep5.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep5.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep5.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 6,
+    "episode_id": "season1_ep6",
+    "project_directory": "public/projects/season1_ep6",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep6.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep6.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep6.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep6.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 7,
+    "episode_id": "season1_ep7",
+    "project_directory": "public/projects/season1_ep7",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep7.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep7.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep7.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep7.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 8,
+    "episode_id": "season1_ep8",
+    "project_directory": "public/projects/season1_ep8",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep8.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep8.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep8.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep8.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 9,
+    "episode_id": "season1_ep9",
+    "project_directory": "public/projects/season1_ep9",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep9.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep9.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep9.mp4",
+      "duration_seconds": 48.58
+    }
+  },
+  {
+    "episode": 10,
+    "episode_id": "season1_ep10",
+    "project_directory": "public/projects/season1_ep10",
+    "youtube": {
+      "relative_path": "/youtube/season1_ep10.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/youtube/season1_ep10.mp4",
+      "duration_seconds": 48.58
+    },
+    "tiktok": {
+      "relative_path": "/tiktok/season1_ep10.mp4",
+      "absolute_path": "/Users/rubensagar/Documents/Antigravity1/public/tiktok/season1_ep10.mp4",
+      "duration_seconds": 48.58
+    }
+  }
+]

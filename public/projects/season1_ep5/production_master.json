@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "concept": "Al conectar las terminales de energ\u00eda, el brote responde con fotones dorados.",
+    "critic_score": 98,
+    "status": "APPROVED FOR PRODUCTION"
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Epic cinematic",
+    "logline": "Al conectar las terminales de energ\u00eda, el brote responde con fotones dorados."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "NOVA, consistent cyan orb with gold internal filaments, floating in unique S01E05 greenhouse environment. Pixar style.",
+      "audio_design_note": "Voiceover: 'Para salvar la flor de la helada, deben conectarla directamente a la red de energ\u00eda.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E05 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'BROOM se ofrece a actuar como puente cu\u00e1ntico, sabiendo que arriesga su propia bater\u00eda.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'Al tocar el tallo, una corriente dorada ilumina el cuerpo azul-violeta de BROOM.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Plano Medio",
+      "video_prompt": "BROOM, a cute child-like AI with rounded head, blue-violet light body and turquoise eyes, in S01E05 shot. Pixar style.",
+      "audio_design_note": "Voiceover: 'NOVA observa con asombro c\u00f3mo la flor late con una fuerza biol\u00f3gica in\u00e9dita.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Plano General",
+      "video_prompt": "La Flor glass sprout with warm amber glowing heartbeat aura in digital conservatory. Pixar style.",
+      "audio_design_note": "Voiceover: 'El fr\u00edo retrocede y la c\u00fapula se llena de un calor reconfortante.'",
+      "sfx_suggestion": "Zumbido cu\u00e1ntico y destello digital."
+    }
+  ]
+}

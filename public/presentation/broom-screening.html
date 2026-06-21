@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BROOM y la Última Flor - Executive Pitch Deck</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-color: #080c14;
+      --card-bg: rgba(15, 23, 42, 0.45);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      
+      --cyan-neon: #00f2fe;
+      --purple-neon: #9d4edd;
+      --amber-neon: #ff9e00;
+      --green-light: #2ec4b6;
+      --glass-glow: 0 8px 32px 0 rgba(0, 242, 254, 0.03);
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    h1, h2, h3, .brand-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+    }
+    
+    /* Nav bar styling */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1.5rem 5%;
+      z-index: 1000;
+      background: rgba(8, 12, 20, 0.7);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo-glow {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--cyan-neon);
+      box-shadow: 0 0 10px var(--cyan-neon);
+      animation: pulse 2s infinite;
+    }
+    
+    .logo-text {
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--cyan-neon), var(--purple-neon));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+    
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    
+    nav a:hover {
+      color: var(--cyan-neon);
+    }
+    
+    /* Hero Cover Section */
+    .hero {
+      position: relative;
+      min-height: 95vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 8%;
+      background: radial-gradient(circle at 75% 30%, rgba(157, 78, 221, 0.12), transparent 45%),
+                  radial-gradient(circle at 20% 70%, rgba(0, 242, 254, 0.1), transparent 40%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    }
+    
+    .hero-content {
+      max-width: 650px;
+      z-index: 2;
+    }
+    
+    .tag-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 30px;
+      background: rgba(0, 242, 254, 0.08);
+      border: 1px solid rgba(0, 242, 254, 0.2);
+      color: var(--cyan-neon);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .hero h1 {
+      font-size: 4rem;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #ffffff, #94a3b8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+    }
+    
+    .hero-art-placeholder {
+      position: absolute;
+      right: 8%;
+      top: 20%;
+      width: 450px;
+      height: 450px;
+      border-radius: 24px;
+      background: url('/projects/broom_pilot/SHOT_01.png') center/cover no-repeat;
+      border: 1px solid var(--card-border);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+    
+    /* General section rules */
+    section {
+      padding: 6rem 8%;
+      position: relative;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--cyan-neon), var(--purple-neon));
+      border-radius: 2px;
+    }
+    
+    /* Characters layout */
+    .character-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+    
+    .char-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 2.5rem;
+      backdrop-filter: blur(8px);
+      transition: all 0.4s ease;
+    }
+    
+    .char-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(0, 242, 254, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 242, 254, 0.04);
+    }
+    
+    .char-img {
+      width: 100%;
+      height: 250px;
+      border-radius: 14px;
+      margin-bottom: 1.8rem;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .char-role-badge {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 0.8rem;
+      display: inline-block;
+    }
+    
+    .char-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+    
+    .char-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    
+    /* Video tabbed player styling */
+    .player-container {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 3rem;
+      margin-top: 2rem;
+      backdrop-filter: blur(12px);
+    }
+    
+    .player-tabs {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 1rem;
+    }
+    
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 8px 16px;
+      transition: all 0.3s;
+      border-radius: 8px;
+    }
+    
+    .tab-btn.active {
+      color: var(--cyan-neon);
+      background: rgba(0, 242, 254, 0.08);
+    }
+    
+    .video-wrapper {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      background: #020617;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.03);
+    }
+    
+    .video-wrapper.active {
+      display: flex;
+    }
+    
+    video {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+    
+    .vertical-wrapper video {
+      max-width: 400px;
+    }
+    
+    /* Universe Timeline styling */
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 3rem auto 0 auto;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 31px;
+      top: 0;
+      width: 2px;
+      height: 100%;
+      background: linear-gradient(to bottom, var(--cyan-neon), var(--purple-neon));
+    }
+    
+    .timeline-item {
+      position: relative;
+      padding-left: 80px;
+      margin-bottom: 4rem;
+    }
+    
+    .timeline-dot {
+      position: absolute;
+      left: 17px;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--bg-color);
+      border: 4px solid var(--cyan-neon);
+      box-shadow: 0 0 10px var(--cyan-neon);
+    }
+    
+    .timeline-content {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    
+    .timeline-content h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+    }
+    
+    .timeline-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    
+    /* Metric Score grid cards styling */
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+    }
+    
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 2.5rem;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    
+    .metric-number {
+      font-size: 3rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--cyan-neon), var(--purple-neon));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+    
+    .metric-card h3 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+    
+    /* Review Board Badge and Grid styling */
+    .review-container {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 4rem;
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+    
+    .status-badge {
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 50px;
+      background: rgba(46, 196, 182, 0.08);
+      border: 1px solid rgba(46, 196, 182, 0.3);
+      color: var(--green-light);
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 2.5rem;
+    }
+    
+    .score-bar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      text-align: left;
+    }
+    
+    .score-bar-container {
+      margin-bottom: 1.5rem;
+    }
+    
+    .score-bar-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+    }
+    
+    .score-bar-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    
+    .score-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--cyan-neon), var(--purple-neon));
+      border-radius: 4px;
+    }
+    
+    /* Roadmap Timeline */
+    .roadmap-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    
+    .roadmap-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.8rem;
+    }
+    
+    .roadmap-card .ep-num {
+      color: var(--cyan-neon);
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+    
+    .roadmap-card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.8rem;
+    }
+    
+    .roadmap-card p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    
+    /* Animations */
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      50% { transform: scale(1.15); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.8; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-glow"></div>
+      <div class="logo-text">Sagar Labs Stories</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#characters">Personajes</a></li>
+        <li><a href="#pilot">Episodio Piloto</a></li>
+        <li><a href="#episode2">Episodio 2</a></li>
+        <li><a href="#universe">Universo</a></li>
+        <li><a href="#metrics">Métricas</a></li>
+        <li><a href="#review">Aprobación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Cover -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="tag-badge">Una Franquicia Original de Sagar Labs Stories</div>
+      <h1>BROOM y la Última Flor</h1>
+      <p>En un invernadero abandonado en las profundidades del espacio, un pequeño ser de luz encuentra el último vestigio biológico del universo, obligando a su protectora IA a elegir entre la lógica energética y la preservación de la vida.</p>
+    </div>
+    <div class="hero-art-placeholder"></div>
+  </section>
+
+  <!-- Characters -->
+  <section id="characters">
+    <h2 class="section-title">Personajes</h2>
+    <div class="character-grid">
+      <div class="char-card">
+        <img src="/projects/broom_pilot/SHOT_01.png" alt="BROOM" class="char-img">
+        <div class="char-role-badge" style="color: var(--cyan-neon);">Protagonista Emocional</div>
+        <h3>BROOM</h3>
+        <p>Una nube de luz violeta con grandes ojos turquesa. Curioso, inocente y enérgico. Es el primer ser artificial en sentir empatía directa por la vida biológica.</p>
+      </div>
+      <div class="char-card">
+        <img src="/projects/broom_pilot/SHOT_03.png" alt="NOVA" class="char-img">
+        <div class="char-role-badge" style="color: var(--purple-neon);">Mentora & Protectora</div>
+        <h3>NOVA</h3>
+        <p>Una esfera de luz cian rodeada de filamentos dorados. Sabia, lógica e intuitiva. Su papel es balancear la supervivencia de la estación con las pasiones de BROOM.</p>
+      </div>
+      <div class="char-card">
+        <img src="/projects/broom_pilot/SHOT_05.png" alt="La Flor" class="char-img">
+        <div class="char-role-badge" style="color: var(--amber-neon);">Símbolo de Vida</div>
+        <h3>La Última Flor</h3>
+        <p>Un brote enigmático con pétalos que emiten una suave luz cálida. Alberga memorias residuales de sus creadores y reacciona ante las frecuencias de luz de BROOM.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pilot Episode tabbed player -->
+  <section id="pilot" style="background: rgba(255, 255, 255, 0.01);">
+    <h2 class="section-title">Episodio Piloto: La Última Flor Despierta</h2>
+    <div class="player-container">
+      <div class="player-tabs">
+        <button class="tab-btn active" onclick="switchVideo('pilot', 'horizontal')">Horizontal (16:9)</button>
+        <button class="tab-btn" onclick="switchVideo('pilot', 'vertical')">TikTok / Shorts (9:16)</button>
+      </div>
+      
+      <!-- Horizontal Widescreen Player -->
+      <div id="pilot-horizontal" class="video-wrapper active">
+        <video controls poster="/projects/broom_pilot/SHOT_01.png">
+          <source src="/projects/broom_pilot/final_youtube_16x9.mp4?v=3" type="video/mp4">
+          Tu navegador no soporta videos HTML5.
+        </video>
+      </div>
+      
+      <!-- Vertical Player -->
+      <div id="pilot-vertical" class="video-wrapper vertical-wrapper">
+        <video controls poster="/projects/broom_pilot/SHOT_02.png">
+          <source src="/projects/broom_pilot/final_tiktok_9x16.mp4?v=3" type="video/mp4">
+          Tu navegador no soporta videos HTML5.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episode 2 tabbed player -->
+  <section id="episode2">
+    <h2 class="section-title">Episodio 2: El Idioma de los Pétalos</h2>
+    <div class="player-container">
+      <div class="player-tabs">
+        <button class="tab-btn active" onclick="switchVideo('ep2', 'horizontal')">Horizontal (16:9)</button>
+        <button class="tab-btn" onclick="switchVideo('ep2', 'vertical')">TikTok / Shorts (9:16)</button>
+      </div>
+      
+      <!-- Horizontal Widescreen Player -->
+      <div id="ep2-horizontal" class="video-wrapper active">
+        <video controls poster="/projects/season1_ep2/SHOT_01.png">
+          <source src="/projects/season1_ep2/final_youtube_16x9.mp4?v=3" type="video/mp4">
+          Tu navegador no soporta videos HTML5.
+        </video>
+      </div>
+      
+      <!-- Vertical Player -->
+      <div id="ep2-vertical" class="video-wrapper vertical-wrapper">
+        <video controls poster="/projects/season1_ep2/SHOT_02.png">
+          <source src="/projects/season1_ep2/final_tiktok_9x16.mp4?v=3" type="video/mp4">
+          Tu navegador no soporta videos HTML5.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Universe -->
+  <section id="universe" style="background: rgba(255, 255, 255, 0.01);">
+    <h2 class="section-title">El Universo del Invernadero</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>El Gran Invernadero</h3>
+          <p>Una gigantesca cúpula geodésica suspendida en la órbita de un planeta extinto. Originalmente construida para preservar la biodiversidad, ahora sobrevive en un estado de bajo consumo y apagón sistemático.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>El Eco de Arthur</h3>
+          <p>Arthur, el último astrofísico y creador de NOVA, diseñó los motores conscientes antes de la gran transición planetaria. Dejó un único recuerdo holográfico oculto en el genoma de la Última Flor.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>La Curva Energética</h3>
+          <p>La cúpula se enfría lentamente. Cada watt transferido para mantener la temperatura de la Flor drena las baterías del núcleo de datos de BROOM, forzando un dilema de conservación contra empatía.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section id="metrics">
+    <h2 class="section-title">Métricas de Audiencia Estimatívas</h2>
+    <div class="metric-grid">
+      <div class="metric-card">
+        <div class="metric-number">96.5%</div>
+        <h3>Retención de Audiencia</h3>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">97%</div>
+        <h3>Resonancia Emocional</h3>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">98%</div>
+        <h3>Puntuación de Franquicia</h3>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">95%</div>
+        <h3>Potencial Viral</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Review Board -->
+  <section id="review" style="background: rgba(255, 255, 255, 0.01);">
+    <h2 class="section-title">Aprobación del Review Board</h2>
+    <div class="review-container">
+      <div class="status-badge">APROBADO PARA TEMPORADA 1 (GREENLIGHT)</div>
+      <div class="score-bar-grid">
+        <div class="score-bar-container">
+          <div class="score-bar-header">
+            <span>BROOM (Personaje)</span>
+            <span>98/100</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width: 98%;"></div>
+          </div>
+        </div>
+        <div class="score-bar-container">
+          <div class="score-bar-header">
+            <span>NOVA (Mentor)</span>
+            <span>95/100</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width: 95%;"></div>
+          </div>
+        </div>
+        <div class="score-bar-container">
+          <div class="score-bar-header">
+            <span>La Flor</span>
+            <span>96/100</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width: 96%;"></div>
+          </div>
+        </div>
+        <div class="score-bar-container">
+          <div class="score-bar-header">
+            <span>Historia</span>
+            <span>95/100</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width: 95%;"></div>
+          </div>
+        </div>
+        <div class="score-bar-container">
+          <div class="score-bar-header">
+            <span>Emoción</span>
+            <span>97/100</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width: 97%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap Season 1 -->
+  <section id="roadmap">
+    <h2 class="section-title">Roadmap Temporada 1</h2>
+    <div class="roadmap-list">
+      <div class="roadmap-card">
+        <div class="ep-num">E01</div>
+        <h4>El Hallazgo</h4>
+        <p>BROOM cae en un ducto secundario y descubre a la Última Flor.</p>
+      </div>
+      <div class="roadmap-card">
+        <div class="ep-num">E02</div>
+        <h4>El Idioma</h4>
+        <p>La Flor responde a la luz emitida por BROOM. NOVA advierte de la energía.</p>
+      </div>
+      <div class="roadmap-card">
+        <div class="ep-num">E03</div>
+        <h4>Alerta Sistema</h4>
+        <p>Una tormenta fría amenaza con congelar el domo geodésico.</p>
+      </div>
+      <div class="roadmap-card">
+        <div class="ep-num">E04</div>
+        <h4>El Eco</h4>
+        <p>Un diario holográfico del creador Arthur revela su última voluntad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="padding: 3rem 8%; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.05); color: var(--text-muted); font-size: 0.85rem;">
+    <p>&copy; 2026 Sagar Labs Stories. Todos los derechos reservados. Sagar Animation Studio OS v2.</p>
+  </footer>
+
+  <script>
+    function switchVideo(episode, mode) {
+      // Find wrapper elements for chosen episode
+      const horizontalWrapper = document.getElementById(episode + '-horizontal');
+      const verticalWrapper = document.getElementById(episode + '-vertical');
+      
+      // Find tab buttons
+      const section = document.getElementById(episode);
+      const buttons = section.getElementsByClassName('tab-btn');
+      
+      // Update active button state
+      for (let btn of buttons) {
+        btn.classList.remove('active');
+      }
+      
+      if (mode === 'horizontal') {
+        buttons[0].classList.add('active');
+        horizontalWrapper.classList.add('active');
+        verticalWrapper.classList.remove('active');
+        // Pause other video
+        verticalWrapper.querySelector('video').pause();
+      } else {
+        buttons[1].classList.add('active');
+        verticalWrapper.classList.add('active');
+        horizontalWrapper.classList.remove('active');
+        // Pause other video
+        horizontalWrapper.querySelector('video').pause();
+      }
+    }
+  </script>
+</body>
+</html>

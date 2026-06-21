@@ -1,0 +1,21 @@
+{
+  "director": {
+    "selected_music": "upbeat",
+    "selected_flavor": "Pixar Wonder",
+    "logline": "Broom celebra el carnaval de Brasil en suelo marciano con mucho ritmo."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "5s",
+      "video_prompt": "Broom bailando samba alegre en Marte, plano medio, zoom lento hacia adentro",
+      "audio_design_note": "Alegria. (Music: upbeat)"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "5s",
+      "video_prompt": "Broom ondeando la bandera de Brasil en Marte, plano de detalle, zoom lento hacia afuera",
+      "audio_design_note": "Entusiasta. (Music: upbeat)"
+    }
+  ]
+}

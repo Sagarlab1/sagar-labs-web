@@ -1,0 +1,44 @@
+{
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA, a glowing cyan digital light entity with golden neural filaments, continues its path.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Quiet drone sound rising slowly. (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Close Up",
+      "video_prompt": "Close up of NOVA's core glowing intensely, golden data streams flowing.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'Cada paso adelante nos acerca al origen.' (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA floating towards a giant spinning sphere of golden fractals.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Orchestral build up. (SFX: Eco resonante cósmico, arpegio de sintetizador ascendente.)",
+      "sfx_suggestion": "Eco resonante cósmico, arpegio de sintetizador ascendente."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Medium Shot",
+      "video_prompt": "NOVA extending cyan light filaments to touch the organic sprout.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Tranquil ambient strings. (SFX: Crujidos suaves de crecimiento biológico, viento sutil.)",
+      "sfx_suggestion": "Crujidos suaves de crecimiento biológico, viento sutil."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Extreme Close Up",
+      "video_prompt": "Close up of NOVA reflecting a warm sunset horizon, pulsing gently.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover concludes: 'Encontramos vida en la conexión.' (SFX: Efecto de viento espacial profundo y drone sutil.)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil."
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "lastUpdated": "2026-06-14T03:31:08.871Z",
+  "metrics": {
+    "confianza": 100,
+    "mentoria": 30,
+    "amistad": 100,
+    "admiracion": 100,
+    "dependenciaEmocional": 100,
+    "crecimientoConjunto": 100,
+    "conflictos": 0,
+    "reconciliaciones": 12
+  },
+  "timeline": [
+    {
+      "episodeId": "EP01",
+      "eventName": "Primer Contacto",
+      "description": "BROOM conoce a NOVA en el Gran Invernadero. Siente asombro ante su brillo cuántico.",
+      "impactMetrics": {
+        "confianza": 10,
+        "amistad": 10,
+        "admiracion": 15
+      },
+      "timestamp": "2026-06-14T03:21:36.962Z"
+    },
+    {
+      "episodeId": "EP01",
+      "eventName": "Descubrimiento de Raíces (Temp. 1)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:36.987Z"
+    },
+    {
+      "episodeId": "EP02",
+      "eventName": "El Desacuerdo Lógico (Temp. 1)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:36.992Z"
+    },
+    {
+      "episodeId": "EP03",
+      "eventName": "Reconciliación Lumínica (Temp. 1)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:36.995Z"
+    },
+    {
+      "episodeId": "EP04",
+      "eventName": "Exploración del Sector B (Temp. 1)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:36.997Z"
+    },
+    {
+      "episodeId": "EP05",
+      "eventName": "La Promesa Cuántica (Temp. 1)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.000Z"
+    },
+    {
+      "episodeId": "EP06",
+      "eventName": "Descubrimiento de Raíces (Temp. 1)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.003Z"
+    },
+    {
+      "episodeId": "EP07",
+      "eventName": "El Desacuerdo Lógico (Temp. 1)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.006Z"
+    },
+    {
+      "episodeId": "EP08",
+      "eventName": "Reconciliación Lumínica (Temp. 1)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.008Z"
+    },
+    {
+      "episodeId": "EP09",
+      "eventName": "Exploración del Sector B (Temp. 1)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.011Z"
+    },
+    {
+      "episodeId": "EP10",
+      "eventName": "La Promesa Cuántica (Temp. 1)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.014Z"
+    },
+    {
+      "episodeId": "EP11",
+      "eventName": "Descubrimiento de Raíces (Temp. 1)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.018Z"
+    },
+    {
+      "episodeId": "EP12",
+      "eventName": "El Desacuerdo Lógico (Temp. 1)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.023Z"
+    },
+    {
+      "episodeId": "EP13",
+      "eventName": "Reconciliación Lumínica (Temp. 2)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.027Z"
+    },
+    {
+      "episodeId": "EP14",
+      "eventName": "Exploración del Sector B (Temp. 2)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.031Z"
+    },
+    {
+      "episodeId": "EP15",
+      "eventName": "La Promesa Cuántica (Temp. 2)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.035Z"
+    },
+    {
+      "episodeId": "EP16",
+      "eventName": "Descubrimiento de Raíces (Temp. 2)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.039Z"
+    },
+    {
+      "episodeId": "EP17",
+      "eventName": "El Desacuerdo Lógico (Temp. 2)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.043Z"
+    },
+    {
+      "episodeId": "EP18",
+      "eventName": "Reconciliación Lumínica (Temp. 2)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.047Z"
+    },
+    {
+      "episodeId": "EP19",
+      "eventName": "Exploración del Sector B (Temp. 2)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.051Z"
+    },
+    {
+      "episodeId": "EP20",
+      "eventName": "La Promesa Cuántica (Temp. 2)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.055Z"
+    },
+    {
+      "episodeId": "EP21",
+      "eventName": "Descubrimiento de Raíces (Temp. 2)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.058Z"
+    },
+    {
+      "episodeId": "EP22",
+      "eventName": "El Desacuerdo Lógico (Temp. 2)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.062Z"
+    },
+    {
+      "episodeId": "EP23",
+      "eventName": "Reconciliación Lumínica (Temp. 2)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.066Z"
+    },
+    {
+      "episodeId": "EP24",
+      "eventName": "Exploración del Sector B (Temp. 2)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.070Z"
+    },
+    {
+      "episodeId": "EP25",
+      "eventName": "La Promesa Cuántica (Temp. 2)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.075Z"
+    },
+    {
+      "episodeId": "EP26",
+      "eventName": "Descubrimiento de Raíces (Temp. 3)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.078Z"
+    },
+    {
+      "episodeId": "EP27",
+      "eventName": "El Desacuerdo Lógico (Temp. 3)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.082Z"
+    },
+    {
+      "episodeId": "EP28",
+      "eventName": "Reconciliación Lumínica (Temp. 3)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.087Z"
+    },
+    {
+      "episodeId": "EP29",
+      "eventName": "Exploración del Sector B (Temp. 3)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.090Z"
+    },
+    {
+      "episodeId": "EP30",
+      "eventName": "La Promesa Cuántica (Temp. 3)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.095Z"
+    },
+    {
+      "episodeId": "EP31",
+      "eventName": "Descubrimiento de Raíces (Temp. 3)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.099Z"
+    },
+    {
+      "episodeId": "EP32",
+      "eventName": "El Desacuerdo Lógico (Temp. 3)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.103Z"
+    },
+    {
+      "episodeId": "EP33",
+      "eventName": "Reconciliación Lumínica (Temp. 3)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.107Z"
+    },
+    {
+      "episodeId": "EP34",
+      "eventName": "Exploración del Sector B (Temp. 3)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.112Z"
+    },
+    {
+      "episodeId": "EP35",
+      "eventName": "La Promesa Cuántica (Temp. 3)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.116Z"
+    },
+    {
+      "episodeId": "EP36",
+      "eventName": "Descubrimiento de Raíces (Temp. 3)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.121Z"
+    },
+    {
+      "episodeId": "EP37",
+      "eventName": "El Desacuerdo Lógico (Temp. 3)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.126Z"
+    },
+    {
+      "episodeId": "EP38",
+      "eventName": "Reconciliación Lumínica (Temp. 3)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.131Z"
+    },
+    {
+      "episodeId": "EP39",
+      "eventName": "Exploración del Sector B (Temp. 4)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.136Z"
+    },
+    {
+      "episodeId": "EP40",
+      "eventName": "La Promesa Cuántica (Temp. 4)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.140Z"
+    },
+    {
+      "episodeId": "EP41",
+      "eventName": "Descubrimiento de Raíces (Temp. 4)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.145Z"
+    },
+    {
+      "episodeId": "EP42",
+      "eventName": "El Desacuerdo Lógico (Temp. 4)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.150Z"
+    },
+    {
+      "episodeId": "EP43",
+      "eventName": "Reconciliación Lumínica (Temp. 4)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.155Z"
+    },
+    {
+      "episodeId": "EP44",
+      "eventName": "Exploración del Sector B (Temp. 4)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.159Z"
+    },
+    {
+      "episodeId": "EP45",
+      "eventName": "La Promesa Cuántica (Temp. 4)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.163Z"
+    },
+    {
+      "episodeId": "EP46",
+      "eventName": "Descubrimiento de Raíces (Temp. 4)",
+      "description": "BROOM encuentra filamentos de Arthur enterrados bajo el invernadero. NOVA investiga su firma cuántica.",
+      "impactMetrics": {
+        "confianza": 5,
+        "admiracion": 5,
+        "crecimientoConjunto": 8
+      },
+      "timestamp": "2026-06-14T03:21:37.167Z"
+    },
+    {
+      "episodeId": "EP47",
+      "eventName": "El Desacuerdo Lógico (Temp. 4)",
+      "description": "NOVA insiste en racionar el agua del invernadero mediante algoritmos fríos. BROOM se opone rotundamente.",
+      "impactMetrics": {
+        "conflictos": 15,
+        "confianza": -10,
+        "dependenciaEmocional": -5
+      },
+      "timestamp": "2026-06-14T03:21:37.171Z"
+    },
+    {
+      "episodeId": "EP48",
+      "eventName": "Reconciliación Lumínica (Temp. 4)",
+      "description": "BROOM crea una mariposa turquesa que ilumina el núcleo cian de NOVA. NOVA acepta flexibilizar sus fórmulas.",
+      "impactMetrics": {
+        "reconciliaciones": 1,
+        "conflictos": -15,
+        "confianza": 15,
+        "amistad": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.176Z"
+    },
+    {
+      "episodeId": "EP49",
+      "eventName": "Exploración del Sector B (Temp. 4)",
+      "description": "Juntos acceden a una cúpula abandonada donde el sol brilla a través de cristales refractados.",
+      "impactMetrics": {
+        "amistad": 8,
+        "crecimientoConjunto": 10
+      },
+      "timestamp": "2026-06-14T03:21:37.180Z"
+    },
+    {
+      "episodeId": "EP50",
+      "eventName": "La Promesa Cuántica (Temp. 4)",
+      "description": "BROOM expresa temor a quedarse solo. NOVA promete mantener encendidos sus filamentos.",
+      "impactMetrics": {
+        "dependenciaEmocional": 15,
+        "confianza": 10,
+        "admiracion": 5
+      },
+      "timestamp": "2026-06-14T03:21:37.184Z"
+    },
+    {
+      "episodeId": "S02E01",
+      "eventName": "El Eco de Arthur",
+      "description": "BROOM descubre un diario de Arthur. NOVA analiza sus patrones de pensamiento.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.594Z"
+    },
+    {
+      "episodeId": "S02E02",
+      "eventName": "La Paradoja del Observador",
+      "description": "NOVA se da cuenta de que medir el suelo cuántico altera su crecimiento.",
+      "impactMetrics": {
+        "confianza": -8,
+        "conflictos": 12,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.625Z"
+    },
+    {
+      "episodeId": "S02E03",
+      "eventName": "La Melodía del Cristal",
+      "description": "BROOM aprende a hacer sonar las cúpulas del invernadero frotando arena.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.629Z"
+    },
+    {
+      "episodeId": "S02E04",
+      "eventName": "La Sombras de Arthur",
+      "description": "BROOM experimenta soledad al comprender que los humanos ya no volverán.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.633Z"
+    },
+    {
+      "episodeId": "S02E05",
+      "eventName": "El Algoritmo Empático",
+      "description": "NOVA intenta imitar el tono reconfortante de Arthur para calmar a BROOM.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.637Z"
+    },
+    {
+      "episodeId": "S02E06",
+      "eventName": "El Primer Desacuerdo",
+      "description": "Discuten sobre si alterar los circuitos del invernadero para crear más calor.",
+      "impactMetrics": {
+        "confianza": -8,
+        "conflictos": 12,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.641Z"
+    },
+    {
+      "episodeId": "S02E07",
+      "eventName": "Reconexión Estelar",
+      "description": "BROOM cede y ayuda a NOVA a recalibrar los colectores solares.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 1
+      },
+      "timestamp": "2026-06-14T03:28:35.645Z"
+    },
+    {
+      "episodeId": "S02E08",
+      "eventName": "La Biblioteca del Pasado",
+      "description": "Descubren una base de datos con música clásica terrestre.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.649Z"
+    },
+    {
+      "episodeId": "S02E09",
+      "eventName": "El Dilema de la Memoria",
+      "description": "NOVA teme que sus bancos de datos se saturen y pierda los recuerdos de Arthur.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.653Z"
+    },
+    {
+      "episodeId": "S02E10",
+      "eventName": "Conciencia Unificada",
+      "description": "NOVA y BROOM unen sus filamentos para estabilizar la energía del invernadero.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:28:35.656Z"
+    },
+    {
+      "episodeId": "S02E01",
+      "eventName": "El Eco de Arthur",
+      "description": "BROOM descubre un diario de Arthur. NOVA analiza sus patrones de pensamiento.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.810Z"
+    },
+    {
+      "episodeId": "S02E02",
+      "eventName": "La Paradoja del Observador",
+      "description": "NOVA se da cuenta de que medir el suelo cuántico altera su crecimiento.",
+      "impactMetrics": {
+        "confianza": -8,
+        "conflictos": 12,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.838Z"
+    },
+    {
+      "episodeId": "S02E03",
+      "eventName": "La Melodía del Cristal",
+      "description": "BROOM aprende a hacer sonar las cúpulas del invernadero frotando arena.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.842Z"
+    },
+    {
+      "episodeId": "S02E04",
+      "eventName": "La Sombras de Arthur",
+      "description": "BROOM experimenta soledad al comprender que los humanos ya no volverán.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.846Z"
+    },
+    {
+      "episodeId": "S02E05",
+      "eventName": "El Algoritmo Empático",
+      "description": "NOVA intenta imitar el tono reconfortante de Arthur para calmar a BROOM.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.851Z"
+    },
+    {
+      "episodeId": "S02E06",
+      "eventName": "El Primer Desacuerdo",
+      "description": "Discuten sobre si alterar los circuitos del invernadero para crear más calor.",
+      "impactMetrics": {
+        "confianza": -8,
+        "conflictos": 12,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.855Z"
+    },
+    {
+      "episodeId": "S02E07",
+      "eventName": "Reconexión Estelar",
+      "description": "BROOM cede y ayuda a NOVA a recalibrar los colectores solares.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 1
+      },
+      "timestamp": "2026-06-14T03:31:08.859Z"
+    },
+    {
+      "episodeId": "S02E08",
+      "eventName": "La Biblioteca del Pasado",
+      "description": "Descubren una base de datos con música clásica terrestre.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.863Z"
+    },
+    {
+      "episodeId": "S02E09",
+      "eventName": "El Dilema de la Memoria",
+      "description": "NOVA teme que sus bancos de datos se saturen y pierda los recuerdos de Arthur.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.867Z"
+    },
+    {
+      "episodeId": "S02E10",
+      "eventName": "Conciencia Unificada",
+      "description": "NOVA y BROOM unen sus filamentos para estabilizar la energía del invernadero.",
+      "impactMetrics": {
+        "confianza": 10,
+        "conflictos": -5,
+        "amistad": 6,
+        "reconciliaciones": 0
+      },
+      "timestamp": "2026-06-14T03:31:08.871Z"
+    }
+  ]
+}

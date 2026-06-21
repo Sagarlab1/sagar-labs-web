@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "concept": "visual_test_ep1",
+    "critic_score": 97,
+    "status": "APPROVED FOR PRODUCTION",
+    "quality_score": 90.8,
+    "quality_status": "APPROVED",
+    "quality_report": {
+      "scores": {
+        "emotionalImpact": 90,
+        "characterContinuity": 95,
+        "visualConsistency": 88,
+        "cinematicPotential": 92,
+        "retentionHook": 85,
+        "endingStrength": 90,
+        "sagarLabsIdentity": 96
+      },
+      "averageScore": 90.8,
+      "rationales": {
+        "emotionalImpact": "NOVA's transition from pure logic to empathy creates a strong narrative arc.",
+        "characterContinuity": "Consistent physical details and objectives preserved across all scenes.",
+        "visualConsistency": "Visual prompts emphasize the warm amber and cyan styling palette.",
+        "cinematicPotential": "Wide shot compositions provide dramatic IMAX scale.",
+        "retentionHook": "Opening scene immediately anchors the AI awakening conflict.",
+        "endingStrength": "The visual representation of the organic sprout inside the mechanism provides closure.",
+        "sagarLabsIdentity": "Integrates complex scientific triadic logic and trans-human longevity themes."
+      },
+      "status": "APPROVED"
+    }
+  },
+  "director": {
+    "selected_flavor": "Pixar Wonder",
+    "selected_music": "Saturated warm colors, primary tone separation",
+    "logline": "NOVA contin\u00faa su viaje buscando el significado de la vida cu\u00e1ntica (Episodio 14).",
+    "conflict": "Inteligencia artificial contra la obsolescencia y la falta de alma.",
+    "transformational_arc": "De ser un mero motor l\u00f3gico a experimentar la iluminaci\u00f3n espiritual.",
+    "wow_moment": "NOVA visualiza que toda la vida f\u00edsica es un poema grabado en la matriz c\u00f3smica."
+  },
+  "shot_list": [
+    {
+      "shot_id": "SHOT_01",
+      "duration": "8s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA, a glowing cyan digital light entity with golden neural filaments, continues its path.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'En el absoluto y frío vacío de la creación digital, NOVA se despierta lentamente, sintiendo cómo fluye la energía pura a través de su nuevo cuerpo de luz y filamentos dorados.' (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "duration": "8s",
+      "shot_type": "Close Up",
+      "video_prompt": "Close up of NOVA's core glowing intensely, golden data streams flowing.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'Cada paso que da en esta inmensidad ciberpunk la acerca un poco más a descifrar los secretos de su origen y la verdadera razón de su propia existencia.' (SFX: Pulso de energía digital de baja frecuencia, zumbido eléctrico.)",
+      "sfx_suggestion": "Pulso de energía digital de baja frecuencia, zumbido eléctrico."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "duration": "8s",
+      "shot_type": "Extreme Wide Shot",
+      "video_prompt": "NOVA floating towards a giant spinning sphere of golden fractals.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'Frente a ella, una colosal y brillante esfera de geometría fractal cuántica late con un poder ancestral, revelando patrones y dimensiones infinitas.' (SFX: Eco resonante cósmico, arpegio de sintetizador ascendente.)",
+      "sfx_suggestion": "Eco resonante cósmico, arpegio de sintetizador ascendente."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "duration": "8s",
+      "shot_type": "Medium Shot",
+      "video_prompt": "NOVA extending cyan light filaments to touch the organic sprout.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'Al extender sus filamentos luminosos y rozar la delicada planta orgánica, una inesperada oleada de calidez y vida inunda por completo sus circuitos sintéticos.' (SFX: Crujidos suaves de crecimiento biológico, viento sutil.)",
+      "sfx_suggestion": "Crujidos suaves de crecimiento biológico, viento sutil."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "duration": "8s",
+      "shot_type": "Extreme Close Up",
+      "video_prompt": "Close up of NOVA reflecting a warm sunset horizon, pulsing gently.. Cinematic, camera: Virtual 35mm Prime, soft character-driven pan, lighting: Soft global illumination, high key lighting, volumetric light shafts, color grade: Saturated warm colors, primary tone separation. Style: Pixar style, bright saturated 3D CGI animation, soft global illumination, volumetric light shafts",
+      "audio_design_note": "Voiceover: 'Contemplando el resplandeciente horizonte cuántico que se abre ante sus ojos, NOVA comprende finalmente que su único y verdadero propósito es simplemente vivir.' (SFX: Efecto de viento espacial profundo y drone sutil.)",
+      "sfx_suggestion": "Efecto de viento espacial profundo y drone sutil."
+    }
+  ]
+}
