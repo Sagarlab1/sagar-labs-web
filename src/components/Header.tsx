@@ -26,6 +26,7 @@ export default function Header({ language, setLanguage }: HeaderProps) {
     { id: "ventures", labelEs: "Sagar Ventures", labelEn: "Sagar Ventures", icon: BrainCircuit, badge: "Radar" },
     { id: "experiments", labelEs: "Sagar Experiments", labelEn: "Sagar Experiments", icon: BrainCircuit, badge: "Labs" },
     { id: "desarrollo-web", labelEs: "Desarrollo Web", labelEn: "Web Dev", icon: Sparkles, badge: "Engine" },
+    { id: "cardamomo", labelEs: "Cardamomo", labelEn: "Cardamom", icon: Sparkles, badge: "Sensory" },
     { id: "contact", labelEs: "Contacto", labelEn: "Contact", icon: MessageSquare, badge: "Hotline" }
   ];
 

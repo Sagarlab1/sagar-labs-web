@@ -16,6 +16,7 @@ import PitchDeck from "./components/PitchDeck";
 import SagarAnimationDashboard from "./components/SagarAnimationDashboard";
 import PremiumEngineWorkspace from "./components/PremiumEngine";
 import SagarRevenueOS from "./components/SagarRevenueOS";
+import CardamomExperience from "./components/CardamomExperience";
 import { Language } from "./types";
 import { SERVICES_DATA, RESEARCH_PAPERS } from "./data";
 import { NEWSLETTER_ARTICLES } from "./newsletterData";
@@ -399,6 +400,11 @@ export default function App() {
 
 
 
+
+        {/* Cardamom Jeton-style interactive scroll showcase */}
+        <section id="cardamomo" className="relative">
+          <CardamomExperience />
+        </section>
 
         <section id="contact" className="py-32 px-6">
           <div className="max-w-[1200px] mx-auto text-center flex flex-col items-center">
