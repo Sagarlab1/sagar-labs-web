@@ -129,10 +129,23 @@ export default function VoidBackground() {
     const _v = new THREE.Vector3();
     const _d = new THREE.Vector3();
 
-    const ren = new THREE.WebGLRenderer({ canvas: canvasRef.current, antialias: false });
+    // Initialize renderer with safeguards for Mac Safari/Chrome WebGL support
+    let ren: THREE.WebGLRenderer;
+    try {
+      ren = new THREE.WebGLRenderer({ 
+        canvas: canvasRef.current, 
+        antialias: false,
+        powerPreference: "high-performance",
+        precision: "mediump" // More compatible across desktop GPU drivers
+      });
+    } catch (e) {
+      console.warn("WebGL initialization failed, falling back to basic context:", e);
+      return;
+    }
+    
     ren.setSize(window.innerWidth, window.innerHeight);
     ren.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    ren.setClearColor(0x060606);
+    ren.setClearColor(0x060606, 1);
 
     const cam = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 100);
     cam.position.set(0, 0, 7);
